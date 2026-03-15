@@ -1,0 +1,129 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "PACI, Kuwait CSB, Kuwait Credit Bank, Public Authority for Housing Welfare (PAHW)",
+  "totalHousingUnits": 418500,
+  "housingTypes": [
+    {
+      "type": "Apartments",
+      "typeAr": "\u0634\u0642\u0642",
+      "count": 267800,
+      "percentage": 64.0
+    },
+    {
+      "type": "Villas / Houses",
+      "typeAr": "\u0641\u0644\u0644 / \u0628\u064a\u0648\u062a",
+      "count": 121800,
+      "percentage": 29.1
+    },
+    {
+      "type": "Traditional Houses",
+      "typeAr": "\u0628\u064a\u0648\u062a \u062a\u0642\u0644\u064a\u062f\u064a\u0629",
+      "count": 16700,
+      "percentage": 4.0
+    },
+    {
+      "type": "Annexes / Extensions",
+      "typeAr": "\u0645\u0644\u0627\u062d\u0642",
+      "count": 12200,
+      "percentage": 2.9
+    }
+  ],
+  "occupancyRate": {
+    "overall": 88.5,
+    "apartments": 91.2,
+    "villasHouses": 84.3,
+    "unit": "percent"
+  },
+  "averageHouseholdSize": {
+    "overall": 6.2,
+    "kuwaiti": 7.8,
+    "nonKuwaiti": 5.1,
+    "source": "PACI 2024"
+  },
+  "tenure": {
+    "ownerOccupied": {
+      "percentage": 26.4,
+      "note": "Primarily Kuwaiti citizens"
+    },
+    "rented": {
+      "percentage": 69.8,
+      "note": "Primarily expatriate residents"
+    },
+    "providedByEmployer": {
+      "percentage": 3.8
+    }
+  },
+  "kuwaitiHousingWelfare": {
+    "applicationsPending": 93000,
+    "averageWaitYears": 12,
+    "housingLoanMaxKWD": 70000,
+    "monthlyHousingAllowanceKWD": 150,
+    "governmentPlotSizeM2": 400,
+    "newCitiesUnderDevelopment": [
+      "South Saad Al-Abdullah",
+      "South Sabah Al-Ahmad",
+      "Al-Mutlaa City",
+      "Jaber Al-Ahmad City (Phase 2)",
+      "South Al-Khiran"
+    ],
+    "source": "Public Authority for Housing Welfare"
+  },
+  "averageRentKWD": {
+    "oneBedApartment": 280,
+    "twoBedApartment": 400,
+    "threeBedApartment": 520,
+    "smallVilla": 800,
+    "largeVilla": 1300,
+    "note": "Monthly rent in KWD, 2024 average across all governorates"
+  },
+  "byGovernorate": [
+    {
+      "governorate": "Capital",
+      "totalUnits": 55200,
+      "apartments": 38600,
+      "villasHouses": 13800,
+      "averageRentKWD": 380,
+      "occupancyRate": 89.1
+    },
+    {
+      "governorate": "Hawalli",
+      "totalUnits": 98700,
+      "apartments": 79000,
+      "villasHouses": 16500,
+      "averageRentKWD": 350,
+      "occupancyRate": 92.4
+    },
+    {
+      "governorate": "Farwaniya",
+      "totalUnits": 105300,
+      "apartments": 76400,
+      "villasHouses": 22100,
+      "averageRentKWD": 280,
+      "occupancyRate": 91.8
+    },
+    {
+      "governorate": "Mubarak Al-Kabeer",
+      "totalUnits": 42600,
+      "apartments": 18200,
+      "villasHouses": 22800,
+      "averageRentKWD": 420,
+      "occupancyRate": 86.7
+    },
+    {
+      "governorate": "Ahmadi",
+      "totalUnits": 72800,
+      "apartments": 38400,
+      "villasHouses": 29600,
+      "averageRentKWD": 300,
+      "occupancyRate": 87.2
+    },
+    {
+      "governorate": "Jahra",
+      "totalUnits": 43900,
+      "apartments": 17200,
+      "villasHouses": 23000,
+      "averageRentKWD": 250,
+      "occupancyRate": 83.5
+    }
+  ]
+}

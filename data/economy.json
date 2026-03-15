@@ -1,0 +1,163 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "Central Bank of Kuwait (CBK), Kuwait CSB, IMF, World Bank, OPEC",
+  "gdp": {
+    "nominalBillionUSD": 161.8,
+    "nominalPerCapitaUSD": 31750,
+    "pppBillionUSD": 233.5,
+    "pppPerCapitaUSD": 45810,
+    "realGrowthRatePercent": 2.4,
+    "year": 2024,
+    "source": "IMF World Economic Outlook"
+  },
+  "gdpComposition": {
+    "oilSector": {
+      "percentageOfGDP": 48.2,
+      "percentageOfGovernmentRevenue": 88.5,
+      "percentageOfExports": 91.3
+    },
+    "nonOilSector": {
+      "percentageOfGDP": 51.8,
+      "majorComponents": [
+        { "sector": "Financial Services", "percentageOfGDP": 9.8 },
+        { "sector": "Real Estate", "percentageOfGDP": 7.2 },
+        { "sector": "Manufacturing", "percentageOfGDP": 6.5 },
+        { "sector": "Trade & Hospitality", "percentageOfGDP": 7.4 },
+        { "sector": "Transport & Communications", "percentageOfGDP": 5.8 },
+        { "sector": "Construction", "percentageOfGDP": 3.8 },
+        { "sector": "Government Services", "percentageOfGDP": 8.1 },
+        { "sector": "Other", "percentageOfGDP": 3.2 }
+      ]
+    }
+  },
+  "oil": {
+    "provenReservesBillionBarrels": 101.5,
+    "dailyProductionMillionBarrels": 2.68,
+    "opecQuotaMillionBarrels": 2.676,
+    "refiningCapacityBarrelsPerDay": 1420000,
+    "oilPriceAssumptionBudgetUSD": 70,
+    "majorOilFields": ["Burgan", "Raudhatain", "Sabriya", "Minagish", "Umm Gudair"],
+    "kuwaitPetroleumCorporation": {
+      "subsidiaries": [
+        "Kuwait Oil Company (KOC)",
+        "Kuwait National Petroleum Company (KNPC)",
+        "Kuwait Gulf Oil Company (KGOC)",
+        "Kuwait Integrated Petroleum Industries Company (KIPIC)",
+        "Petrochemical Industries Company (PIC)"
+      ]
+    },
+    "source": "OPEC, KPC Annual Report"
+  },
+  "currency": {
+    "name": "Kuwaiti Dinar",
+    "code": "KWD",
+    "symbol": "\u062f.\u0643",
+    "exchangeRateToUSD": 0.307,
+    "note": "Highest valued currency in the world",
+    "peggedTo": "Undisclosed basket of currencies (weighted towards USD)",
+    "source": "Central Bank of Kuwait"
+  },
+  "inflation": {
+    "cpiAnnualPercent": 3.2,
+    "year": 2024,
+    "foodInflationPercent": 4.8,
+    "housingInflationPercent": 2.1,
+    "source": "CSB / Central Bank of Kuwait"
+  },
+  "trade": {
+    "totalExportsBillionUSD": 75.2,
+    "totalImportsBillionUSD": 32.8,
+    "tradeBalanceBillionUSD": 42.4,
+    "topExportDestinations": [
+      { "country": "China", "percentage": 26.8 },
+      { "country": "India", "percentage": 15.2 },
+      { "country": "South Korea", "percentage": 12.6 },
+      { "country": "Japan", "percentage": 10.1 },
+      { "country": "Taiwan", "percentage": 5.8 },
+      { "country": "United States", "percentage": 4.2 }
+    ],
+    "topImportSources": [
+      { "country": "China", "percentage": 17.5 },
+      { "country": "United Arab Emirates", "percentage": 12.8 },
+      { "country": "United States", "percentage": 9.2 },
+      { "country": "Saudi Arabia", "percentage": 7.1 },
+      { "country": "Japan", "percentage": 5.9 },
+      { "country": "India", "percentage": 5.4 },
+      { "country": "Germany", "percentage": 4.6 }
+    ],
+    "year": 2024,
+    "source": "CSB / IMF Direction of Trade"
+  },
+  "foreignReserves": {
+    "centralBankReservesBillionUSD": 48.2,
+    "kuwaitInvestmentAuthorityEstimatedBillionUSD": 923,
+    "kiaNote": "The Kuwait Investment Authority (KIA) manages the Future Generations Fund (est. 1976) and the General Reserve Fund. It is one of the oldest and largest sovereign wealth funds in the world.",
+    "source": "CBK, Sovereign Wealth Fund Institute"
+  },
+  "laborMarket": {
+    "totalWorkforce": 2850000,
+    "kuwaitiWorkforce": 460000,
+    "nonKuwaitiWorkforce": 2390000,
+    "unemploymentRateKuwaiti": 4.8,
+    "unemploymentRateOverall": 2.1,
+    "publicSectorKuwaitiPercent": 78,
+    "privateSectorKuwaitiPercent": 22,
+    "minimumWageKWD": null,
+    "averageMonthlyWageKWD": {
+      "kuwaiti": 1820,
+      "nonKuwaiti": 285,
+      "source": "CSB 2024"
+    },
+    "source": "PACI, CSB"
+  },
+  "budget": {
+    "revenuesBillionKWD": 21.8,
+    "expendituresBillionKWD": 24.3,
+    "deficitBillionKWD": -2.5,
+    "fiscalYear": "2024/2025",
+    "salariesSubsidiesPercent": 71,
+    "capitalSpendingPercent": 13,
+    "source": "Ministry of Finance"
+  },
+  "stockMarket": {
+    "name": "Boursa Kuwait",
+    "established": 1977,
+    "listedCompanies": 147,
+    "marketCapBillionUSD": 135,
+    "majorIndices": ["All Share Index", "Premier Market Index", "Main Market Index"],
+    "msciFTSEClassification": "Emerging Market",
+    "source": "Boursa Kuwait"
+  },
+  "majorEconomicProjects": [
+    {
+      "name": "New Kuwait (Kuwait Vision 2035)",
+      "description": "Strategic plan to transform Kuwait into a regional financial and commercial hub. Includes major infrastructure, healthcare, and education investments.",
+      "estimatedValueBillionUSD": 100
+    },
+    {
+      "name": "Al-Zour Refinery & Petrochemical Complex",
+      "description": "One of the largest refinery projects in the world, with capacity of 615,000 barrels per day.",
+      "status": "Operational"
+    },
+    {
+      "name": "Silk City (Madinat Al-Hareer)",
+      "description": "Planned mega-city in Subiya covering 250 km2, featuring Burj Mubarak (1001m planned tower).",
+      "status": "In planning"
+    },
+    {
+      "name": "Kuwait Metro",
+      "description": "Planned metro rail system with multiple lines connecting key areas.",
+      "status": "In planning"
+    },
+    {
+      "name": "Mubarak Al-Kabeer Port (Boubyan Island)",
+      "description": "Major port development to diversify the economy and boost non-oil trade.",
+      "status": "Under construction"
+    },
+    {
+      "name": "South Al-Mutlaa City",
+      "description": "Major residential city development for 400,000 residents.",
+      "status": "Under construction"
+    }
+  ]
+}

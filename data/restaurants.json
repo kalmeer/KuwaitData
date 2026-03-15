@@ -1,0 +1,110 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "Kuwait Municipality, Euromonitor, Statista, Kuwait CSB, Industry Reports",
+  "totalRestaurants": 3420,
+  "totalFoodServiceOutlets": 5850,
+  "byType": [
+    {
+      "type": "Fast Food / Quick Service",
+      "typeAr": "\u0648\u062c\u0628\u0627\u062a \u0633\u0631\u064a\u0639\u0629",
+      "count": 1480,
+      "percentage": 43.3
+    },
+    {
+      "type": "Casual Dining",
+      "typeAr": "\u0645\u0637\u0627\u0639\u0645 \u0639\u0627\u0626\u0644\u064a\u0629",
+      "count": 860,
+      "percentage": 25.1
+    },
+    {
+      "type": "Cafes & Coffee Shops",
+      "typeAr": "\u0645\u0642\u0627\u0647\u064a",
+      "count": 1150,
+      "percentage": 33.6,
+      "note": "Includes standalone cafes and coffee chains"
+    },
+    {
+      "type": "Fine Dining",
+      "typeAr": "\u0645\u0637\u0627\u0639\u0645 \u0631\u0627\u0642\u064a\u0629",
+      "count": 145,
+      "percentage": 4.2
+    },
+    {
+      "type": "Bakeries & Pastries",
+      "typeAr": "\u0645\u062e\u0627\u0628\u0632 \u0648\u062d\u0644\u0648\u064a\u0627\u062a",
+      "count": 620,
+      "percentage": 18.1
+    },
+    {
+      "type": "Food Trucks & Kiosks",
+      "typeAr": "\u0639\u0631\u0628\u0627\u062a \u0637\u0639\u0627\u0645 \u0648\u0623\u0643\u0634\u0627\u0643",
+      "count": 195,
+      "percentage": 5.7
+    }
+  ],
+  "popularChains": [
+    { "name": "McDonald's", "outlets": 78, "origin": "USA" },
+    { "name": "KFC", "outlets": 62, "origin": "USA" },
+    { "name": "Burger King", "outlets": 48, "origin": "USA" },
+    { "name": "Hardee's", "outlets": 35, "origin": "USA" },
+    { "name": "Pizza Hut", "outlets": 42, "origin": "USA" },
+    { "name": "Starbucks", "outlets": 68, "origin": "USA" },
+    { "name": "Costa Coffee", "outlets": 32, "origin": "UK" },
+    { "name": "Tim Hortons", "outlets": 22, "origin": "Canada" },
+    { "name": "Caribou Coffee", "outlets": 18, "origin": "USA" },
+    { "name": "Elevation Burger", "outlets": 15, "origin": "USA" },
+    { "name": "Subway", "outlets": 38, "origin": "USA" },
+    { "name": "Popeyes", "outlets": 24, "origin": "USA" },
+    { "name": "Shake Shack", "outlets": 12, "origin": "USA" },
+    { "name": "The Cheesecake Factory", "outlets": 3, "origin": "USA" },
+    { "name": "P.F. Chang's", "outlets": 4, "origin": "USA" },
+    { "name": "Al-Boom Steak", "outlets": 3, "origin": "Kuwait" },
+    { "name": "Mais Alghanim", "outlets": 6, "origin": "Kuwait" },
+    { "name": "Le Notre", "outlets": 5, "origin": "Kuwait" },
+    { "name": "Boutique by Le Notre", "outlets": 4, "origin": "Kuwait" },
+    { "name": "Abdulwahab Lebanese", "outlets": 3, "origin": "Kuwait" }
+  ],
+  "localChains": [
+    { "name": "Mais Alghanim", "outlets": 6, "cuisine": "Kuwaiti/Middle Eastern" },
+    { "name": "Solo", "outlets": 8, "cuisine": "Italian" },
+    { "name": "BarBQ Tonight", "outlets": 4, "cuisine": "Pakistani/Grill" },
+    { "name": "Al-Moulinrouge", "outlets": 3, "cuisine": "French" },
+    { "name": "Slider Station", "outlets": 7, "cuisine": "Burgers" },
+    { "name": "Sushi Q", "outlets": 3, "cuisine": "Japanese" }
+  ],
+  "marketValue": {
+    "totalBillionUSD": 3.54,
+    "year": 2025,
+    "growthRatePercent": 6.8,
+    "projectedBillionUSD2028": 4.32,
+    "source": "Euromonitor / Statista"
+  },
+  "employment": {
+    "totalWorkers": 65000,
+    "percentageExpatriate": 88,
+    "percentageKuwaiti": 12,
+    "source": "Kuwait CSB"
+  },
+  "foodDelivery": {
+    "totalAppUsers": 680000,
+    "monthlyOrders": 2650000,
+    "popularApps": [
+      { "name": "Talabat", "marketSharePercent": 52 },
+      { "name": "Carriage", "marketSharePercent": 22 },
+      { "name": "Deliveroo", "marketSharePercent": 14 },
+      { "name": "Others", "marketSharePercent": 12 }
+    ],
+    "averageOrderValueKWD": 3.8,
+    "deliveryMarketValueMillionUSD": 520,
+    "yearOverYearGrowthPercent": 14.2,
+    "source": "Industry reports, Statista 2024"
+  },
+  "cuisinePopularity": [
+    { "cuisine": "Middle Eastern / Arabic", "percentage": 32 },
+    { "cuisine": "Indian / South Asian", "percentage": 18 },
+    { "cuisine": "American / Fast Food", "percentage": 22 },
+    { "cuisine": "Asian (Chinese, Japanese, Thai)", "percentage": 12 },
+    { "cuisine": "Italian / Mediterranean", "percentage": 9 },
+    { "cuisine": "Other", "percentage": 7 }
+  ]
+}

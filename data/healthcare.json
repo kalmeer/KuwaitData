@@ -1,0 +1,173 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "Kuwait Ministry of Health (MOH), CSB, World Health Organization (WHO), World Bank",
+  "overview": {
+    "lifeExpectancy": {
+      "total": 79.2,
+      "male": 77.4,
+      "female": 81.3,
+      "year": 2024,
+      "source": "WHO / World Bank"
+    },
+    "healthExpenditurePercentGDP": 5.4,
+    "healthExpenditurePerCapitaUSD": 2870,
+    "infantMortalityPer1000": 6.8,
+    "maternalMortalityPer100000": 12,
+    "source": "World Bank 2024"
+  },
+  "hospitals": {
+    "total": 42,
+    "public": 18,
+    "private": 24,
+    "totalBeds": 9850,
+    "bedsPerThousand": 1.93,
+    "icuBeds": 820,
+    "majorPublicHospitals": [
+      {
+        "name": "Mubarak Al-Kabeer Hospital",
+        "nameAr": "\u0645\u0633\u062a\u0634\u0641\u0649 \u0645\u0628\u0627\u0631\u0643 \u0627\u0644\u0643\u0628\u064a\u0631",
+        "location": "Jabriya, Hawalli",
+        "beds": 650,
+        "specialties": "General, Teaching Hospital",
+        "established": 1982
+      },
+      {
+        "name": "Al-Amiri Hospital",
+        "nameAr": "\u0627\u0644\u0645\u0633\u062a\u0634\u0641\u0649 \u0627\u0644\u0623\u0645\u064a\u0631\u064a",
+        "location": "Kuwait City, Capital",
+        "beds": 450,
+        "specialties": "General, Emergency",
+        "established": 1949
+      },
+      {
+        "name": "Al-Sabah Hospital",
+        "nameAr": "\u0645\u0633\u062a\u0634\u0641\u0649 \u0627\u0644\u0635\u0628\u0627\u062d",
+        "location": "Shuwaikh, Capital",
+        "beds": 520,
+        "specialties": "General, Surgery",
+        "established": 1962
+      },
+      {
+        "name": "Al-Adan Hospital",
+        "nameAr": "\u0645\u0633\u062a\u0634\u0641\u0649 \u0627\u0644\u0639\u062f\u0627\u0646",
+        "location": "Adan, Mubarak Al-Kabeer",
+        "beds": 580,
+        "specialties": "General",
+        "established": 1981
+      },
+      {
+        "name": "Al-Farwaniya Hospital",
+        "nameAr": "\u0645\u0633\u062a\u0634\u0641\u0649 \u0627\u0644\u0641\u0631\u0648\u0627\u0646\u064a\u0629",
+        "location": "Farwaniya",
+        "beds": 620,
+        "specialties": "General",
+        "established": 1984
+      },
+      {
+        "name": "Al-Jahra Hospital",
+        "nameAr": "\u0645\u0633\u062a\u0634\u0641\u0649 \u0627\u0644\u062c\u0647\u0631\u0627\u0621",
+        "location": "Jahra",
+        "beds": 510,
+        "specialties": "General",
+        "established": 1975
+      },
+      {
+        "name": "Maternity Hospital",
+        "nameAr": "\u0645\u0633\u062a\u0634\u0641\u0649 \u0627\u0644\u0648\u0644\u0627\u062f\u0629",
+        "location": "Shuwaikh, Capital",
+        "beds": 400,
+        "specialties": "Obstetrics, Gynecology, Neonatal",
+        "established": 1970
+      },
+      {
+        "name": "Chest Diseases Hospital",
+        "nameAr": "\u0645\u0633\u062a\u0634\u0641\u0649 \u0627\u0644\u0623\u0645\u0631\u0627\u0636 \u0627\u0644\u0635\u062f\u0631\u064a\u0629",
+        "location": "Shuwaikh, Capital",
+        "beds": 280,
+        "specialties": "Pulmonology, Respiratory",
+        "established": 1964
+      },
+      {
+        "name": "Ibn Sina Hospital",
+        "nameAr": "\u0645\u0633\u062a\u0634\u0641\u0649 \u0627\u0628\u0646 \u0633\u064a\u0646\u0627",
+        "location": "Shuwaikh, Capital",
+        "beds": 380,
+        "specialties": "Neurology, Neurosurgery",
+        "established": 1976
+      },
+      {
+        "name": "Kuwait Cancer Control Center",
+        "nameAr": "\u0645\u0631\u0643\u0632 \u0627\u0644\u0643\u0648\u064a\u062a \u0644\u0645\u0643\u0627\u0641\u062d\u0629 \u0627\u0644\u0633\u0631\u0637\u0627\u0646",
+        "location": "Shuwaikh, Capital",
+        "beds": 260,
+        "specialties": "Oncology",
+        "established": 1968
+      },
+      {
+        "name": "Jaber Al-Ahmad Al-Sabah Hospital",
+        "nameAr": "\u0645\u0633\u062a\u0634\u0641\u0649 \u062c\u0627\u0628\u0631 \u0627\u0644\u0623\u062d\u0645\u062f \u0627\u0644\u0635\u0628\u0627\u062d",
+        "location": "South Surra",
+        "beds": 1168,
+        "specialties": "Multi-specialty, Largest hospital in Kuwait",
+        "established": 2018
+      },
+      {
+        "name": "Sheikh Jaber Al-Ahmad Al-Sabah (NBK Children's Hospital)",
+        "nameAr": "\u0645\u0633\u062a\u0634\u0641\u0649 \u0627\u0644\u0623\u0637\u0641\u0627\u0644",
+        "location": "Shuwaikh, Capital",
+        "beds": 320,
+        "specialties": "Pediatrics",
+        "established": 2017
+      }
+    ],
+    "majorPrivateHospitals": [
+      { "name": "Dar Al-Shifa Hospital", "location": "Hawalli", "beds": 120 },
+      { "name": "Hadi Hospital", "location": "Jabriya", "beds": 85 },
+      { "name": "Royale Hayat Hospital", "location": "Salmiya", "beds": 75 },
+      { "name": "Al-Salam International Hospital", "location": "Salmiya", "beds": 100 },
+      { "name": "Taiba Hospital", "location": "Hawalli", "beds": 90 },
+      { "name": "London Hospital", "location": "Hawalli", "beds": 60 },
+      { "name": "New Mowasat Hospital", "location": "Salmiya", "beds": 125 },
+      { "name": "International Clinic", "location": "Salmiya", "beds": 70 },
+      { "name": "Al-Seef Hospital", "location": "Sabah Al-Salem", "beds": 80 }
+    ]
+  },
+  "primaryHealthCare": {
+    "healthCenters": 107,
+    "polyclinics": 22,
+    "dentalClinics": 85,
+    "diabetesClinics": 18,
+    "distributionByGovernorate": [
+      { "governorate": "Capital", "centers": 14 },
+      { "governorate": "Hawalli", "centers": 20 },
+      { "governorate": "Farwaniya", "centers": 26 },
+      { "governorate": "Mubarak Al-Kabeer", "centers": 12 },
+      { "governorate": "Ahmadi", "centers": 20 },
+      { "governorate": "Jahra", "centers": 15 }
+    ]
+  },
+  "pharmacies": {
+    "total": 1050,
+    "public": 150,
+    "private": 900,
+    "source": "Ministry of Health"
+  },
+  "workforce": {
+    "totalDoctors": 9800,
+    "doctorsPerThousand": 1.92,
+    "totalNurses": 22400,
+    "nursesPerThousand": 4.4,
+    "totalDentists": 2150,
+    "totalPharmacists": 3100,
+    "totalAlliedHealth": 14500,
+    "percentageKuwaiti": 22,
+    "percentageExpatriate": 78,
+    "source": "MOH Statistics 2024"
+  },
+  "healthInsurance": {
+    "mandatoryForExpats": true,
+    "annualPremiumKWD": 130,
+    "freeForCitizens": true,
+    "note": "Kuwait provides free comprehensive healthcare to all Kuwaiti citizens through public hospitals and health centers."
+  }
+}

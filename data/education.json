@@ -1,0 +1,159 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "Kuwait Ministry of Education, Private Universities Council, CSB, UNESCO",
+  "overview": {
+    "literacyRate": {
+      "total": 96.5,
+      "male": 97.1,
+      "female": 95.8,
+      "unit": "percent",
+      "year": 2024,
+      "source": "UNESCO / World Bank"
+    },
+    "educationSystemType": "K-12 with 4 stages: Kindergarten (2 years), Primary (5 years), Intermediate (4 years), Secondary (3 years)",
+    "educationSpendingPercentGDP": 6.1,
+    "languageOfInstruction": "Arabic (public), English (private/international)"
+  },
+  "schools": {
+    "total": 1420,
+    "publicSchools": {
+      "total": 638,
+      "kindergarten": 112,
+      "primary": 258,
+      "intermediate": 158,
+      "secondary": 110,
+      "students": 355000,
+      "teachers": 48500
+    },
+    "privateSchools": {
+      "total": 582,
+      "arabicCurriculum": 245,
+      "bilingualSchools": 87,
+      "students": 312000,
+      "teachers": 32000
+    },
+    "internationalSchools": {
+      "total": 200,
+      "bySystem": [
+        { "system": "British", "count": 48 },
+        { "system": "American", "count": 42 },
+        { "system": "Indian (CBSE/ISC)", "count": 52 },
+        { "system": "Pakistani", "count": 18 },
+        { "system": "Filipino", "count": 12 },
+        { "system": "French", "count": 5 },
+        { "system": "IB (International Baccalaureate)", "count": 8 },
+        { "system": "Other", "count": 15 }
+      ],
+      "students": 178000,
+      "teachers": 18200
+    }
+  },
+  "totalStudents": 845000,
+  "totalTeachers": 98700,
+  "studentTeacherRatio": 8.6,
+  "universities": {
+    "total": 18,
+    "public": [
+      {
+        "name": "Kuwait University",
+        "nameAr": "\u062c\u0627\u0645\u0639\u0629 \u0627\u0644\u0643\u0648\u064a\u062a",
+        "established": 1966,
+        "students": 42000,
+        "colleges": 16,
+        "description": "First and largest public university in Kuwait."
+      },
+      {
+        "name": "Abdullah Al-Salem University",
+        "nameAr": "\u062c\u0627\u0645\u0639\u0629 \u0639\u0628\u062f\u0627\u0644\u0644\u0647 \u0627\u0644\u0633\u0627\u0644\u0645",
+        "established": 2023,
+        "students": 5500,
+        "colleges": 6,
+        "description": "Newly established public university focusing on science and technology."
+      },
+      {
+        "name": "Public Authority for Applied Education and Training (PAAET)",
+        "nameAr": "\u0627\u0644\u0647\u064a\u0626\u0629 \u0627\u0644\u0639\u0627\u0645\u0629 \u0644\u0644\u062a\u0639\u0644\u064a\u0645 \u0627\u0644\u062a\u0637\u0628\u064a\u0642\u064a \u0648\u0627\u0644\u062a\u062f\u0631\u064a\u0628",
+        "established": 1982,
+        "students": 54000,
+        "institutes": 12,
+        "description": "Vocational and applied education institution with multiple colleges and training institutes."
+      }
+    ],
+    "private": [
+      {
+        "name": "American University of Kuwait (AUK)",
+        "established": 2004,
+        "students": 3200
+      },
+      {
+        "name": "Gulf University for Science and Technology (GUST)",
+        "established": 2002,
+        "students": 4800
+      },
+      {
+        "name": "American University of the Middle East (AUM)",
+        "established": 2008,
+        "students": 7500
+      },
+      {
+        "name": "Arab Open University (AOU)",
+        "established": 2002,
+        "students": 5200
+      },
+      {
+        "name": "Australian College of Kuwait (ACK)",
+        "established": 2004,
+        "students": 2800
+      },
+      {
+        "name": "Kuwait International Law School (KILAW)",
+        "established": 2008,
+        "students": 1100
+      },
+      {
+        "name": "Kuwait College of Science and Technology (KCST)",
+        "established": 2013,
+        "students": 2200
+      },
+      {
+        "name": "Box Hill College Kuwait",
+        "established": 2007,
+        "students": 1400
+      },
+      {
+        "name": "Algonquin College Kuwait",
+        "established": 2016,
+        "students": 800
+      },
+      {
+        "name": "Maastricht School of Management Kuwait",
+        "established": 2003,
+        "students": 600
+      }
+    ]
+  },
+  "totalUniversityStudents": 131100,
+  "studentsAbroadScholarship": {
+    "total": 14500,
+    "topDestinations": [
+      { "country": "United States", "students": 4200 },
+      { "country": "United Kingdom", "students": 3800 },
+      { "country": "Australia", "students": 1900 },
+      { "country": "Egypt", "students": 1200 },
+      { "country": "Bahrain", "students": 900 },
+      { "country": "Jordan", "students": 800 },
+      { "country": "Ireland", "students": 600 },
+      { "country": "Canada", "students": 500 },
+      { "country": "Other", "students": 600 }
+    ],
+    "source": "Ministry of Higher Education"
+  },
+  "byGovernorate": [
+    { "governorate": "Capital", "publicSchools": 98, "privateSchools": 82, "students": 108000 },
+    { "governorate": "Hawalli", "publicSchools": 125, "privateSchools": 165, "students": 192000 },
+    { "governorate": "Farwaniya", "publicSchools": 155, "privateSchools": 148, "students": 225000 },
+    { "governorate": "Mubarak Al-Kabeer", "publicSchools": 72, "privateSchools": 52, "students": 95000 },
+    { "governorate": "Ahmadi", "publicSchools": 108, "privateSchools": 85, "students": 142000 },
+    { "governorate": "Jahra", "publicSchools": 80, "privateSchools": 50, "students": 83000 }
+  ]
+}

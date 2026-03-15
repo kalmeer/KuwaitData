@@ -1,0 +1,171 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "PACI (Public Authority for Civil Information), Kuwait CSB (Central Statistical Bureau), World Bank",
+  "totalPopulation": 5096170,
+  "breakdown": {
+    "kuwaiti": {
+      "total": 1554307,
+      "male": 771420,
+      "female": 782887,
+      "percentageOfTotal": 30.5
+    },
+    "nonKuwaiti": {
+      "total": 3541863,
+      "male": 2321640,
+      "female": 1220223,
+      "percentageOfTotal": 69.5
+    }
+  },
+  "gender": {
+    "male": {
+      "total": 3093060,
+      "percentage": 60.7
+    },
+    "female": {
+      "total": 2003110,
+      "percentage": 39.3
+    }
+  },
+  "ageGroups": [
+    {
+      "group": "0-14",
+      "total": 1096800,
+      "percentage": 21.5,
+      "male": 561200,
+      "female": 535600
+    },
+    {
+      "group": "15-24",
+      "total": 601350,
+      "percentage": 11.8,
+      "male": 327400,
+      "female": 273950
+    },
+    {
+      "group": "25-34",
+      "total": 1224280,
+      "percentage": 24.0,
+      "male": 833700,
+      "female": 390580
+    },
+    {
+      "group": "35-44",
+      "total": 1101430,
+      "percentage": 21.6,
+      "male": 753200,
+      "female": 348230
+    },
+    {
+      "group": "45-54",
+      "total": 632100,
+      "percentage": 12.4,
+      "male": 412300,
+      "female": 219800
+    },
+    {
+      "group": "55-64",
+      "total": 298710,
+      "percentage": 5.9,
+      "male": 147060,
+      "female": 151650
+    },
+    {
+      "group": "65+",
+      "total": 141500,
+      "percentage": 2.8,
+      "male": 58200,
+      "female": 83300
+    }
+  ],
+  "populationGrowthRate": {
+    "value": 1.35,
+    "unit": "percent",
+    "year": 2024,
+    "source": "World Bank / PACI"
+  },
+  "populationDensity": {
+    "value": 286,
+    "unit": "personsPerKm2",
+    "totalAreaKm2": 17818
+  },
+  "medianAge": {
+    "total": 29.7,
+    "male": 31.1,
+    "female": 27.4,
+    "year": 2024
+  },
+  "topNationalities": [
+    {
+      "nationality": "Indian",
+      "population": 1062000,
+      "percentage": 20.8
+    },
+    {
+      "nationality": "Egyptian",
+      "population": 650000,
+      "percentage": 12.8
+    },
+    {
+      "nationality": "Bangladeshi",
+      "population": 420000,
+      "percentage": 8.2
+    },
+    {
+      "nationality": "Filipino",
+      "population": 280000,
+      "percentage": 5.5
+    },
+    {
+      "nationality": "Sri Lankan",
+      "population": 195000,
+      "percentage": 3.8
+    },
+    {
+      "nationality": "Pakistani",
+      "population": 155000,
+      "percentage": 3.0
+    },
+    {
+      "nationality": "Nepali",
+      "population": 98000,
+      "percentage": 1.9
+    },
+    {
+      "nationality": "Syrian",
+      "population": 145000,
+      "percentage": 2.8
+    },
+    {
+      "nationality": "Ethiopian",
+      "population": 75000,
+      "percentage": 1.5
+    },
+    {
+      "nationality": "Jordanian/Palestinian",
+      "population": 65000,
+      "percentage": 1.3
+    },
+    {
+      "nationality": "Other Arab",
+      "population": 185000,
+      "percentage": 3.6
+    },
+    {
+      "nationality": "Other",
+      "population": 211863,
+      "percentage": 4.2
+    }
+  ],
+  "historicalPopulation": [
+    { "year": 1990, "total": 2141465 },
+    { "year": 1995, "total": 1575983 },
+    { "year": 2000, "total": 1906231 },
+    { "year": 2005, "total": 2419167 },
+    { "year": 2010, "total": 3065850 },
+    { "year": 2015, "total": 4052584 },
+    { "year": 2020, "total": 4270571 },
+    { "year": 2023, "total": 4859000 },
+    { "year": 2024, "total": 4972000 },
+    { "year": 2025, "total": 5096170 }
+  ]
+}

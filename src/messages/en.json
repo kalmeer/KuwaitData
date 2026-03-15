@@ -1,0 +1,140 @@
+{
+  "nav": {
+    "home": "Home",
+    "map": "Map",
+    "categories": "Categories",
+    "compare": "Compare",
+    "about": "About",
+    "search": "Search"
+  },
+  "hero": {
+    "title": "Kuwait in Numbers",
+    "subtitle": "Your Gateway to Kuwait's Data",
+    "description": "Explore comprehensive statistics about Kuwait's population, housing, economy, and more. Visualize data across all six governorates."
+  },
+  "categories": {
+    "population": "Population",
+    "housing": "Housing",
+    "areas": "Areas",
+    "restaurants": "Restaurants",
+    "markets": "Markets",
+    "education": "Education",
+    "healthcare": "Healthcare",
+    "economy": "Economy"
+  },
+  "common": {
+    "lastUpdated": "Last Updated",
+    "source": "Source",
+    "noData": "No data available",
+    "comingSoon": "Coming Soon",
+    "share": "Share",
+    "export": "Export",
+    "compare": "Compare",
+    "viewAll": "View All",
+    "viewDetails": "View Details",
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "language": "Language",
+    "theme": "Theme",
+    "darkMode": "Dark Mode",
+    "lightMode": "Light Mode"
+  },
+  "stats": {
+    "totalPopulation": "Total Population",
+    "kuwaiti": "Kuwaiti",
+    "nonKuwaiti": "Non-Kuwaiti",
+    "male": "Male",
+    "female": "Female",
+    "households": "Households",
+    "averageHouseholdSize": "Average Household Size",
+    "totalHousingUnits": "Total Housing Units",
+    "apartments": "Apartments",
+    "houses": "Houses",
+    "totalArea": "Total Area",
+    "populationDensity": "Population Density",
+    "numberOfAreas": "Number of Areas",
+    "totalRestaurants": "Total Restaurants",
+    "totalMarkets": "Total Markets",
+    "totalSchools": "Total Schools",
+    "totalHospitals": "Total Hospitals",
+    "totalClinics": "Total Clinics",
+    "gdp": "GDP",
+    "gdpPerCapita": "GDP Per Capita",
+    "governorate": "Governorate",
+    "governorates": "Governorates",
+    "area": "Area",
+    "count": "Count",
+    "percentage": "Percentage",
+    "rank": "Rank",
+    "value": "Value",
+    "growth": "Growth",
+    "perSqKm": "per km²"
+  },
+  "footer": {
+    "description": "KuwaitData is an open-source platform providing accessible statistics about Kuwait.",
+    "rights": "All rights reserved.",
+    "dataSource": "Data sourced from official Kuwaiti government statistics.",
+    "madeWith": "Made with",
+    "forKuwait": "for Kuwait"
+  },
+  "search": {
+    "placeholder": "Search areas, categories, statistics...",
+    "noResults": "No results found",
+    "recentSearches": "Recent Searches"
+  },
+  "compare": {
+    "title": "Compare Governorates",
+    "description": "Compare statistics across Kuwait's governorates side by side.",
+    "selectGovernorate": "Select Governorate",
+    "selectCategory": "Select Category",
+    "addGovernorate": "Add Governorate",
+    "removeGovernorate": "Remove",
+    "noSelection": "Select at least two governorates to compare"
+  },
+  "about": {
+    "title": "About KuwaitData",
+    "description": "KuwaitData is a comprehensive statistics portal dedicated to making Kuwait's data accessible and easy to explore.",
+    "mission": "Our Mission",
+    "missionText": "To provide transparent, accessible, and beautifully visualized data about Kuwait, empowering citizens, researchers, and decision-makers with reliable information.",
+    "dataSourcesTitle": "Data Sources",
+    "dataSourcesText": "Our data is sourced from official Kuwaiti government agencies including the Central Statistical Bureau, Public Authority for Civil Information, and other governmental bodies.",
+    "openSource": "Open Source",
+    "openSourceText": "This project is open source. We welcome contributions from the community to improve and expand the platform.",
+    "contact": "Contact Us",
+    "contactText": "Have questions or suggestions? We'd love to hear from you."
+  },
+  "area": {
+    "title": "Area Details",
+    "overview": "Overview",
+    "demographics": "Demographics",
+    "facilities": "Facilities",
+    "backToGovernorate": "Back to Governorate",
+    "backToMap": "Back to Map",
+    "selectGovernorate": "Select a Governorate",
+    "allAreas": "All Areas",
+    "areaCount": "{count} areas"
+  },
+  "map": {
+    "title": "Kuwait Map",
+    "description": "Explore Kuwait's governorates and areas on an interactive map.",
+    "zoomIn": "Zoom In",
+    "zoomOut": "Zoom Out",
+    "resetView": "Reset View",
+    "satellite": "Satellite",
+    "terrain": "Terrain",
+    "clickToExplore": "Click a governorate to explore"
+  },
+  "governorates": {
+    "capital": "Al Asimah (Capital)",
+    "hawalli": "Hawalli",
+    "farwaniya": "Al Farwaniya",
+    "ahmadi": "Al Ahmadi",
+    "jahra": "Al Jahra",
+    "mubarak": "Mubarak Al-Kabeer"
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "Kuwait CSB, Ministry of Commerce & Industry, Kuwait Union of Consumer Co-operative Societies, Industry Reports",
+  "retailMarketValue": {
+    "totalBillionUSD": 22.56,
+    "year": 2025,
+    "growthRatePercent": 5.1,
+    "projectedBillionUSD2028": 26.8,
+    "eCommerceSharePercent": 8.3,
+    "source": "Statista, Euromonitor"
+  },
+  "cooperativeSocieties": {
+    "total": 76,
+    "description": "Consumer cooperative societies are a unique Kuwaiti institution. Each residential area has a co-op providing subsidized goods to local residents. Co-ops are among the largest retailers in the country.",
+    "totalBranches": 285,
+    "annualRevenueMillionKWD": 1850,
+    "memberHouseholds": 310000,
+    "averageEmployeesPerCoop": 420,
+    "majorCoops": [
+      { "name": "Mishref Co-op", "area": "Mishref", "governorate": "Hawalli" },
+      { "name": "Salmiya Co-op", "area": "Salmiya", "governorate": "Hawalli" },
+      { "name": "Kaifan Co-op", "area": "Kaifan", "governorate": "Capital" },
+      { "name": "Rawda Co-op", "area": "Rawda", "governorate": "Capital" },
+      { "name": "Surra Co-op", "area": "Surra", "governorate": "Capital" },
+      { "name": "Jahra Co-op", "area": "Jahra", "governorate": "Jahra" },
+      { "name": "Fahaheel Co-op", "area": "Fahaheel", "governorate": "Ahmadi" },
+      { "name": "Qurain Co-op", "area": "Qurain", "governorate": "Mubarak Al-Kabeer" },
+      { "name": "Farwaniya Co-op", "area": "Farwaniya", "governorate": "Farwaniya" },
+      { "name": "Sabah Al-Salem Co-op", "area": "Sabah Al-Salem", "governorate": "Mubarak Al-Kabeer" }
+    ],
+    "source": "Kuwait Union of Consumer Co-operative Societies"
+  },
+  "supermarketsHypermarkets": {
+    "totalOrganizedRetailStores": 1520,
+    "hypermarkets": 68,
+    "supermarkets": 380,
+    "convenienceGrocery": 1072,
+    "majorChains": [
+      { "name": "Lulu Hypermarket", "outlets": 14, "origin": "UAE" },
+      { "name": "Carrefour", "outlets": 8, "origin": "France" },
+      { "name": "Sultan Center", "outlets": 12, "origin": "Kuwait" },
+      { "name": "Saveco", "outlets": 7, "origin": "Kuwait" },
+      { "name": "Oncost", "outlets": 10, "origin": "Kuwait" },
+      { "name": "Monoprix", "outlets": 4, "origin": "France" },
+      { "name": "City Centre", "outlets": 5, "origin": "Kuwait" },
+      { "name": "Grand Hyper", "outlets": 6, "origin": "India/Kuwait" },
+      { "name": "Geant", "outlets": 3, "origin": "France" }
+    ]
+  },
+  "malls": {
+    "totalMajorMalls": 28,
+    "majorMalls": [
+      {
+        "name": "The Avenues",
+        "location": "Rai, Farwaniya",
+        "areaSqm": 1200000,
+        "stores": 1200,
+        "yearOpened": 2007,
+        "description": "Largest mall in Kuwait and one of the largest in the Middle East."
+      },
+      {
+        "name": "360 Mall",
+        "location": "Zahra, Hawalli",
+        "areaSqm": 110000,
+        "stores": 200,
+        "yearOpened": 2010,
+        "description": "Premium luxury mall featuring high-end brands."
+      },
+      {
+        "name": "Marina Mall",
+        "location": "Salmiya, Hawalli",
+        "areaSqm": 65000,
+        "stores": 150,
+        "yearOpened": 2006,
+        "description": "Waterfront mall with marina views."
+      },
+      {
+        "name": "Al Kout Mall",
+        "location": "Fahaheel, Ahmadi",
+        "areaSqm": 75000,
+        "stores": 180,
+        "yearOpened": 2005,
+        "description": "Seaside shopping destination in the southern part of Kuwait."
+      },
+      {
+        "name": "Gate Mall",
+        "location": "Egaila, Ahmadi",
+        "areaSqm": 68000,
+        "stores": 170,
+        "yearOpened": 2013,
+        "description": "Major retail and entertainment destination."
+      },
+      {
+        "name": "Assima Mall",
+        "location": "Kuwait City, Capital",
+        "areaSqm": 82000,
+        "stores": 200,
+        "yearOpened": 2019,
+        "description": "Modern downtown mall in the heart of Kuwait City."
+      },
+      {
+        "name": "Al Muhallab Mall",
+        "location": "Hawalli",
+        "areaSqm": 30000,
+        "stores": 85,
+        "yearOpened": 2003,
+        "description": "Popular neighborhood mall in Hawalli."
+      },
+      {
+        "name": "Laila Gallery",
+        "location": "Salmiya, Hawalli",
+        "areaSqm": 22000,
+        "stores": 60,
+        "yearOpened": 2001,
+        "description": "Boutique-style mall."
+      },
+      {
+        "name": "Discovery Mall",
+        "location": "Kuwait City, Capital",
+        "areaSqm": 35000,
+        "stores": 100,
+        "yearOpened": 2008,
+        "description": "Family-oriented mall near the seafront."
+      },
+      {
+        "name": "Souq Sharq",
+        "location": "Sharq, Capital",
+        "areaSqm": 42000,
+        "stores": 115,
+        "yearOpened": 2000,
+        "description": "Waterfront mall in the Sharq business district."
+      },
+      {
+        "name": "Al Fanar Mall",
+        "location": "Salmiya, Hawalli",
+        "areaSqm": 20000,
+        "stores": 60,
+        "yearOpened": 1998,
+        "description": "One of the older established malls."
+      },
+      {
+        "name": "Murooj Complex",
+        "location": "Kuwait City, Capital",
+        "areaSqm": 48000,
+        "stores": 120,
+        "yearOpened": 2012,
+        "description": "Mixed-use complex in the city center."
+      },
+      {
+        "name": "Awtad Mall",
+        "location": "Jahra",
+        "areaSqm": 35000,
+        "stores": 90,
+        "yearOpened": 2016,
+        "description": "Major shopping center serving the Jahra governorate."
+      },
+      {
+        "name": "Divonne Mall",
+        "location": "Bneid Al-Gar, Capital",
+        "areaSqm": 15000,
+        "stores": 45,
+        "yearOpened": 2010,
+        "description": "Compact upscale mall."
+      },
+      {
+        "name": "Boulevard - Salmiya",
+        "location": "Salmiya, Hawalli",
+        "areaSqm": 25000,
+        "stores": 80,
+        "yearOpened": 2015,
+        "description": "Open-air lifestyle shopping center."
+      }
+    ]
+  },
+  "traditionalMarkets": {
+    "total": 12,
+    "markets": [
+      {
+        "name": "Souq Al-Mubarakiya",
+        "nameAr": "\u0633\u0648\u0642 \u0627\u0644\u0645\u0628\u0627\u0631\u0643\u064a\u0629",
+        "location": "Kuwait City, Capital",
+        "description": "Kuwait's oldest and most famous traditional market. Dates back over 200 years. Sells spices, perfumes, textiles, gold, and traditional goods.",
+        "established": "1800s"
+      },
+      {
+        "name": "Souq Al-Hareem (Women's Souq)",
+        "nameAr": "\u0633\u0648\u0642 \u0627\u0644\u062d\u0631\u064a\u0645",
+        "location": "Kuwait City, Capital",
+        "description": "Traditional market for women's clothing, fabrics, and accessories."
+      },
+      {
+        "name": "Souq Al-Dahab (Gold Souq)",
+        "nameAr": "\u0633\u0648\u0642 \u0627\u0644\u0630\u0647\u0628",
+        "location": "Kuwait City, Capital",
+        "description": "Dedicated gold and jewelry market with dozens of shops."
+      },
+      {
+        "name": "Friday Market (Souq Al-Juma'a)",
+        "nameAr": "\u0633\u0648\u0642 \u0627\u0644\u062c\u0645\u0639\u0629",
+        "location": "Rai, Farwaniya",
+        "description": "Large open-air flea market operating on Fridays. Sells electronics, furniture, animals, and miscellaneous items."
+      },
+      {
+        "name": "Souq Al-Samak (Fish Market)",
+        "nameAr": "\u0633\u0648\u0642 \u0627\u0644\u0633\u0645\u0643",
+        "location": "Sharq, Capital",
+        "description": "Fresh fish and seafood market. Recently renovated and modernized."
+      },
+      {
+        "name": "Souq Al-Maani",
+        "nameAr": "\u0633\u0648\u0642 \u0627\u0644\u0645\u0639\u0627\u0646\u064a",
+        "location": "Fahaheel, Ahmadi",
+        "description": "Traditional market in the southern Fahaheel area."
+      }
+    ]
+  }
+}
