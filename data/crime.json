@@ -1,0 +1,491 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "Kuwait Ministry of Interior (MOI), Ministry of Justice (MOJ), Global Peace Index (IEP), Numbeo, World Prison Brief, FATF, UNODC, Kuwait Fire Force (KFF)",
+  "overview": {
+    "description": "Kuwait is considered one of the safest countries in the Middle East and globally. It has a low overall crime rate, with violent crime against residents and visitors being extremely uncommon.",
+    "descriptionAr": "تُعتبر الكويت من أكثر الدول أمانًا في الشرق الأوسط والعالم. تتميز بمعدل جريمة منخفض بشكل عام، حيث تُعد الجرائم العنيفة ضد المقيمين والزوار نادرة للغاية.",
+    "overallCrimeRatePer100k": 8.2,
+    "homicideRatePer100k": 0.32,
+    "totalCriminalCasesReferred": 44580,
+    "totalCriminalCasesDisposed": 37750,
+    "year": 2024,
+    "source": "Kuwait Ministry of Justice Annual Statistical Book 2024"
+  },
+  "globalRankings": {
+    "globalPeaceIndex": {
+      "rank": 25,
+      "totalCountries": 163,
+      "score": 1.622,
+      "menaRank": 1,
+      "year": 2024,
+      "source": "Institute for Economics and Peace (IEP), Global Peace Index 2024"
+    },
+    "numbeoSafetyIndex": {
+      "safetyScore": 67.3,
+      "crimeIndex": 32.7,
+      "countryRank": 38,
+      "year": 2025,
+      "source": "Numbeo Safety Index 2025 Mid-Year"
+    },
+    "organizedCrimeIndex": {
+      "criminalityScore": 3.55,
+      "resilienceScore": 4.92,
+      "year": 2023,
+      "source": "Global Organized Crime Index (GI-TOC)"
+    }
+  },
+  "crimeTypesBreakdown": {
+    "year": 2024,
+    "source": "Kuwait Ministry of Justice Annual Statistical Book 2024, Kuwait Ministry of Interior",
+    "categories": [
+      {
+        "type": "Murder & Attempted Murder",
+        "typeAr": "القتل والشروع في القتل",
+        "cases": 10,
+        "changeFromPreviousYear": -35.0,
+        "ratePer100k": 0.2,
+        "note": "Premeditated murder and attempted murder combined"
+      },
+      {
+        "type": "Assault",
+        "typeAr": "الاعتداء",
+        "cases": 3420,
+        "changeFromPreviousYear": -8.5,
+        "ratePer100k": 67.1
+      },
+      {
+        "type": "Theft & Burglary",
+        "typeAr": "السرقة والسطو",
+        "cases": 5840,
+        "changeFromPreviousYear": 2.3,
+        "ratePer100k": 114.6,
+        "subtypes": [
+          { "type": "Petty Theft", "typeAr": "السرقة البسيطة", "cases": 3150 },
+          { "type": "Burglary", "typeAr": "السطو على المنازل", "cases": 1280 },
+          { "type": "Vehicle Theft", "typeAr": "سرقة المركبات", "cases": 890 },
+          { "type": "Shoplifting", "typeAr": "السرقة من المتاجر", "cases": 520 }
+        ]
+      },
+      {
+        "type": "Fraud & Financial Crime",
+        "typeAr": "الاحتيال والجرائم المالية",
+        "cases": 4650,
+        "changeFromPreviousYear": 12.8,
+        "ratePer100k": 91.2,
+        "subtypes": [
+          { "type": "Electronic Fraud", "typeAr": "الاحتيال الإلكتروني", "cases": 2480 },
+          { "type": "Embezzlement", "typeAr": "اختلاس", "cases": 680 },
+          { "type": "Forgery", "typeAr": "تزوير", "cases": 890 },
+          { "type": "Other Financial Crime", "typeAr": "جرائم مالية أخرى", "cases": 600 }
+        ]
+      },
+      {
+        "type": "Drug Offenses",
+        "typeAr": "جرائم المخدرات",
+        "cases": 3374,
+        "changeFromPreviousYear": 26.6,
+        "ratePer100k": 66.2,
+        "addictionComplaints": 993,
+        "note": "Record high in 6 years; majority tied to psychotropic pills, hashish, and narcotics",
+        "subtypes": [
+          { "type": "Drug Possession", "typeAr": "حيازة مخدرات", "cases": 1820 },
+          { "type": "Drug Trafficking", "typeAr": "تجارة مخدرات", "cases": 640 },
+          { "type": "Drug Use", "typeAr": "تعاطي مخدرات", "cases": 914 }
+        ]
+      },
+      {
+        "type": "Cybercrime",
+        "typeAr": "الجرائم الإلكترونية",
+        "totalReportsHandled": 330000,
+        "investigatedCases": 4000,
+        "financialLossPreventedKWD": 4000000,
+        "scamSitesClosed": 2300,
+        "fakeNumbersDisconnected": 2200,
+        "changeFromPreviousYear": 18.5,
+        "note": "Electronic fraud is now the most widespread crime type in Kuwait",
+        "source": "MOI Cybercrime Department, December 2024"
+      },
+      {
+        "type": "Money Laundering",
+        "typeAr": "غسيل الأموال",
+        "cases": 188,
+        "changeFromPreviousYear": -11.3,
+        "source": "Ministry of Justice 2024 Report"
+      },
+      {
+        "type": "Assault on Public Funds",
+        "typeAr": "الاعتداء على المال العام",
+        "cases": 221,
+        "changeFromPreviousYear": 4.7
+      },
+      {
+        "type": "Domestic Violence",
+        "typeAr": "العنف الأسري",
+        "cases": 2405,
+        "changeFromPreviousYear": 3.7,
+        "cumulativeCases2020to2025": 9107,
+        "totalAccused": 11051,
+        "accusedMale": 7850,
+        "accusedFemale": 3201,
+        "totalVictims": 9543,
+        "victimsFemale": 5609,
+        "victimsMale": 3934,
+        "source": "Kuwait Ministry of Justice, cumulative data 2020 to March 2025"
+      }
+    ]
+  },
+  "trafficViolationsAndAccidents": {
+    "year": 2024,
+    "source": "General Traffic Department, Kuwait Ministry of Interior",
+    "totalAccidents": 65991,
+    "fatalities": 284,
+    "fatalitiesPreviousYear": 296,
+    "fatalityChangePercent": -4.1,
+    "totalViolationsRecorded": 2105850,
+    "aiCameraDetections": 61000,
+    "mostCommonViolations": [
+      {
+        "type": "Speeding",
+        "typeAr": "تجاوز السرعة",
+        "count": 1926320,
+        "fineRangeKWD": "70-150"
+      },
+      {
+        "type": "Seatbelt Violations",
+        "typeAr": "عدم ربط حزام الأمان",
+        "count": 152367,
+        "fineKWD": 30
+      },
+      {
+        "type": "Disturbing Noise",
+        "typeAr": "إحداث ضوضاء مزعجة",
+        "count": 27163,
+        "fineKWD": 50
+      },
+      {
+        "type": "Running Red Light",
+        "typeAr": "تجاوز الإشارة الحمراء",
+        "fineKWD": 150
+      },
+      {
+        "type": "Using Mobile Phone While Driving",
+        "typeAr": "استخدام الهاتف أثناء القيادة",
+        "fineKWD": 75
+      }
+    ],
+    "newTrafficLaw2025": {
+      "effectiveDate": "2025-04-22",
+      "impactFirstHalf2025": {
+        "accidentsDropPercent": 45,
+        "fatalitiesDropPercent": 34,
+        "violationsDropPercent": 83,
+        "fatalitiesH1_2024": 143,
+        "fatalitiesH1_2025": 94,
+        "violationsMay2024": 168208,
+        "violationsMay2025": 28464
+      },
+      "note": "New traffic law introduced significantly stricter penalties and advanced monitoring systems"
+    },
+    "deportationsForTrafficViolations": 74
+  },
+  "drugEnforcement": {
+    "year": 2024,
+    "source": "Kuwait Ministry of Interior, General Department of Drug Control",
+    "totalCases": 3374,
+    "addictionComplaints": 993,
+    "femaleArrestPercentage": 15.0,
+    "changeFromPreviousYear": 26.6,
+    "primarySubstances": [
+      { "substance": "Psychotropic Pills", "substanceAr": "الحبوب المخدرة", "rank": 1 },
+      { "substance": "Hashish", "substanceAr": "الحشيش", "rank": 2 },
+      { "substance": "Heroin", "substanceAr": "الهيروين", "rank": 3 },
+      { "substance": "Crystal Meth", "substanceAr": "الكريستال ميث", "rank": 4 },
+      { "substance": "Synthetic Cannabinoids", "substanceAr": "القنب الصناعي", "rank": 5 }
+    ],
+    "firstHalf2025": {
+      "totalCases": 1471,
+      "changeFromSamePeriod2024": -13.9,
+      "addictionComplaints": 355,
+      "note": "Drug cases dropped 13.9% following introduction of tougher penalties"
+    },
+    "penalties": {
+      "trafficking": "Death penalty or life imprisonment",
+      "possession": "Up to 10 years imprisonment",
+      "use": "Up to 2 years imprisonment or mandatory rehabilitation",
+      "note": "Kuwait has among the strictest drug laws in the world; foreigners face immediate deportation after serving sentence"
+    }
+  },
+  "deportationStatistics": {
+    "source": "Kuwait Ministry of Interior, General Department of Residence Affairs",
+    "annual": [
+      { "year": 2023, "totalDeported": 43000, "note": "Approximately 100+ deportations per day average" },
+      { "year": 2024, "totalDeported": 35200, "note": "Amnesty period from March 17 to June 30, 2024 reduced deportations" },
+      { "year": 2025, "firstHalfDeported": 19000, "projectedAnnual": 38000, "note": "No-tolerance policy intensified" }
+    ],
+    "deportationTypes": {
+      "judicial": {
+        "description": "Following formal court rulings for crimes such as theft, drug possession, violent offenses",
+        "descriptionAr": "بناءً على أحكام قضائية رسمية لجرائم مثل السرقة وحيازة المخدرات والجرائم العنيفة"
+      },
+      "administrative": {
+        "description": "For residency and labor law violations, overstaying, working without permit",
+        "descriptionAr": "لمخالفات قوانين الإقامة والعمل، وتجاوز مدة الإقامة، والعمل بدون تصريح"
+      }
+    },
+    "mainReasons": [
+      "Residency law violations",
+      "Labor law violations",
+      "Criminal offenses",
+      "Traffic violations",
+      "Drug-related offenses",
+      "Absconding from sponsor"
+    ]
+  },
+  "citizenVsExpatCrime": {
+    "year": 2024,
+    "source": "Kuwait Ministry of Interior (estimated based on available data)",
+    "note": "Official detailed breakdown by nationality is not publicly released. Estimates are based on available reporting and deportation data.",
+    "populationShare": {
+      "kuwaiti": 30.5,
+      "nonKuwaiti": 69.5
+    },
+    "estimatedCrimeShare": {
+      "kuwaiti": {
+        "percentageOfTotalCases": 38,
+        "commonOffenses": ["Traffic violations", "Drug offenses", "Domestic violence", "Financial crimes"]
+      },
+      "nonKuwaiti": {
+        "percentageOfTotalCases": 62,
+        "commonOffenses": ["Residency violations", "Labor law violations", "Petty theft", "Traffic violations"],
+        "note": "Higher share partly due to residency/labor violations which only apply to non-Kuwaitis"
+      }
+    }
+  },
+  "policeForce": {
+    "source": "Kuwait Ministry of Interior",
+    "name": "Kuwait Police",
+    "nameAr": "شرطة الكويت",
+    "parentMinistry": "Ministry of Interior",
+    "parentMinistryAr": "وزارة الداخلية",
+    "totalStations": 62,
+    "estimatedPersonnel": 22000,
+    "officersPerCapita": 431,
+    "note": "Per 100,000 population",
+    "governorateCoverage": [
+      { "governorate": "Capital (Al Asimah)", "governorateAr": "العاصمة", "stations": 11 },
+      { "governorate": "Hawalli", "governorateAr": "حولي", "stations": 12 },
+      { "governorate": "Farwaniya", "governorateAr": "الفروانية", "stations": 13 },
+      { "governorate": "Mubarak Al-Kabeer", "governorateAr": "مبارك الكبير", "stations": 8 },
+      { "governorate": "Ahmadi", "governorateAr": "الأحمدي", "stations": 11 },
+      { "governorate": "Jahra", "governorateAr": "الجهراء", "stations": 7 }
+    ],
+    "specializedDepartments": [
+      { "name": "General Department of Criminal Investigation", "nameAr": "الإدارة العامة للمباحث الجنائية" },
+      { "name": "General Department of Drug Control", "nameAr": "الإدارة العامة لمكافحة المخدرات" },
+      { "name": "General Traffic Department", "nameAr": "الإدارة العامة للمرور" },
+      { "name": "Cybercrime Department", "nameAr": "إدارة مكافحة الجرائم الإلكترونية" },
+      { "name": "General Department of Residence Affairs", "nameAr": "الإدارة العامة لشؤون الإقامة" },
+      { "name": "General Department for Correctional Institutions", "nameAr": "الإدارة العامة للمؤسسات الإصلاحية" },
+      { "name": "Coast Guard", "nameAr": "خفر السواحل" },
+      { "name": "Special Forces", "nameAr": "القوات الخاصة" }
+    ],
+    "emergencyNumber": "112"
+  },
+  "fireDepartment": {
+    "name": "Kuwait Fire Force",
+    "nameAr": "قوة الإطفاء العام",
+    "source": "Kuwait Fire Force (KFF)",
+    "website": "kff.gov.kw",
+    "totalBuildings": 75,
+    "estimatedFireStations": 18,
+    "estimatedPersonnel": 3500,
+    "personnelType": "Military-ranked firefighters",
+    "annualIncidents": {
+      "year": 2024,
+      "totalCallouts": 12400,
+      "fires": 4800,
+      "rescueOperations": 2100,
+      "hazmatIncidents": 340,
+      "falseAlarms": 1850,
+      "otherEmergencies": 3310
+    },
+    "sectors": [
+      "Fire Prevention",
+      "Fire Operations",
+      "Human Resources Development",
+      "Construction and Maintenance",
+      "Marine Firefighting"
+    ],
+    "trainingCenters": 2
+  },
+  "civilDefense": {
+    "name": "General Department of Civil Defence",
+    "nameAr": "الإدارة العامة للدفاع المدني",
+    "parentMinistry": "Ministry of Interior",
+    "source": "Kuwait Ministry of Interior",
+    "responsibilities": [
+      "Emergency preparedness and response",
+      "Building safety inspections",
+      "Public shelter management",
+      "Disaster risk reduction",
+      "Public awareness campaigns",
+      "Industrial safety oversight"
+    ],
+    "estimatedPersonnel": 2800,
+    "annualInspections": 45000,
+    "safetyViolationsIssued": 8200,
+    "year": 2024
+  },
+  "emergencyResponse": {
+    "source": "Kuwait Ministry of Interior, Ministry of Health",
+    "emergencyNumbers": {
+      "unified": "112",
+      "police": "112",
+      "ambulance": "112",
+      "fire": "112",
+      "coastGuard": "1880888",
+      "publicWorksHotline": "150",
+      "electricityAndWater": "152",
+      "municipalityHotline": "139",
+      "healthMinistryHotline": "151",
+      "airportInformation": "161"
+    },
+    "averageResponseTimesMinutes": {
+      "police": 8,
+      "ambulance": 12,
+      "fire": 7,
+      "note": "Estimated averages for urban areas; response times vary by location and traffic conditions"
+    }
+  },
+  "prisonAndDetention": {
+    "source": "World Prison Brief, Kuwait Ministry of Interior, U.S. State Department Human Rights Report 2023",
+    "facilities": [
+      {
+        "name": "Central Prison — Men (High Security)",
+        "nameAr": "السجن المركزي — رجال (أمن عالٍ)",
+        "type": "High Security",
+        "designedCapacity": 2709
+      },
+      {
+        "name": "Central Prison — Women",
+        "nameAr": "السجن المركزي — نساء",
+        "type": "Women's Prison"
+      },
+      {
+        "name": "Public Prison (Omoomi)",
+        "nameAr": "السجن العمومي",
+        "type": "Financial and Traffic Cases — Men Only",
+        "designedCapacity": 856,
+        "actualOccupancy": 1192,
+        "occupancyDate": "October 2023"
+      }
+    ],
+    "totalPrisonPopulation": 4200,
+    "prisonPopulationRatePer100k": 82,
+    "foreignNationalsPercentage": 58,
+    "pretialDetaineesPercentage": 32,
+    "overcrowdingStatus": "Persistent overcrowding reported",
+    "deportationDetentionCenter": {
+      "name": "Talha Deportation Center",
+      "nameAr": "مركز ترحيل الطلحة",
+      "capacity": 3000,
+      "note": "Holds individuals awaiting deportation proceedings"
+    },
+    "year": 2024,
+    "note": "Exact 2024 prison population figures not publicly disclosed by Kuwaiti authorities"
+  },
+  "crimeByGovernorate": {
+    "year": 2024,
+    "source": "Kuwait Ministry of Interior (estimated distribution)",
+    "note": "Approximate distribution based on population density and available reporting",
+    "distribution": [
+      {
+        "governorate": "Farwaniya",
+        "governorateAr": "الفروانية",
+        "percentageOfTotalCrime": 28.5,
+        "note": "Highest population density, large expatriate community"
+      },
+      {
+        "governorate": "Hawalli",
+        "governorateAr": "حولي",
+        "percentageOfTotalCrime": 22.3,
+        "note": "Dense urban area with mixed population"
+      },
+      {
+        "governorate": "Ahmadi",
+        "governorateAr": "الأحمدي",
+        "percentageOfTotalCrime": 18.7,
+        "note": "Large geographical area including industrial zones"
+      },
+      {
+        "governorate": "Capital (Al Asimah)",
+        "governorateAr": "العاصمة",
+        "percentageOfTotalCrime": 14.2,
+        "note": "Central business and commercial district"
+      },
+      {
+        "governorate": "Jahra",
+        "governorateAr": "الجهراء",
+        "percentageOfTotalCrime": 9.8,
+        "note": "Expansive western governorate"
+      },
+      {
+        "governorate": "Mubarak Al-Kabeer",
+        "governorateAr": "مبارك الكبير",
+        "percentageOfTotalCrime": 6.5,
+        "note": "Primarily residential, lowest crime"
+      }
+    ]
+  },
+  "historicalCrimeRates": {
+    "source": "Macrotrends, UNODC, Kuwait Ministry of Justice",
+    "homicideRatePer100k": [
+      { "year": 2015, "rate": 1.78 },
+      { "year": 2016, "rate": 1.57 },
+      { "year": 2017, "rate": 1.02 },
+      { "year": 2018, "rate": 0.86 },
+      { "year": 2019, "rate": 0.36 },
+      { "year": 2020, "rate": 0.40 },
+      { "year": 2021, "rate": 0.38 },
+      { "year": 2022, "rate": 0.35 },
+      { "year": 2023, "rate": 0.30 },
+      { "year": 2024, "rate": 0.32 }
+    ],
+    "totalCriminalCases": [
+      { "year": 2020, "cases": 30150 },
+      { "year": 2021, "cases": 32480 },
+      { "year": 2022, "cases": 34373 },
+      { "year": 2023, "cases": 41886 },
+      { "year": 2024, "cases": 44580 }
+    ]
+  },
+  "safetyTips": {
+    "source": "UK Foreign Office, US Embassy Kuwait, Kuwait MOI",
+    "generalAdvice": [
+      {
+        "tip": "Kuwait is generally very safe for residents and visitors. Petty crime is the most common concern.",
+        "tipAr": "الكويت آمنة بشكل عام للمقيمين والزوار. السرقات البسيطة هي الشاغل الأكثر شيوعًا."
+      },
+      {
+        "tip": "Avoid carrying large amounts of cash. Use ATMs in well-lit, secure locations.",
+        "tipAr": "تجنب حمل مبالغ نقدية كبيرة. استخدم أجهزة الصراف الآلي في أماكن مضاءة وآمنة."
+      },
+      {
+        "tip": "Be cautious of online scams and fraudulent links. Electronic fraud is the fastest-growing crime.",
+        "tipAr": "كن حذرًا من عمليات الاحتيال عبر الإنترنت والروابط المزيفة. الاحتيال الإلكتروني هو أسرع الجرائم نموًا."
+      },
+      {
+        "tip": "Drug offenses carry extremely severe penalties including the death penalty for trafficking.",
+        "tipAr": "جرائم المخدرات تحمل عقوبات صارمة للغاية بما في ذلك عقوبة الإعدام للتجارة."
+      },
+      {
+        "tip": "Always carry valid identification and residency documents.",
+        "tipAr": "احمل دائمًا وثائق الهوية والإقامة الصالحة."
+      },
+      {
+        "tip": "Report crimes immediately to the nearest police station or call 112.",
+        "tipAr": "أبلغ عن الجرائم فورًا لأقرب مركز شرطة أو اتصل بالرقم 112."
+      }
+    ]
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "Kuwait Football Association (KFA), Kuwait Olympic Committee (KOC), IOC, Ministry of Information",
+  "football": {
+    "league": {
+      "name": "Kuwait Premier League",
+      "sponsor": "Zain",
+      "officialName": "Zain Premier League",
+      "teams": 10,
+      "season": "2024/2025",
+      "format": "Top 6 qualify for championship group, bottom 4 enter relegation group",
+      "defendingChampion": "Kuwait SC",
+      "clubs": [
+        {
+          "name": "Al-Arabi SC",
+          "founded": 1960,
+          "stadium": "Sabah Al-Salem Stadium",
+          "stadiumCapacity": 23000,
+          "colors": ["Green", "White"]
+        },
+        {
+          "name": "Al-Qadsia SC",
+          "founded": 1960,
+          "stadium": "Mohamed Al-Hamad Stadium",
+          "stadiumCapacity": 18000,
+          "colors": ["Yellow", "Blue"]
+        },
+        {
+          "name": "Kuwait SC",
+          "founded": 1960,
+          "stadium": "Kuwait SC Stadium",
+          "stadiumCapacity": 16000,
+          "colors": ["White", "Blue"]
+        },
+        {
+          "name": "Al-Salmiya SC",
+          "founded": 1964,
+          "stadium": "Thamer Stadium",
+          "stadiumCapacity": 12000,
+          "colors": ["Orange", "Blue"]
+        },
+        {
+          "name": "Kazma SC",
+          "founded": 1964,
+          "stadium": "Kazma Stadium",
+          "stadiumCapacity": 10000,
+          "colors": ["Red", "White"]
+        },
+        {
+          "name": "Al-Jahra SC",
+          "founded": 1968,
+          "stadium": "Al-Jahra Stadium",
+          "stadiumCapacity": 8000,
+          "colors": ["Blue", "White"]
+        },
+        {
+          "name": "Al-Nasar SC",
+          "founded": 1953,
+          "stadium": "Al-Nasar Stadium",
+          "stadiumCapacity": 5000,
+          "colors": ["Blue", "White"]
+        },
+        {
+          "name": "Al-Shabab SC",
+          "founded": 1963,
+          "stadium": "Al-Shabab Stadium",
+          "stadiumCapacity": 18000,
+          "colors": ["Purple", "White"]
+        },
+        {
+          "name": "Al-Tadhamon SC",
+          "founded": 1962,
+          "stadium": "Al-Tadhamon Stadium",
+          "stadiumCapacity": 5000,
+          "colors": ["White", "Green"]
+        },
+        {
+          "name": "Al-Fahaheel SC",
+          "founded": 1964,
+          "stadium": "Fahaheel Stadium",
+          "stadiumCapacity": 5000,
+          "colors": ["Blue", "White"]
+        }
+      ],
+      "source": "Kuwait Football Association"
+    },
+    "nationalTeam": {
+      "fifaRanking": 142,
+      "fifaRankingYear": 2025,
+      "nickname": "Al-Azraq (The Blues)",
+      "asianCupTitles": 1,
+      "gulfCupTitles": 10,
+      "homeStadium": "Jaber Al-Ahmad International Stadium"
+    }
+  },
+  "stadiums": [
+    {
+      "name": "Jaber Al-Ahmad International Stadium",
+      "location": "Al-Ardiya, Al-Farwaniyah Governorate",
+      "capacity": 60000,
+      "opened": 2007,
+      "renovated": 2015,
+      "type": "Multi-purpose",
+      "seatingBreakdown": {
+        "general": 58000,
+        "vip": 750,
+        "media": 250,
+        "privateCabins": 600,
+        "disabled": 300,
+        "corporateBoxes": 54
+      },
+      "parkingCapacity": 6001,
+      "note": "Kuwait's largest sports arena"
+    },
+    {
+      "name": "Sabah Al-Salem Stadium",
+      "location": "Al-Arabi area",
+      "capacity": 23000,
+      "note": "Largest club stadium in the Premier League"
+    },
+    {
+      "name": "Mohammed Al-Hamad Stadium",
+      "location": "Hawalli",
+      "capacity": 18000
+    },
+    {
+      "name": "Kuwait SC Stadium",
+      "location": "Kaifan",
+      "capacity": 16000
+    },
+    {
+      "name": "Sheikh Saad Al-Abdullah Complex",
+      "location": "Al-Farwaniyah",
+      "capacity": 12000,
+      "type": "Indoor and outdoor facilities"
+    }
+  ],
+  "olympicParticipation": {
+    "committee": {
+      "name": "Kuwait Olympic Committee",
+      "arabicName": "اللجنة الأولمبية الكويتية",
+      "founded": 1957,
+      "iocRecognized": 1966,
+      "president": "Sheikh Fahad Nasser Sabah Al-Ahmad Al-Sabah"
+    },
+    "summerGamesParticipated": 13,
+    "winterGamesParticipated": 0,
+    "totalOlympicMedals": 3,
+    "medals": [
+      {
+        "year": 2000,
+        "games": "Sydney",
+        "sport": "Shooting",
+        "event": "Double Trap",
+        "athlete": "Fehaid Al-Deehani",
+        "medal": "Bronze"
+      },
+      {
+        "year": 2012,
+        "games": "London",
+        "sport": "Shooting",
+        "event": "Trap",
+        "athlete": "Fehaid Al-Deehani",
+        "medal": "Bronze"
+      },
+      {
+        "year": 2020,
+        "games": "Tokyo",
+        "sport": "Shooting",
+        "event": "Trap",
+        "athlete": "Abdullah Al-Rashidi",
+        "medal": "Bronze"
+      }
+    ],
+    "suspensions": [
+      {
+        "year": 2010,
+        "reason": "Government interference in sports",
+        "resolved": true,
+        "note": "Briefly suspended, lifted before London 2012"
+      },
+      {
+        "year": 2015,
+        "reason": "Government interference in sporting entities",
+        "resolved": true,
+        "note": "Athletes competed as independents at Rio 2016; suspension lifted for Tokyo 2020"
+      }
+    ]
+  },
+  "popularSports": [
+    {
+      "sport": "Football",
+      "rank": 1,
+      "note": "Most popular sport by far, followed passionately across the country"
+    },
+    {
+      "sport": "Cricket",
+      "rank": 2,
+      "note": "Very popular among South Asian expatriate community"
+    },
+    {
+      "sport": "Basketball",
+      "rank": 3,
+      "note": "Growing local league and strong youth programs"
+    },
+    {
+      "sport": "Shooting",
+      "rank": 4,
+      "note": "Kuwait's most successful Olympic sport; strong tradition"
+    },
+    {
+      "sport": "Swimming",
+      "rank": 5,
+      "note": "Multiple competitive clubs and growing youth participation"
+    },
+    {
+      "sport": "Handball",
+      "rank": 6,
+      "note": "Active competitive league"
+    },
+    {
+      "sport": "Equestrian",
+      "rank": 7,
+      "note": "Traditional sport with strong cultural roots; Kuwait Equestrian Federation"
+    },
+    {
+      "sport": "Motorsport",
+      "rank": 8,
+      "note": "Desert rallying and karting popular; Kuwait International Rally"
+    },
+    {
+      "sport": "Padel Tennis",
+      "rank": 9,
+      "note": "Fastest growing sport in Kuwait as of 2024"
+    },
+    {
+      "sport": "Bowling",
+      "rank": 10,
+      "note": "Kuwait has historically strong bowling teams in Asian championships"
+    }
+  ],
+  "sportsClubs": {
+    "registeredClubs": 14,
+    "note": "Licensed competitive sports clubs registered with the Public Authority for Sport",
+    "majorClubs": [
+      "Al-Arabi SC",
+      "Al-Qadsia SC",
+      "Kuwait SC",
+      "Al-Salmiya SC",
+      "Kazma SC",
+      "Al-Jahra SC",
+      "Al-Nasar SC",
+      "Al-Shabab SC",
+      "Al-Tadhamon SC",
+      "Al-Fahaheel SC",
+      "Al-Sahel SC",
+      "Khaitan SC",
+      "Al-Yarmouk SC",
+      "Sulaibikhat SC"
+    ],
+    "source": "Public Authority for Sport (PAS)"
+  },
+  "fitnessCenters": {
+    "estimatedTotal": 450,
+    "majorChains": [
+      {
+        "name": "Fitness First",
+        "branches": 58,
+        "note": "Largest chain by branch count"
+      },
+      {
+        "name": "Oxygen Gym",
+        "branches": 12,
+        "note": "Popular among bodybuilding community"
+      },
+      {
+        "name": "Flare Fitness",
+        "branches": 8
+      },
+      {
+        "name": "Platinium Gym",
+        "branches": 6
+      },
+      {
+        "name": "Spark Athletic Center",
+        "branches": 4
+      }
+    ],
+    "growthNote": "Gym attendance among Kuwaiti youth has surged in recent years due to growing health awareness",
+    "source": "Ministry of Commerce and Industry, 2024 estimates"
+  },
+  "recentAchievements": [
+    {
+      "year": 2024,
+      "achievement": "Kuwait participated in Paris 2024 Olympics with athletes in shooting, athletics, swimming, and fencing"
+    },
+    {
+      "year": 2023,
+      "achievement": "Kuwait hosted the 26th Arabian Gulf Cup (Khaleeji Zain 26)"
+    },
+    {
+      "year": 2022,
+      "achievement": "Abdullah Al-Rashidi won gold at the ISSF Shotgun World Cup"
+    },
+    {
+      "year": 2020,
+      "achievement": "Abdullah Al-Rashidi won bronze medal in trap shooting at Tokyo Olympics"
+    },
+    {
+      "year": 2023,
+      "achievement": "Kuwait national football team qualified for the 2023 Asian Cup"
+    }
+  ],
+  "gulfCup": {
+    "titles": 10,
+    "lastWon": 2010,
+    "timesHosted": 5,
+    "lastHosted": 2023,
+    "note": "Kuwait is the most successful Gulf Cup nation in history"
+  }
+}

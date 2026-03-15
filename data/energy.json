@@ -1,0 +1,313 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "MEW (Ministry of Electricity, Water & Renewable Energy), IEA, EIA, Enerdata, World Bank, IRENA, Worldometers",
+  "electricity": {
+    "installedCapacityGW": 20.3,
+    "peakDemandMW": 16200,
+    "peakDemandRecordMW": 16540,
+    "peakDemandRecordYear": 2023,
+    "totalGenerationBillionKWh": 85.56,
+    "totalConsumptionBillionKWh": 78.05,
+    "consumptionPerCapitaKWh": 15937,
+    "transmissionDistributionLossPercent": 10.0,
+    "globalRankConsumptionPerCapita": "Top 10 worldwide",
+    "year": 2024,
+    "source": "MEW, Enerdata, worlddata.info"
+  },
+  "generationBySource": {
+    "fossilFuels": {
+      "percentage": 97.8,
+      "billionKWh": 83.68
+    },
+    "wind": {
+      "percentage": 2.0,
+      "billionKWh": 1.71
+    },
+    "solar": {
+      "percentage": 0.2,
+      "billionKWh": 0.17
+    },
+    "year": 2023,
+    "source": "Enerdata, worlddata.info"
+  },
+  "powerPlants": [
+    {
+      "name": "Az-Zour South Power Station",
+      "nameAr": "محطة الزور الجنوبية",
+      "capacityMW": 5306,
+      "fuelType": "Natural Gas / Oil",
+      "type": "Steam & Gas Turbine",
+      "location": "Al Ahmadi Governorate",
+      "status": "Operational"
+    },
+    {
+      "name": "Sabiya Power & Desalination Station",
+      "nameAr": "محطة الصبية للطاقة والتحلية",
+      "capacityMW": 5166,
+      "fuelType": "Natural Gas / Oil",
+      "type": "Steam & Gas Turbine",
+      "location": "Al Jahra Governorate",
+      "status": "Operational"
+    },
+    {
+      "name": "Az-Zour North IWPP (Phase 1-3)",
+      "nameAr": "محطة الزور الشمالية المستقلة",
+      "capacityMW": 4800,
+      "fuelType": "Natural Gas",
+      "type": "Combined Cycle Gas Turbine",
+      "location": "Al Ahmadi Governorate",
+      "status": "Operational",
+      "note": "First independent water and power project (IWPP) in Kuwait"
+    },
+    {
+      "name": "Doha West Power & Desalination Station",
+      "nameAr": "محطة الدوحة الغربية",
+      "capacityMW": 2541,
+      "fuelType": "Natural Gas / Oil",
+      "type": "Steam Turbine",
+      "location": "Al Asimah Governorate",
+      "status": "Operational"
+    },
+    {
+      "name": "Doha East Power Station",
+      "nameAr": "محطة الدوحة الشرقية",
+      "capacityMW": 1158,
+      "fuelType": "Natural Gas / Oil",
+      "type": "Gas Turbine",
+      "location": "Al Asimah Governorate",
+      "status": "Operational"
+    },
+    {
+      "name": "Shuwaikh Power & Desalination Station",
+      "nameAr": "محطة الشويخ",
+      "capacityMW": 352,
+      "fuelType": "Natural Gas / Oil",
+      "type": "Steam Turbine",
+      "location": "Al Asimah Governorate",
+      "status": "Operational (partially decommissioned)"
+    },
+    {
+      "name": "Al-Khairan IWPP (Planned)",
+      "nameAr": "محطة الخيران المستقلة",
+      "capacityMW": 2700,
+      "fuelType": "Natural Gas",
+      "type": "Combined Cycle Gas Turbine",
+      "location": "Al Ahmadi Governorate",
+      "status": "Under Development",
+      "note": "Next major IWPP project, includes reverse osmosis desalination"
+    }
+  ],
+  "waterDesalination": {
+    "totalCapacityMillionGallonsPerDay": 730,
+    "dailyProductionMillionGallons": 435,
+    "dailyConsumptionMillionGallons": 443,
+    "waterStorageCapacityMillionGallons": 2735,
+    "consumptionPerCapitaLitersPerDay": 450,
+    "globalRankPerCapita": "Among highest globally",
+    "percentFromDesalination": 93,
+    "desalinationPlants": [
+      {
+        "name": "Az-Zour South Desalination Plant",
+        "nameAr": "محطة تحلية الزور الجنوبية",
+        "capacityMGD": 220,
+        "technology": "Multi-Stage Flash (MSF) & Reverse Osmosis (RO)",
+        "status": "Operational"
+      },
+      {
+        "name": "Sabiya Desalination Plant",
+        "nameAr": "محطة تحلية الصبية",
+        "capacityMGD": 165,
+        "technology": "Multi-Stage Flash (MSF)",
+        "status": "Operational"
+      },
+      {
+        "name": "Az-Zour North IWPP Desalination",
+        "nameAr": "محطة تحلية الزور الشمالية",
+        "capacityMGD": 136,
+        "technology": "Multi-Stage Flash (MSF) & Reverse Osmosis (RO)",
+        "status": "Operational"
+      },
+      {
+        "name": "Doha West Desalination Plant",
+        "nameAr": "محطة تحلية الدوحة الغربية",
+        "capacityMGD": 130,
+        "technology": "Multi-Stage Flash (MSF)",
+        "status": "Operational"
+      },
+      {
+        "name": "Shuwaikh Desalination Plant",
+        "nameAr": "محطة تحلية الشويخ",
+        "capacityMGD": 36,
+        "technology": "Multi-Stage Flash (MSF)",
+        "status": "Operational (limited)"
+      },
+      {
+        "name": "Al-Khairan Desalination (Planned)",
+        "nameAr": "محطة تحلية الخيران",
+        "capacityMGD": 125,
+        "technology": "Reverse Osmosis (RO)",
+        "status": "Under Development",
+        "note": "Part of the Al-Khairan IWPP project, using more energy-efficient RO technology"
+      }
+    ],
+    "source": "MEW, Global Water Intelligence"
+  },
+  "naturalGas": {
+    "productionBCM": 25.0,
+    "consumptionBCM": 26.3,
+    "domesticProductionSharePercent": 75,
+    "lngImportsBCM": 8.8,
+    "lngImportSources": [
+      { "country": "Qatar", "sharePercent": 57 },
+      { "country": "Nigeria", "sharePercent": 13 },
+      { "country": "United States", "sharePercent": 11 },
+      { "country": "Other", "sharePercent": 19 }
+    ],
+    "year": 2023,
+    "note": "Kuwait imports LNG to supplement domestic gas production for power generation and petrochemicals",
+    "source": "Enerdata, IEA"
+  },
+  "oilForPowerGeneration": {
+    "crudeOilConsumptionMillionBarrelsPerYear": 156.95,
+    "perCapitaBarrels": 32.05,
+    "provenReservesBillionBarrels": 101.5,
+    "shareOfGlobalReserves": 6.0,
+    "source": "OPEC, worlddata.info"
+  },
+  "electricitySubsidies": {
+    "subsidizedRateFilsPerKWh": {
+      "residential": 2,
+      "commercial": 5,
+      "industrial": 3,
+      "government": 2
+    },
+    "actualCostOfGenerationFilsPerKWh": 35,
+    "subsidyPercentage": 90,
+    "annualSubsidyCostBillionKWD": 2.1,
+    "note": "Kuwait heavily subsidizes electricity, with consumers paying roughly 5-10% of the actual generation cost. Residential rate of 2 fils/kWh (~0.65 US cents) is among the lowest in the world.",
+    "waterSubsidyNote": "Water is also heavily subsidized at approximately 0.8 KWD per 1,000 imperial gallons vs actual production cost of ~4.5 KWD",
+    "reformStatus": "Government has proposed tiered pricing reforms but implementation has been delayed due to political opposition",
+    "year": 2024,
+    "source": "MEW, IMF Article IV Consultation"
+  },
+  "renewableEnergy": {
+    "targetShareByPercent2030": 15,
+    "currentSharePercent": 2.2,
+    "shagayaRenewableEnergyPark": {
+      "nameAr": "مجمع الشقايا للطاقة المتجددة",
+      "location": "Shagaya, western Kuwait (Al Jahra Governorate)",
+      "totalPlannedCapacityMW": 4000,
+      "phase1": {
+        "totalCapacityMW": 70,
+        "components": [
+          { "type": "Concentrated Solar Power (CSP)", "capacityMW": 50, "technology": "Parabolic Trough" },
+          { "type": "Photovoltaic (PV) Solar", "capacityMW": 10 },
+          { "type": "Wind", "capacityMW": 10 }
+        ],
+        "status": "Operational",
+        "completedYear": 2019,
+        "operator": "KISR (Kuwait Institute for Scientific Research)"
+      },
+      "phase2": {
+        "totalCapacityMW": 1500,
+        "components": [
+          { "type": "Photovoltaic (PV) Solar", "capacityMW": 1200 },
+          { "type": "Wind", "capacityMW": 200 },
+          { "type": "Concentrated Solar Power (CSP)", "capacityMW": 100 }
+        ],
+        "status": "Under Development",
+        "expectedCompletion": "2026-2027",
+        "developer": "Kuwait Authority for Partnership Projects (KAPP)"
+      },
+      "phase3": {
+        "totalCapacityMW": 2430,
+        "status": "Planning Phase",
+        "expectedCompletion": "2030"
+      },
+      "note": "When fully completed, Shagaya will be one of the largest renewable energy parks in the Middle East"
+    },
+    "otherProjects": [
+      {
+        "name": "Al-Dibdibah Solar PV Plant",
+        "nameAr": "محطة الدبدبة للطاقة الشمسية",
+        "capacityMW": 1500,
+        "type": "Photovoltaic Solar",
+        "status": "In Development",
+        "developer": "KAPP / KPC",
+        "note": "Joint project between oil sector and renewable energy authority"
+      }
+    ],
+    "source": "KISR, KAPP, IRENA"
+  },
+  "co2Emissions": {
+    "totalMillionTons": 110.12,
+    "perCapitaTons": 25.8,
+    "shareOfGlobalPercent": 0.29,
+    "rankGlobalPerCapita": "Top 10 worldwide",
+    "historicalTrend": [
+      { "year": 2000, "totalMillionTons": 55.2 },
+      { "year": 2005, "totalMillionTons": 75.2 },
+      { "year": 2010, "totalMillionTons": 82.4 },
+      { "year": 2015, "totalMillionTons": 96.3 },
+      { "year": 2020, "totalMillionTons": 93.8 },
+      { "year": 2022, "totalMillionTons": 110.12 }
+    ],
+    "bySource": {
+      "powerGeneration": "Largest contributor (~55%)",
+      "oilProduction": "~25%",
+      "transport": "~12%",
+      "industrial": "~8%"
+    },
+    "parisAgreement": "Kuwait ratified the Paris Agreement in 2018. NDC targets focus on efficiency improvements and renewable energy deployment.",
+    "source": "Worldometers, Enerdata, UNFCCC"
+  },
+  "mewBudget": {
+    "annualBudgetBillionKWD": 3.8,
+    "capitalExpenditureBillionKWD": 1.2,
+    "operatingExpenditureBillionKWD": 2.6,
+    "employees": 28000,
+    "fiscalYear": "2024/2025",
+    "majorInvestmentPriorities": [
+      "New power generation capacity",
+      "Grid modernization and smart grid",
+      "Water desalination expansion (RO technology shift)",
+      "Renewable energy deployment (Shagaya phases)",
+      "Smart meter rollout",
+      "Energy efficiency programs"
+    ],
+    "source": "Ministry of Finance, MEW Annual Report"
+  },
+  "smartMeters": {
+    "totalPlannedInstallations": 1500000,
+    "installedToDate": 125000,
+    "pilotGovernoratesCompleted": ["Al Asimah", "Hawalli"],
+    "rolloutPhase": "Phase 2 - Expanding to all governorates",
+    "targetCompletionYear": 2028,
+    "features": [
+      "Real-time consumption monitoring",
+      "Remote meter reading",
+      "Demand response capability",
+      "Tamper detection",
+      "Integration with MEW billing system"
+    ],
+    "benefits": "Expected to reduce peak demand by 10-15% and cut electricity waste by 20%",
+    "technologyProvider": "Multiple vendors including Honeywell and Itron",
+    "source": "MEW, Kuwait Times"
+  },
+  "energyEfficiency": {
+    "buildingCode": "Kuwait introduced mandatory energy efficiency building codes in 2010 (MEW/R-6), updated in 2014",
+    "applianceStandards": "Minimum efficiency standards for air conditioning units (SEER rating requirements)",
+    "peakLoadManagement": "Government buildings required to set AC to minimum 24°C during summer",
+    "acShareOfPeakLoad": "70% of peak electricity demand is from air conditioning during summer months",
+    "source": "MEW, KISR"
+  },
+  "historicalCapacity": [
+    { "year": 2000, "installedCapacityGW": 9.2 },
+    { "year": 2005, "installedCapacityGW": 11.0 },
+    { "year": 2010, "installedCapacityGW": 14.7 },
+    { "year": 2015, "installedCapacityGW": 18.0 },
+    { "year": 2020, "installedCapacityGW": 19.6 },
+    { "year": 2023, "installedCapacityGW": 20.3 },
+    { "year": 2030, "installedCapacityGW": 30.0, "note": "Projected target" }
+  ]
+}

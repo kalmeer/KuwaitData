@@ -19,14 +19,51 @@ import educationData from "../../../../../data/education.json";
 import healthcareData from "../../../../../data/healthcare.json";
 import economyData from "../../../../../data/economy.json";
 
+// Dynamic imports for new categories — wrapped in try/catch via optional chaining
+let transportationData, crimeData, environmentData, energyData, telecomData;
+let bankingData, realEstateData, tourismData, sportsData, religionData;
+let governmentData, laborData, civilSocietyData, mediaData, agricultureData;
+
+try { transportationData = require("../../../../../data/transportation.json"); } catch {}
+try { crimeData = require("../../../../../data/crime.json"); } catch {}
+try { environmentData = require("../../../../../data/environment.json"); } catch {}
+try { energyData = require("../../../../../data/energy.json"); } catch {}
+try { telecomData = require("../../../../../data/telecom.json"); } catch {}
+try { bankingData = require("../../../../../data/banking.json"); } catch {}
+try { realEstateData = require("../../../../../data/real-estate.json"); } catch {}
+try { tourismData = require("../../../../../data/tourism.json"); } catch {}
+try { sportsData = require("../../../../../data/sports.json"); } catch {}
+try { religionData = require("../../../../../data/religion.json"); } catch {}
+try { governmentData = require("../../../../../data/government.json"); } catch {}
+try { laborData = require("../../../../../data/labor.json"); } catch {}
+try { civilSocietyData = require("../../../../../data/civil-society.json"); } catch {}
+try { mediaData = require("../../../../../data/media.json"); } catch {}
+try { agricultureData = require("../../../../../data/agriculture.json"); } catch {}
+
 const CATEGORY_MAP = {
   population: populationData,
   housing: housingData,
   restaurants: restaurantsData,
   markets: marketsData,
   education: educationData,
+  health: healthcareData,
   healthcare: healthcareData,
   economy: economyData,
+  transportation: transportationData,
+  crime: crimeData,
+  environment: environmentData,
+  energy: energyData,
+  telecom: telecomData,
+  banking: bankingData,
+  "real-estate": realEstateData,
+  tourism: tourismData,
+  sports: sportsData,
+  religion: religionData,
+  government: governmentData,
+  labor: laborData,
+  "civil-society": civilSocietyData,
+  media: mediaData,
+  agriculture: agricultureData,
 };
 
 // ─── Population Category ─────────────────────────────────────
@@ -411,6 +448,127 @@ function EconomyCategory({ data, t, locale }) {
   );
 }
 
+// ─── Generic Category (auto-renders any JSON structure) ──────
+function GenericCategory({ data, locale }) {
+  // Extract top-level scalar stats
+  const scalarStats = [];
+  const arrays = [];
+  const objects = [];
+
+  for (const [key, value] of Object.entries(data)) {
+    if (key === "lastUpdated" || key === "source" || key === "sources") continue;
+
+    if (typeof value === "number") {
+      scalarStats.push({ key, value });
+    } else if (typeof value === "string" && !isNaN(Number(value))) {
+      scalarStats.push({ key, value: Number(value) });
+    } else if (Array.isArray(value) && value.length > 0 && typeof value[0] === "object") {
+      arrays.push({ key, data: value });
+    } else if (typeof value === "object" && value !== null && !Array.isArray(value)) {
+      // Extract nested scalars from objects
+      for (const [subKey, subVal] of Object.entries(value)) {
+        if (typeof subVal === "number") {
+          scalarStats.push({ key: `${key}.${subKey}`, value: subVal });
+        }
+      }
+      objects.push({ key, data: value });
+    }
+  }
+
+  // Format key to readable label
+  function keyToLabel(k) {
+    return k
+      .replace(/([A-Z])/g, " $1")
+      .replace(/[._-]/g, " ")
+      .replace(/\b\w/g, (c) => c.toUpperCase())
+      .trim();
+  }
+
+  // Pick best chart type for an array
+  function renderArray(arr, key) {
+    if (!arr || arr.length === 0) return null;
+    const sample = arr[0];
+    const keys = Object.keys(sample);
+
+    // Find the label and value keys
+    const stringKeys = keys.filter((k) => typeof sample[k] === "string");
+    const numberKeys = keys.filter((k) => typeof sample[k] === "number");
+
+    if (stringKeys.length === 0 || numberKeys.length === 0) return null;
+
+    const labelKey = stringKeys[0];
+    const valueKey = numberKeys[0];
+
+    // If it looks like a percentage breakdown (values sum close to 100), use PieChart
+    const sum = arr.reduce((s, item) => s + (item[valueKey] || 0), 0);
+    const isPie = (sum > 90 && sum < 110) || key.toLowerCase().includes("breakdown") || key.toLowerCase().includes("composition");
+
+    if (isPie && arr.length <= 10) {
+      return (
+        <div key={key} className="rounded-2xl border border-gray-200 bg-white p-5">
+          <PieChart data={arr.slice(0, 8)} nameKey={labelKey} valueKey={valueKey} title={keyToLabel(key)} />
+        </div>
+      );
+    }
+
+    // If it has a 'year' key, use LineChart
+    if (keys.includes("year")) {
+      const yKey = numberKeys.find((k) => k !== "year") || numberKeys[0];
+      return (
+        <div key={key} className="rounded-2xl border border-gray-200 bg-white p-5">
+          <LineChart data={arr} xKey="year" yKey={yKey} title={keyToLabel(key)} />
+        </div>
+      );
+    }
+
+    // Default: BarChart
+    return (
+      <div key={key} className="rounded-2xl border border-gray-200 bg-white p-5">
+        <BarChart data={arr.slice(0, 12)} xKey={labelKey} yKey={valueKey} title={keyToLabel(key)} color={arrays.indexOf(arrays.find((a) => a.key === key)) % 2 === 0 ? "#007A3D" : "#CE1126"} />
+      </div>
+    );
+  }
+
+  return (
+    <>
+      {/* Scalar stat cards */}
+      {scalarStats.length > 0 && (
+        <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {scalarStats.slice(0, 8).map((stat) => (
+            <StatCard key={stat.key} title={keyToLabel(stat.key)} value={stat.value} trend="neutral" />
+          ))}
+        </div>
+      )}
+
+      {/* Charts from arrays */}
+      {arrays.length > 0 && (
+        <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2">
+          {arrays.slice(0, 6).map((arr) => renderArray(arr.data, arr.key))}
+        </div>
+      )}
+
+      {/* Additional scalar stats from nested objects as a table */}
+      {scalarStats.length > 8 && (
+        <div className="mt-8 rounded-2xl border border-gray-200 bg-white p-5">
+          <h3 className="mb-4 text-lg font-semibold text-gray-800">
+            {locale === "ar" ? "إحصائيات إضافية" : "Additional Statistics"}
+          </h3>
+          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+            {scalarStats.slice(8, 24).map((stat) => (
+              <div key={stat.key} className="flex items-center justify-between rounded-lg bg-gray-50 px-4 py-2">
+                <span className="text-sm text-gray-600">{keyToLabel(stat.key)}</span>
+                <span className="font-semibold text-[#007A3D]">
+                  {typeof stat.value === "number" ? stat.value.toLocaleString() : stat.value}
+                </span>
+              </div>
+            ))}
+          </div>
+        </div>
+      )}
+    </>
+  );
+}
+
 // ─── Main Page Component ─────────────────────────────────────
 export default function CategoryPage() {
   const t = useTranslations();
@@ -418,8 +576,34 @@ export default function CategoryPage() {
   const params = useParams();
   const slug = params.slug;
 
+  const NAMES = {
+    population: { en: "Population", ar: "السكان" },
+    economy: { en: "Economy", ar: "الاقتصاد" },
+    education: { en: "Education", ar: "التعليم" },
+    health: { en: "Healthcare", ar: "الصحة" },
+    healthcare: { en: "Healthcare", ar: "الصحة" },
+    housing: { en: "Housing", ar: "الإسكان" },
+    restaurants: { en: "Restaurants", ar: "المطاعم" },
+    markets: { en: "Markets & Retail", ar: "الأسواق والتجزئة" },
+    transportation: { en: "Transportation", ar: "النقل" },
+    crime: { en: "Crime & Safety", ar: "الجريمة والأمان" },
+    environment: { en: "Environment", ar: "البيئة" },
+    energy: { en: "Energy & Utilities", ar: "الطاقة والمرافق" },
+    telecom: { en: "Telecom & Internet", ar: "الاتصالات والإنترنت" },
+    banking: { en: "Banking & Finance", ar: "البنوك والمالية" },
+    "real-estate": { en: "Real Estate", ar: "العقارات" },
+    tourism: { en: "Tourism", ar: "السياحة" },
+    sports: { en: "Sports & Fitness", ar: "الرياضة واللياقة" },
+    religion: { en: "Religion", ar: "الدين" },
+    government: { en: "Government", ar: "الحكومة" },
+    labor: { en: "Labor Market", ar: "سوق العمل" },
+    "civil-society": { en: "Civil Society", ar: "المجتمع المدني" },
+    media: { en: "Media & Press", ar: "الإعلام والصحافة" },
+    agriculture: { en: "Agriculture", ar: "الزراعة والغذاء" },
+  };
+
   const data = CATEGORY_MAP[slug];
-  const categoryName = t(`categories.${slug}`) || slug;
+  const categoryName = NAMES[slug]?.[locale] || slug;
 
   if (!data) {
     return (
@@ -445,12 +629,14 @@ export default function CategoryPage() {
         return <MarketsCategory data={data} t={t} locale={locale} />;
       case "education":
         return <EducationCategory data={data} t={t} locale={locale} />;
+      case "health":
       case "healthcare":
         return <HealthcareCategory data={data} t={t} locale={locale} />;
       case "economy":
         return <EconomyCategory data={data} t={t} locale={locale} />;
       default:
-        return <EmptyState />;
+        // Generic auto-renderer for all new categories
+        return <GenericCategory data={data} locale={locale} />;
     }
   };
 

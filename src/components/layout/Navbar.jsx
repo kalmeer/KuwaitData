@@ -5,22 +5,28 @@ import { usePathname } from "next/navigation";
 import { useState, useRef, useEffect } from "react";
 
 const NAV_LINKS = [
-  { label: "Home", labelAr: "\u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629", href: "/" },
-  { label: "Map", labelAr: "\u0627\u0644\u062E\u0631\u064A\u0637\u0629", href: "/map" },
+  { label: "Home", labelAr: "الرئيسية", href: "/" },
+  { label: "Map", labelAr: "الخريطة", href: "/map" },
   {
     label: "Categories",
-    labelAr: "\u0627\u0644\u0641\u0626\u0627\u062A",
+    labelAr: "الفئات",
     href: "#",
     children: [
-      { label: "Population", labelAr: "\u0627\u0644\u0633\u0643\u0627\u0646", href: "/category/population" },
-      { label: "Economy", labelAr: "\u0627\u0644\u0627\u0642\u062A\u0635\u0627\u062F", href: "/category/economy" },
-      { label: "Education", labelAr: "\u0627\u0644\u062A\u0639\u0644\u064A\u0645", href: "/category/education" },
-      { label: "Health", labelAr: "\u0627\u0644\u0635\u062D\u0629", href: "/category/health" },
-      { label: "Housing", labelAr: "\u0627\u0644\u0625\u0633\u0643\u0627\u0646", href: "/category/housing" },
+      { label: "Population", labelAr: "السكان", href: "/category/population" },
+      { label: "Economy", labelAr: "الاقتصاد", href: "/category/economy" },
+      { label: "Education", labelAr: "التعليم", href: "/category/education" },
+      { label: "Healthcare", labelAr: "الصحة", href: "/category/health" },
+      { label: "Housing", labelAr: "الإسكان", href: "/category/housing" },
+      { label: "Transportation", labelAr: "النقل", href: "/category/transportation" },
+      { label: "Energy", labelAr: "الطاقة", href: "/category/energy" },
+      { label: "Banking", labelAr: "البنوك", href: "/category/banking" },
+      { label: "Real Estate", labelAr: "العقارات", href: "/category/real-estate" },
+      { label: "Tourism", labelAr: "السياحة", href: "/category/tourism" },
+      { label: "View All 34...", labelAr: "عرض الكل 34...", href: "/#categories" },
     ],
   },
-  { label: "Compare", labelAr: "\u0645\u0642\u0627\u0631\u0646\u0629", href: "/compare" },
-  { label: "About", labelAr: "\u062D\u0648\u0644", href: "/about" },
+  { label: "Compare", labelAr: "مقارنة", href: "/compare" },
+  { label: "About", labelAr: "حول", href: "/about" },
 ];
 
 function HamburgerIcon() {
@@ -131,16 +137,18 @@ export default function Navbar({ locale = "en" }) {
                     <ChevronDownIcon />
                   </button>
                   {dropdownOpen && (
-                    <div className="absolute left-0 top-full mt-1 w-48 rounded-lg border border-gray-200 bg-white py-1 shadow-lg">
-                      {link.children.map((child) => (
-                        <Link
-                          key={child.href}
-                          href={child.href}
-                          className="block px-4 py-2 text-sm text-gray-700 transition-colors hover:bg-gray-100 hover:text-[#007A3D]"
-                        >
-                          {isArabic ? child.labelAr : child.label}
-                        </Link>
-                      ))}
+                    <div className="absolute left-0 top-full mt-1 w-80 rounded-lg border border-gray-200 bg-white py-2 shadow-lg">
+                      <div className="grid grid-cols-2 gap-0">
+                        {link.children.map((child) => (
+                          <Link
+                            key={child.href}
+                            href={child.href}
+                            className="block px-4 py-2 text-sm text-gray-700 transition-colors hover:bg-gray-100 hover:text-[#007A3D]"
+                          >
+                            {isArabic ? child.labelAr : child.label}
+                          </Link>
+                        ))}
+                      </div>
                     </div>
                   )}
                 </div>

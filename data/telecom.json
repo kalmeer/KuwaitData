@@ -1,0 +1,298 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "CITRA (Communications & Information Technology Regulatory Authority), DataReportal, ITU, Ookla Speedtest, worlddata.info",
+  "mobileSubscribers": {
+    "totalMillions": 7.78,
+    "penetrationRatePercent": 156,
+    "averagePhonesPerPerson": 1.7,
+    "prepaidPercent": 52,
+    "postpaidPercent": 48,
+    "annualChangePercent": -1.1,
+    "broadbandMobilePercent": 99.8,
+    "note": "Kuwait has one of the highest mobile penetration rates globally, with many residents carrying multiple SIM cards",
+    "year": 2025,
+    "source": "CITRA, DataReportal Digital 2025"
+  },
+  "mobileOperators": [
+    {
+      "name": "Zain Kuwait",
+      "nameAr": "زين الكويت",
+      "founded": 1983,
+      "formerName": "Mobile Telecommunications Company (MTC)",
+      "subscribersMillions": 3.1,
+      "marketSharePercent": 39.8,
+      "technology": ["2G", "3G", "4G LTE", "4G LTE-A", "5G"],
+      "5gLaunchYear": 2019,
+      "5gCoveragePercent": 97,
+      "revenueMillionKWD": 385,
+      "parentCompany": "Zain Group (listed on Boursa Kuwait)",
+      "note": "First mobile operator in Kuwait and the Middle East. Largest operator by revenue and subscribers."
+    },
+    {
+      "name": "Ooredoo Kuwait",
+      "nameAr": "أوريدو الكويت",
+      "founded": 1999,
+      "formerName": "National Mobile Telecommunications (Wataniya Telecom)",
+      "subscribersMillions": 2.5,
+      "marketSharePercent": 32.1,
+      "technology": ["2G", "3G", "4G LTE", "4G LTE-A", "5G"],
+      "5gLaunchYear": 2020,
+      "5gCoveragePercent": 93,
+      "revenueMillionKWD": 275,
+      "parentCompany": "Ooredoo Group (Qatar)"
+    },
+    {
+      "name": "STC Kuwait (stc)",
+      "nameAr": "إس تي سي الكويت",
+      "founded": 2008,
+      "formerName": "Viva Kuwait",
+      "subscribersMillions": 2.18,
+      "marketSharePercent": 28.1,
+      "technology": ["3G", "4G LTE", "4G LTE-A", "5G"],
+      "5gLaunchYear": 2020,
+      "5gCoveragePercent": 91,
+      "revenueMillionKWD": 210,
+      "parentCompany": "Saudi Telecom Company (stc Group)",
+      "note": "Third and newest operator; gained market share rapidly through competitive pricing"
+    }
+  ],
+  "fiveG": {
+    "launchYear": 2019,
+    "firstOperator": "Zain Kuwait",
+    "populationCoveragePercent": 97,
+    "geographicCoveragePercent": 85,
+    "spectrumBands": ["3.5 GHz (n78)", "2.1 GHz (n1)", "700 MHz (n28)", "26 GHz (mmWave)"],
+    "averageDownloadSpeedMbps": 450,
+    "subscribersEstimateMillions": 2.5,
+    "note": "Kuwait was among the first countries in the Middle East to deploy commercial 5G networks",
+    "source": "CITRA, GSMA"
+  },
+  "internetPenetration": {
+    "totalUsersMillions": 4.94,
+    "penetrationRatePercent": 99.0,
+    "annualGrowthUsers": 100000,
+    "annualGrowthPercent": 2.1,
+    "year": 2025,
+    "source": "DataReportal Digital 2025"
+  },
+  "broadband": {
+    "fixedBroadband": {
+      "totalSubscribers": 650000,
+      "penetrationRatePercent": 13.1,
+      "fiberToTheHome": {
+        "subscribers": 425000,
+        "coveragePercent": 72,
+        "note": "Fiber deployment led by Qualitynet (FASTtelco) and operators"
+      },
+      "dsl": {
+        "subscribers": 175000,
+        "note": "Declining as users migrate to fiber"
+      },
+      "fixedWireless": {
+        "subscribers": 50000,
+        "note": "5G-based fixed wireless access growing"
+      }
+    },
+    "mobileDataOnly": {
+      "note": "Most internet access in Kuwait is via mobile broadband. Fixed broadband penetration is low relative to mobile."
+    },
+    "source": "CITRA, ITU"
+  },
+  "fixedLines": {
+    "totalSubscribers": 572621,
+    "penetrationPercent": 11.8,
+    "trend": "Declining steadily as mobile replaces fixed-line usage",
+    "year": 2023,
+    "source": "ITU, worlddata.info"
+  },
+  "internetSpeed": {
+    "mobile": {
+      "medianDownloadMbps": 263.59,
+      "medianUploadMbps": 36.0,
+      "globalRankDownload": 3,
+      "globalRankUpload": 4,
+      "annualImprovementPercent": 39.4
+    },
+    "fixedBroadband": {
+      "medianDownloadMbps": 200.38,
+      "medianUploadMbps": 47.96,
+      "globalRankDownload": 24,
+      "globalRankUpload": 76,
+      "annualImprovementPercent": 35.0
+    },
+    "year": 2025,
+    "source": "Ookla Speedtest Global Index, DataReportal Digital 2025"
+  },
+  "socialMedia": {
+    "totalUsersMillions": 3.99,
+    "penetrationRatePercent": 80.1,
+    "genderSplit": {
+      "femalePercent": 37.4,
+      "malePercent": 62.6
+    },
+    "platforms": [
+      {
+        "name": "TikTok",
+        "usersMillions": 3.99,
+        "penetrationPercent": 80.9,
+        "note": "Ages 18+ only; highest reach among platforms",
+        "annualGrowthPercent": 29.2
+      },
+      {
+        "name": "YouTube",
+        "usersMillions": 3.24,
+        "penetrationPercent": 65.0,
+        "annualGrowthPercent": -3.6
+      },
+      {
+        "name": "Instagram",
+        "usersMillions": 2.85,
+        "penetrationPercent": 57.2,
+        "annualGrowthPercent": 36.6,
+        "genderSplit": { "femalePercent": 38.6, "malePercent": 61.4 }
+      },
+      {
+        "name": "Snapchat",
+        "usersMillions": 2.37,
+        "penetrationPercent": 47.4,
+        "annualGrowthPercent": 5.1,
+        "genderSplit": { "femalePercent": 47.0, "malePercent": 52.1 },
+        "note": "Most gender-balanced platform in Kuwait"
+      },
+      {
+        "name": "Facebook",
+        "usersMillions": 2.40,
+        "penetrationPercent": 48.1,
+        "annualGrowthPercent": 33.3,
+        "genderSplit": { "femalePercent": 30.8, "malePercent": 69.2 }
+      },
+      {
+        "name": "X (Twitter)",
+        "usersMillions": 1.50,
+        "penetrationPercent": 30.0,
+        "annualGrowthPercent": 5.7,
+        "genderSplit": { "femalePercent": 40.2, "malePercent": 59.8 },
+        "note": "Widely used for news and political discussion in Kuwait"
+      },
+      {
+        "name": "Facebook Messenger",
+        "usersMillions": 1.60,
+        "penetrationPercent": 32.1,
+        "annualGrowthPercent": 30.8
+      },
+      {
+        "name": "LinkedIn",
+        "usersMillions": 1.20,
+        "penetrationPercent": 24.1,
+        "annualGrowthPercent": 18.3,
+        "genderSplit": { "femalePercent": 27.8, "malePercent": 72.2 }
+      },
+      {
+        "name": "WhatsApp",
+        "penetrationPercent": 92,
+        "note": "Usage data estimated; WhatsApp is the dominant messaging app in Kuwait but exact user counts are not publicly reported by Meta"
+      }
+    ],
+    "year": 2025,
+    "source": "DataReportal Digital 2025, We Are Social"
+  },
+  "eGovernment": {
+    "sahelApp": {
+      "nameAr": "تطبيق سهل",
+      "description": "Unified government services mobile application launched in 2019",
+      "registeredUsersMillions": 2.1,
+      "monthlyActiveUsersMillions": 1.4,
+      "servicesAvailable": 850,
+      "governmentEntitiesConnected": 110,
+      "topServices": [
+        "Civil ID renewal (PACI)",
+        "Traffic violations and payments (MOI)",
+        "Visa applications and residency (MOI)",
+        "Electricity and water bills (MEW)",
+        "Municipal permits (Kuwait Municipality)",
+        "Ministry of Justice services",
+        "Health appointment booking (MOH)"
+      ],
+      "appRating": {
+        "appStore": 4.7,
+        "googlePlay": 4.5
+      },
+      "launchYear": 2019,
+      "operator": "CAIT (Central Agency for Information Technology)"
+    },
+    "kuwaitMobileID": {
+      "nameAr": "هويتي",
+      "description": "Digital identity app replacing physical Civil ID for many services",
+      "registeredUsersMillions": 1.8,
+      "launchYear": 2022
+    },
+    "digitalPayments": {
+      "note": "Kuwait government services increasingly integrated with KNET payment gateway and Apple Pay/Google Pay"
+    },
+    "source": "CAIT, Sahel App"
+  },
+  "domainRegistrations": {
+    "tld": ".kw",
+    "registrar": "CITRA (Communications & Information Technology Regulatory Authority)",
+    "totalRegisteredDomains": 8500,
+    "categories": [
+      { "extension": ".com.kw", "purpose": "Commercial entities" },
+      { "extension": ".net.kw", "purpose": "Network providers" },
+      { "extension": ".org.kw", "purpose": "Non-profit organizations" },
+      { "extension": ".edu.kw", "purpose": "Educational institutions" },
+      { "extension": ".gov.kw", "purpose": "Government entities" }
+    ],
+    "note": "Relatively low .kw adoption as many Kuwaiti businesses prefer .com domains",
+    "source": "CITRA"
+  },
+  "citra": {
+    "fullName": "Communications & Information Technology Regulatory Authority",
+    "fullNameAr": "الهيئة العامة للاتصالات وتقنية المعلومات",
+    "established": 2014,
+    "previousBody": "Ministry of Communications",
+    "responsibilities": [
+      "Telecom licensing and regulation",
+      "Spectrum management and allocation",
+      "Consumer protection in telecom sector",
+      ".kw domain administration",
+      "Internet service provider (ISP) licensing",
+      "Cybersecurity policy coordination",
+      "Cloud computing provider regulation",
+      "Numbering plan management",
+      "Type approval of telecom equipment",
+      "Competition oversight in telecom market"
+    ],
+    "licensedISPs": 8,
+    "majorISPs": [
+      { "name": "Qualitynet (FASTtelco)", "nameAr": "كواليتي نت" },
+      { "name": "Gulfnet", "nameAr": "غلف نت" },
+      { "name": "KEMS (Zajil)", "nameAr": "زاجل" },
+      { "name": "Mada Communications", "nameAr": "مدى للاتصالات" }
+    ],
+    "source": "CITRA"
+  },
+  "mobileCost": {
+    "averageMonthlyCostUSD": 21.70,
+    "percentOfAverageIncome": 0.64,
+    "globalAveragePercent": 4.7,
+    "note": "Kuwait mobile costs are very affordable relative to income",
+    "year": 2025,
+    "source": "worlddata.info"
+  },
+  "historicalMobileSubscribers": [
+    { "year": 2005, "subscribersMillions": 2.54, "penetrationPercent": 97 },
+    { "year": 2010, "subscribersMillions": 4.40, "penetrationPercent": 144 },
+    { "year": 2015, "subscribersMillions": 7.52, "penetrationPercent": 186 },
+    { "year": 2018, "subscribersMillions": 8.60, "penetrationPercent": 196 },
+    { "year": 2020, "subscribersMillions": 7.73, "penetrationPercent": 181 },
+    { "year": 2023, "subscribersMillions": 8.11, "penetrationPercent": 167 },
+    { "year": 2025, "subscribersMillions": 7.78, "penetrationPercent": 156 }
+  ],
+  "demographics": {
+    "totalPopulation": 4980000,
+    "urbanizationPercent": 100,
+    "medianAge": 34.8,
+    "year": 2025,
+    "source": "DataReportal Digital 2025"
+  }
+}

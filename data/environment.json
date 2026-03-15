@@ -1,0 +1,961 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "EPA Kuwait, KISR, World Bank, Yale EPI, IQAir, Our World in Data, IEA, WHO, UNCCD, Kuwait Meteorological Department",
+  "climate": {
+    "overview": {
+      "en": "Kuwait has a hot desert climate (BWh) with extremely hot summers and mild winters. It is one of the hottest countries on Earth, with summer temperatures regularly exceeding 50°C.",
+      "ar": "يتميز مناخ الكويت بأنه مناخ صحراوي حار مع صيف شديد الحرارة وشتاء معتدل. تُعد من أكثر الدول حرارة على وجه الأرض"
+    },
+    "monthlyAverages": [
+      {
+        "month": "January",
+        "monthAr": "يناير",
+        "avgHighC": 18.4,
+        "avgLowC": 7.5,
+        "rainfallMM": 26.2,
+        "humidityPercent": 60,
+        "sunshineHours": 7.5
+      },
+      {
+        "month": "February",
+        "monthAr": "فبراير",
+        "avgHighC": 20.8,
+        "avgLowC": 9.0,
+        "rainfallMM": 13.2,
+        "humidityPercent": 52,
+        "sunshineHours": 8.0
+      },
+      {
+        "month": "March",
+        "monthAr": "مارس",
+        "avgHighC": 25.5,
+        "avgLowC": 13.2,
+        "rainfallMM": 13.5,
+        "humidityPercent": 43,
+        "sunshineHours": 8.5
+      },
+      {
+        "month": "April",
+        "monthAr": "أبريل",
+        "avgHighC": 32.5,
+        "avgLowC": 19.2,
+        "rainfallMM": 10.8,
+        "humidityPercent": 35,
+        "sunshineHours": 9.5
+      },
+      {
+        "month": "May",
+        "monthAr": "مايو",
+        "avgHighC": 39.5,
+        "avgLowC": 25.0,
+        "rainfallMM": 1.2,
+        "humidityPercent": 24,
+        "sunshineHours": 10.8
+      },
+      {
+        "month": "June",
+        "monthAr": "يونيو",
+        "avgHighC": 44.5,
+        "avgLowC": 28.5,
+        "rainfallMM": 0.0,
+        "humidityPercent": 18,
+        "sunshineHours": 12.0
+      },
+      {
+        "month": "July",
+        "monthAr": "يوليو",
+        "avgHighC": 46.8,
+        "avgLowC": 30.5,
+        "rainfallMM": 0.0,
+        "humidityPercent": 16,
+        "sunshineHours": 11.8
+      },
+      {
+        "month": "August",
+        "monthAr": "أغسطس",
+        "avgHighC": 46.2,
+        "avgLowC": 29.8,
+        "rainfallMM": 0.0,
+        "humidityPercent": 18,
+        "sunshineHours": 11.5
+      },
+      {
+        "month": "September",
+        "monthAr": "سبتمبر",
+        "avgHighC": 42.0,
+        "avgLowC": 25.8,
+        "rainfallMM": 0.0,
+        "humidityPercent": 22,
+        "sunshineHours": 10.5
+      },
+      {
+        "month": "October",
+        "monthAr": "أكتوبر",
+        "avgHighC": 35.5,
+        "avgLowC": 20.5,
+        "rainfallMM": 2.5,
+        "humidityPercent": 32,
+        "sunshineHours": 9.2
+      },
+      {
+        "month": "November",
+        "monthAr": "نوفمبر",
+        "avgHighC": 26.5,
+        "avgLowC": 13.5,
+        "rainfallMM": 22.8,
+        "humidityPercent": 48,
+        "sunshineHours": 8.0
+      },
+      {
+        "month": "December",
+        "monthAr": "ديسمبر",
+        "avgHighC": 20.2,
+        "avgLowC": 8.8,
+        "rainfallMM": 24.8,
+        "humidityPercent": 58,
+        "sunshineHours": 7.2
+      }
+    ],
+    "annualAverages": {
+      "avgHighC": 33.2,
+      "avgLowC": 19.3,
+      "totalRainfallMM": 115,
+      "avgHumidityPercent": 35,
+      "avgSunshineHoursPerDay": 9.5
+    },
+    "recordTemperatures": {
+      "allTimeHighC": 54.4,
+      "allTimeHighYear": 2016,
+      "allTimeHighLocation": "Mitribah",
+      "allTimeHighLocationAr": "مطربة",
+      "recentHighC": 53.2,
+      "recentHighYear": 2023,
+      "recentHighLocation": "Nawasib",
+      "recentHighLocationAr": "النويصيب",
+      "summer2024PeakC": 51.0,
+      "summer2024PeakLocation": "Al-Jahra",
+      "summer2024PeakLocationAr": "الجهراء",
+      "allTimeLowC": -4.0,
+      "allTimeLowYear": 1964,
+      "daysAbove45CPerYear": 50,
+      "daysAbove50CPerYear": 8,
+      "source": "Kuwait Meteorological Department"
+    }
+  },
+  "airQuality": {
+    "overview": {
+      "en": "Kuwait faces significant air quality challenges due to dust storms, vehicle emissions, and oil and gas industry operations. Kuwait City was ranked among the world's top 10 most polluted cities in February 2026.",
+      "ar": "تواجه الكويت تحديات كبيرة في جودة الهواء بسبب العواصف الرملية وانبعاثات المركبات وعمليات صناعة النفط والغاز"
+    },
+    "annualAverage2024": {
+      "PM25_ugm3": 30.2,
+      "AQI": 88,
+      "category": "Moderate",
+      "categoryAr": "معتدل",
+      "WHOGuidelineExceedanceFactor": 6.4,
+      "source": "IQAir 2024 Annual Report"
+    },
+    "monthlyPM25_ugm3": {
+      "january": 28.5,
+      "february": 26.8,
+      "march": 29.8,
+      "april": 27.1,
+      "may": 31.2,
+      "june": 30.9,
+      "july": 31.6,
+      "august": 41.5,
+      "september": 35.2,
+      "october": 55.7,
+      "november": 18.4,
+      "december": 22.0,
+      "source": "IQAir / US Embassy Kuwait Air Quality Monitor"
+    },
+    "majorPollutants": [
+      {
+        "name": "PM10",
+        "nameAr": "الجسيمات العالقة PM10",
+        "primarySource": "Desert dust, construction, traffic",
+        "primarySourceAr": "غبار الصحراء والبناء والمرور"
+      },
+      {
+        "name": "PM2.5",
+        "nameAr": "الجسيمات الدقيقة PM2.5",
+        "primarySource": "Vehicle exhaust, oil refineries, power plants",
+        "primarySourceAr": "عوادم السيارات ومصافي النفط ومحطات الطاقة"
+      },
+      {
+        "name": "NO2",
+        "nameAr": "ثاني أكسيد النيتروجين",
+        "primarySource": "Vehicle emissions, power generation",
+        "primarySourceAr": "انبعاثات المركبات وتوليد الطاقة"
+      },
+      {
+        "name": "SO2",
+        "nameAr": "ثاني أكسيد الكبريت",
+        "primarySource": "Oil refineries, power stations",
+        "primarySourceAr": "مصافي النفط ومحطات الطاقة"
+      },
+      {
+        "name": "O3",
+        "nameAr": "الأوزون",
+        "primarySource": "Photochemical reactions in high UV conditions",
+        "primarySourceAr": "تفاعلات كيميائية ضوئية في ظروف الأشعة فوق البنفسجية العالية"
+      }
+    ],
+    "pollutionSources": {
+      "dustStorms": "Primary seasonal contributor, especially May-August",
+      "oilAndGas": "Flaring, refinery emissions, upstream operations",
+      "vehicular": "Over 2.2 million registered vehicles in a small land area",
+      "industrial": "Petrochemical plants, power stations, cement factories"
+    }
+  },
+  "emissions": {
+    "co2": {
+      "totalMtCO2_2023": 111.6,
+      "perCapitaTonnes_2023": 24.9,
+      "globalRankPerCapita": 8,
+      "globalSharePercent": 0.29,
+      "trend": "Slight increase from 109.4 Mt in 2022",
+      "source": "Our World in Data / IEA 2023"
+    },
+    "greenhouseGas": {
+      "totalMtCO2e": 188,
+      "breakdownByGas": {
+        "co2Percent": 67.9,
+        "methanePercent": 17.2,
+        "nitrousOxidePercent": 0.7,
+        "otherPercent": 14.2
+      },
+      "source": "Climate Change Tracker / UNFCCC"
+    },
+    "bySector": {
+      "energyAndElectricity": {
+        "percent": 52,
+        "note": "Power generation for cooling is a major driver"
+      },
+      "oilAndGas": {
+        "percent": 28,
+        "note": "Upstream extraction, refining, and flaring"
+      },
+      "transport": {
+        "percent": 14,
+        "note": "Heavy reliance on private vehicles"
+      },
+      "industrial": {
+        "percent": 4
+      },
+      "other": {
+        "percent": 2
+      }
+    },
+    "parisCarbonNeutralityTarget": 2060,
+    "emissionsReductionPledge": {
+      "targetPercent": 7.4,
+      "byYear": 2035,
+      "baselineYear": 2019,
+      "note": "Kuwait's updated NDC under the Paris Agreement"
+    }
+  },
+  "water": {
+    "overview": {
+      "en": "Kuwait has no rivers, lakes, or natural freshwater sources. It is one of the most water-scarce countries in the world, relying almost entirely on seawater desalination for its freshwater supply.",
+      "ar": "لا تمتلك الكويت أنهاراً أو بحيرات أو مصادر مياه عذبة طبيعية. وهي من أكثر الدول شحاً بالمياه في العالم وتعتمد بشكل شبه كامل على تحلية مياه البحر"
+    },
+    "freshwaterAvailability": {
+      "cubicMetersPerCapitaPerYear": 5,
+      "classification": "Absolute water scarcity",
+      "classificationAr": "شح مائي مطلق",
+      "globalRank": "Among the lowest 5 countries worldwide"
+    },
+    "desalination": {
+      "totalCapacityMCM_perDay": 3.11,
+      "percentOfDrinkingWater": 90,
+      "numberOfPlants": 8,
+      "plants": [
+        {
+          "name": "Az-Zour North",
+          "nameAr": "الزور الشمالية",
+          "capacityMIGD": 107,
+          "capacityM3PerDay": 486500,
+          "type": "Reverse Osmosis / Multi-Stage Flash",
+          "yearCommissioned": 2016,
+          "note": "Largest integrated water and power plant in Kuwait"
+        },
+        {
+          "name": "Az-Zour South",
+          "nameAr": "الزور الجنوبية",
+          "capacityMIGD": 30,
+          "capacityM3PerDay": 136000,
+          "type": "Multi-Stage Flash",
+          "yearCommissioned": 2015
+        },
+        {
+          "name": "Doha West",
+          "nameAr": "الدوحة الغربية",
+          "capacityMIGD": 170,
+          "capacityM3PerDay": 773000,
+          "type": "Multi-Stage Flash",
+          "yearCommissioned": 1977,
+          "note": "Largest capacity desalination plant by volume"
+        },
+        {
+          "name": "Doha East",
+          "nameAr": "الدوحة الشرقية",
+          "capacityMIGD": 42,
+          "capacityM3PerDay": 191000,
+          "type": "Multi-Stage Flash",
+          "yearCommissioned": 1978
+        },
+        {
+          "name": "Shuwaikh",
+          "nameAr": "الشويخ",
+          "capacityMIGD": 52,
+          "capacityM3PerDay": 236000,
+          "type": "Multi-Stage Flash",
+          "yearCommissioned": 1953,
+          "note": "Kuwait's first desalination plant"
+        },
+        {
+          "name": "Shuaiba North",
+          "nameAr": "الشعيبة الشمالية",
+          "capacityMIGD": 45,
+          "capacityM3PerDay": 204500,
+          "type": "Multi-Stage Flash",
+          "yearCommissioned": 1965
+        },
+        {
+          "name": "Shuaiba South",
+          "nameAr": "الشعيبة الجنوبية",
+          "capacityMIGD": 30,
+          "capacityM3PerDay": 136000,
+          "type": "Multi-Stage Flash",
+          "yearCommissioned": 1970
+        },
+        {
+          "name": "Sabiya",
+          "nameAr": "الصبية",
+          "capacityMIGD": 60,
+          "capacityM3PerDay": 273000,
+          "type": "Multi-Stage Flash / Reverse Osmosis",
+          "yearCommissioned": 2007
+        }
+      ],
+      "plannedExpansion": {
+        "name": "Doha New Desalination Plant",
+        "nameAr": "محطة تحلية الدوحة الجديدة",
+        "capacityMIGD": 50,
+        "status": "Planning phase",
+        "note": "Kuwait's ninth desalination plant, planned by KISR"
+      },
+      "source": "Ministry of Electricity, Water and Renewable Energy (MEW)"
+    },
+    "consumption": {
+      "perCapitaLitersPerDay": 500,
+      "totalDemandMCM_perYear": 780,
+      "annualGrowthRatePercent": 6,
+      "projectedDemand2030MCM_perYear": 1050,
+      "note": "Among the highest per capita water consumption rates globally"
+    },
+    "groundwater": {
+      "totalReservesMillionM3": 2000,
+      "quality": "Mostly brackish, not suitable for drinking without treatment",
+      "qualityAr": "معظمها مالحة وغير صالحة للشرب دون معالجة",
+      "mainAquifers": ["Dammam", "Kuwait Group", "Hasa"],
+      "depletionConcern": true
+    }
+  },
+  "wasteManagement": {
+    "overview": {
+      "en": "Kuwait faces a growing waste crisis with one of the highest per capita waste generation rates globally. The predominant waste disposal method remains landfilling, with minimal recycling infrastructure.",
+      "ar": "تواجه الكويت أزمة نفايات متزايدة مع واحد من أعلى معدلات توليد النفايات للفرد عالمياً. لا تزال المكبات هي الطريقة السائدة للتخلص من النفايات"
+    },
+    "municipalSolidWaste": {
+      "perCapitaKgPerDay": 1.7,
+      "perCapitaKgPerYear": 620,
+      "totalMunicipalWasteMtPerYear": 3.2,
+      "organicWastePerCapitaKgPerDay": 1.4,
+      "composition": {
+        "organicPercent": 40,
+        "plasticsPercent": 21,
+        "paperPercent": 15,
+        "metalPercent": 8,
+        "glassPercent": 5,
+        "otherPercent": 11
+      }
+    },
+    "recycling": {
+      "formalRecyclingRatePercent": 5,
+      "informalRecyclingSectorExists": true,
+      "note": "No comprehensive formal municipal recycling program; informal sector collects and sells recyclable materials",
+      "recyclablePotentialPercent": 51
+    },
+    "landfills": {
+      "totalSites": 18,
+      "activeSites": 4,
+      "closedSites": 14,
+      "landAreaOccupiedKm2": 45,
+      "projectedAreaKm2By2025": 60,
+      "activeLandfills": [
+        {
+          "name": "South Seven Ring Road (SSRR)",
+          "nameAr": "جنوب الطريق الدائري السابع",
+          "status": "Active",
+          "note": "Largest site, handles over 50% of total national waste"
+        },
+        {
+          "name": "Mina Abdullah",
+          "nameAr": "ميناء عبدالله",
+          "status": "Active"
+        },
+        {
+          "name": "Al-Jahra / Amgarah",
+          "nameAr": "الجهراء / أمغرة",
+          "status": "Active"
+        },
+        {
+          "name": "North Seven Ring Road",
+          "nameAr": "شمال الطريق الدائري السابع",
+          "status": "Active"
+        }
+      ],
+      "majorClosedSites": [
+        {
+          "name": "Jleeb Al-Shuyoukh",
+          "nameAr": "جليب الشيوخ",
+          "status": "Closed"
+        },
+        {
+          "name": "Sulaibiyah",
+          "nameAr": "الصليبية",
+          "status": "Closed"
+        },
+        {
+          "name": "Al-Qurain",
+          "nameAr": "القرين",
+          "status": "Closed"
+        }
+      ],
+      "note": "None of Kuwait's landfills meet sanitary landfill criteria; they operate as open dumpsites",
+      "source": "EPA Kuwait / Fraunhofer UMSICHT"
+    },
+    "nationalStrategy": {
+      "name": "National Solid Waste Strategy",
+      "nameAr": "الاستراتيجية الوطنية للنفايات الصلبة",
+      "timeframeYears": 30,
+      "status": "Under development with slow progress as of 2025",
+      "source": "Kuwait National Development Plan 2020-2025"
+    }
+  },
+  "biodiversity": {
+    "overview": {
+      "en": "Despite its arid desert environment, Kuwait supports a surprising variety of wildlife, particularly migratory birds and marine species. Over 2 million migratory birds pass through Kuwait annually.",
+      "ar": "على الرغم من بيئتها الصحراوية القاحلة، تدعم الكويت تنوعاً مدهشاً من الحياة البرية، خاصة الطيور المهاجرة والأنواع البحرية"
+    },
+    "speciesCounts": {
+      "birds": 442,
+      "breedingBirds": 18,
+      "reptiles": 39,
+      "mammals": 30,
+      "amphibians": 1,
+      "bonyFish": 305,
+      "cartilaginousFish": 42,
+      "wildPlants": 400,
+      "source": "IUCN / Kuwait Environment Public Authority"
+    },
+    "migratoryBirds": {
+      "annualMigratory": "2-3 million",
+      "majorRoutes": "Central Asian and East African flyways",
+      "peakSeasons": ["March-April", "September-November"],
+      "note": "Kuwait is located at the crossroads of several major bird migration routes"
+    },
+    "endangeredSpecies": [
+      {
+        "name": "Hawksbill Turtle",
+        "nameAr": "السلحفاة صقرية المنقار",
+        "scientificName": "Eretmochelys imbricata",
+        "status": "Critically Endangered",
+        "habitat": "Coral reefs and coastal waters"
+      },
+      {
+        "name": "Green Sea Turtle",
+        "nameAr": "السلحفاة الخضراء",
+        "scientificName": "Chelonia mydas",
+        "status": "Endangered",
+        "habitat": "Coastal and marine waters"
+      },
+      {
+        "name": "Indo-Pacific Humpback Dolphin",
+        "nameAr": "الدلفين الأحدب",
+        "scientificName": "Sousa chinensis",
+        "status": "Vulnerable",
+        "habitat": "Nearshore coastal waters"
+      },
+      {
+        "name": "Arabian Oryx",
+        "nameAr": "المها العربي",
+        "scientificName": "Oryx leucoryx",
+        "status": "Vulnerable",
+        "habitat": "Desert reserves (reintroduced)"
+      },
+      {
+        "name": "Sooty Falcon",
+        "nameAr": "الصقر الأسخم",
+        "scientificName": "Falco concolor",
+        "status": "Vulnerable",
+        "habitat": "Coastal islands, desert"
+      },
+      {
+        "name": "Greater Spotted Eagle",
+        "nameAr": "العقاب المنقط الكبير",
+        "scientificName": "Clanga clanga",
+        "status": "Vulnerable",
+        "habitat": "Wetlands and open areas"
+      },
+      {
+        "name": "Spiny-tailed Lizard",
+        "nameAr": "الضب",
+        "scientificName": "Uromastyx aegyptia",
+        "status": "Vulnerable",
+        "habitat": "Desert burrows"
+      }
+    ],
+    "marineLife": {
+      "coralSpecies": 35,
+      "fishSpecies": 347,
+      "shrimpSpecies": 12,
+      "seagrassHabitats": true,
+      "mangroveAreas": true,
+      "keyMarineAreas": [
+        "Kuwait Bay",
+        "Kubbar Island reefs",
+        "Qaruh Island coral reefs",
+        "Umm Al-Maradim reef systems"
+      ],
+      "threats": [
+        "Overfishing",
+        "Coastal development and artificial islands",
+        "Oil spills and industrial pollution",
+        "Thermal pollution from desalination plant discharge",
+        "Wastewater discharge"
+      ]
+    }
+  },
+  "protectedAreas": {
+    "overview": {
+      "en": "Kuwait has designated several nature reserves to protect its terrestrial and marine environments. The government aims to expand protected areas from approximately 3% to 20% of total area.",
+      "ar": "خصصت الكويت عدة محميات طبيعية لحماية بيئاتها البرية والبحرية. تهدف الحكومة إلى توسيع المناطق المحمية من حوالي 3% إلى 20% من المساحة الإجمالية"
+    },
+    "terrestrialProtectedPercent": 3.2,
+    "targetProtectedPercent": 20,
+    "managingAuthority": "Environment Public Authority (EPA)",
+    "managingAuthorityAr": "الهيئة العامة للبيئة",
+    "natureReserves": [
+      {
+        "name": "Sabah Al-Ahmad Natural Reserve",
+        "nameAr": "محمية صباح الأحمد الطبيعية",
+        "areaKm2": 330,
+        "established": 2004,
+        "type": "Terrestrial and Coastal",
+        "location": "North of Kuwait Bay, along Subiya Road",
+        "features": "Coastal and desert sections, over 250 bird species recorded",
+        "source": "EPA Kuwait"
+      },
+      {
+        "name": "Jahra Pools Nature Reserve",
+        "nameAr": "محمية جال الزور الطبيعية - برك الجهراء",
+        "areaHa": 2800,
+        "established": 1987,
+        "type": "Wetland",
+        "location": "Northwest Kuwait, near Jahra",
+        "features": "Kuwait's largest inland marsh, shallow pools, reed beds, salt marshes, Ramsar site candidate",
+        "birdSpeciesRecorded": 280,
+        "source": "Key Biodiversity Areas / KuwaitBirds.org"
+      },
+      {
+        "name": "Al-Jahra Nature Reserve",
+        "nameAr": "محمية الجهراء الطبيعية",
+        "areaKm2": 3,
+        "established": 1987,
+        "type": "Coastal Wetland",
+        "location": "South coast of Kuwait Bay",
+        "features": "Important bird area, tidal mudflats"
+      },
+      {
+        "name": "Jal Az-Zor National Park",
+        "nameAr": "منتزه جال الزور الوطني",
+        "areaKm2": 54,
+        "established": 1989,
+        "type": "Terrestrial",
+        "location": "Northern Kuwait coast",
+        "features": "Coastal cliffs, fossil beds, native desert vegetation"
+      },
+      {
+        "name": "Al-Bida'a Reserve",
+        "nameAr": "محمية البدع",
+        "areaKm2": 2.5,
+        "type": "Coastal",
+        "location": "Salmiya coast",
+        "features": "Small coastal protected area"
+      }
+    ],
+    "marineProtectedAreas": [
+      {
+        "name": "Kubbar Island Marine Reserve",
+        "nameAr": "محمية جزيرة كبر البحرية",
+        "features": "Coral reefs, nesting site for hawksbill turtles"
+      },
+      {
+        "name": "Qaruh Island Marine Reserve",
+        "nameAr": "محمية جزيرة قاروه البحرية",
+        "features": "Southernmost Kuwaiti island, significant coral reef systems"
+      },
+      {
+        "name": "Umm Al-Maradim Marine Reserve",
+        "nameAr": "محمية جزيرة أم المرادم البحرية",
+        "features": "Coral reefs, sea turtle nesting"
+      }
+    ],
+    "islands": {
+      "total": 9,
+      "majorIslands": [
+        {
+          "name": "Bubiyan",
+          "nameAr": "بوبيان",
+          "areaKm2": 863,
+          "note": "Largest Kuwaiti island"
+        },
+        {
+          "name": "Failaka",
+          "nameAr": "فيلكا",
+          "areaKm2": 43,
+          "note": "Archaeological and historical significance"
+        },
+        {
+          "name": "Warbah",
+          "nameAr": "وربة",
+          "areaKm2": 37
+        },
+        {
+          "name": "Kubbar",
+          "nameAr": "كبر",
+          "areaKm2": 0.7,
+          "note": "Marine reserve"
+        },
+        {
+          "name": "Qaruh",
+          "nameAr": "قاروه",
+          "areaKm2": 0.4,
+          "note": "Southernmost island, coral reefs"
+        },
+        {
+          "name": "Umm Al-Maradim",
+          "nameAr": "أم المرادم",
+          "areaKm2": 1.5
+        }
+      ]
+    }
+  },
+  "sandstorms": {
+    "overview": {
+      "en": "Kuwait is severely impacted by sand and dust storms, which affect the country more than three months per year. Frequency has increased dramatically due to climate change and regional desertification.",
+      "ar": "تتأثر الكويت بشدة بالعواصف الرملية والغبارية التي تؤثر على البلاد لأكثر من ثلاثة أشهر في السنة"
+    },
+    "frequencyDaysPerYear": 25,
+    "dustyDaysPerYear": 90,
+    "peakSeason": "May - August",
+    "peakSeasonAr": "مايو - أغسطس",
+    "majorOrigins": [
+      "Mesopotamian flood plain (Iraq)",
+      "Ahwar marshes (Iraq)",
+      "Western desert of Iraq",
+      "Saudi Arabia",
+      "Iran"
+    ],
+    "economicImpact": {
+      "oilSectorCostUSD_annual": 190000000,
+      "overallCostUSD_annual": 620000000,
+      "source": "Kuwait Fund / Bloomberg 2025"
+    },
+    "humanActivityContributionPercent": 25,
+    "trend": "Increasing in frequency and severity",
+    "unDecade": {
+      "name": "UN Decade of Combating Sand and Dust Storms",
+      "period": "2025-2034",
+      "declaration": "UN General Assembly, July 2024"
+    }
+  },
+  "seaLevelConcerns": {
+    "overview": {
+      "en": "Kuwait's low-lying coastal areas are highly vulnerable to sea level rise. Key infrastructure and islands face significant inundation risks by 2050.",
+      "ar": "المناطق الساحلية المنخفضة في الكويت معرضة بشكل كبير لارتفاع مستوى سطح البحر. تواجه البنية التحتية الرئيسية والجزر مخاطر غمر كبيرة بحلول 2050"
+    },
+    "projectedRiseBy2050": {
+      "lowEstimateMeters": 0.16,
+      "highEstimateMeters": 0.63,
+      "source": "IPCC AR6 / Climate Change Knowledge Portal"
+    },
+    "vulnerableAreas": [
+      {
+        "area": "Bubiyan Island",
+        "areaAr": "جزيرة بوبيان",
+        "risk": "Partial submersion expected",
+        "riskAr": "غمر جزئي متوقع"
+      },
+      {
+        "area": "Failaka Island",
+        "areaAr": "جزيرة فيلكا",
+        "risk": "Up to one-third expected to be submerged",
+        "riskAr": "يُتوقع غمر ما يصل إلى ثلث الجزيرة"
+      },
+      {
+        "area": "Kuwait Bay coastline",
+        "areaAr": "ساحل خليج الكويت",
+        "risk": "Erosion and flooding of low-lying urban infrastructure",
+        "riskAr": "تآكل وفيضان البنية التحتية الحضرية المنخفضة"
+      },
+      {
+        "area": "Southern coastal industrial zone",
+        "areaAr": "المنطقة الصناعية الساحلية الجنوبية",
+        "risk": "Desalination plants and oil export terminals at risk",
+        "riskAr": "محطات التحلية ومحطات تصدير النفط معرضة للخطر"
+      }
+    ],
+    "coastlineKm": 499,
+    "impacts": [
+      "Coastal erosion",
+      "Flooding of low-lying urban areas",
+      "Inundation of coastal ecosystems",
+      "Deterioration of groundwater quality from saltwater intrusion",
+      "Threats to desalination plant operations"
+    ]
+  },
+  "renewableEnergy": {
+    "overview": {
+      "en": "Kuwait aims to generate 15% of its electricity from renewable sources by 2030, primarily through the Shagaya Renewable Energy Park. However, progress has been slower than initially planned.",
+      "ar": "تهدف الكويت إلى توليد 15% من الكهرباء من مصادر متجددة بحلول 2030، بشكل أساسي من خلال مجمع الشقايا للطاقة المتجددة"
+    },
+    "renewableTarget": {
+      "percent": 15,
+      "byYear": 2030,
+      "currentRenewablePercent": 1.2,
+      "note": "As of 2025, Kuwait is significantly behind its 2030 target"
+    },
+    "shagayaRenewableEnergyPark": {
+      "name": "Shagaya Renewable Energy Park",
+      "nameAr": "مجمع الشقايا للطاقة المتجددة",
+      "location": "100 km west of Kuwait City, Jahra Governorate",
+      "locationAr": "100 كم غرب مدينة الكويت، محافظة الجهراء",
+      "targetCapacityMW": 4000,
+      "targetCapacityByYear": 2030,
+      "phases": [
+        {
+          "name": "Phase I",
+          "status": "Operational",
+          "components": [
+            {
+              "type": "Concentrated Solar Power (CSP)",
+              "capacityMW": 50,
+              "commissioned": 2018
+            },
+            {
+              "type": "Wind Farm",
+              "capacityMW": 10,
+              "commissioned": 2018
+            },
+            {
+              "type": "Solar PV",
+              "capacityMW": 10,
+              "commissioned": 2018
+            }
+          ],
+          "totalCapacityMW": 70
+        },
+        {
+          "name": "Phase II - Al Dibdibah Solar PV",
+          "status": "Under development",
+          "capacityMW": 1500,
+          "type": "Solar PV",
+          "note": "Delayed from original timeline"
+        },
+        {
+          "name": "Phase III - Zone 1",
+          "status": "Bidding phase (2025)",
+          "capacityMW": 1100,
+          "type": "Solar PV",
+          "prequalifiedBidders": 6,
+          "source": "KAPP / PV Magazine June 2025"
+        },
+        {
+          "name": "Phase III - Zone 2",
+          "status": "Bidding phase (2025)",
+          "capacityMW": 500,
+          "type": "Solar PV",
+          "shortlistedBidders": 5,
+          "source": "KAPP / PV Magazine October 2025"
+        }
+      ],
+      "managingAuthority": "Kuwait Authority for Partnership Projects (KAPP)",
+      "managingAuthorityAr": "هيئة مشاريع الشراكة بين القطاعين العام والخاص"
+    },
+    "solarPotential": {
+      "avgDailySolarIrradianceKWhPerM2": 5.8,
+      "avgSunshineHoursPerYear": 3450,
+      "note": "Kuwait has one of the highest solar irradiance levels globally"
+    },
+    "projectedCapacity": {
+      "solarGW_2030": 2.9,
+      "solarGW_2035": 10.1,
+      "source": "PV Magazine September 2025"
+    }
+  },
+  "environmentalPerformanceIndex": {
+    "year": 2024,
+    "score": 35.2,
+    "rank": 130,
+    "totalCountries": 180,
+    "categories": {
+      "environmentalHealth": {
+        "score": 46.8,
+        "rank": 95
+      },
+      "ecosystemVitality": {
+        "score": 28.4,
+        "rank": 148
+      },
+      "climateChange": {
+        "score": 30.5,
+        "rank": 144
+      }
+    },
+    "regionalComparison": {
+      "region": "Middle East & North Africa",
+      "rankInRegion": 11,
+      "totalInRegion": 18,
+      "topInRegion": "Israel"
+    },
+    "source": "Yale Center for Environmental Law & Policy, 2024 EPI"
+  },
+  "desertification": {
+    "overview": {
+      "en": "Kuwait faces severe desertification challenges. Over 90% of the country is desert, and overgrazing, urbanization, and off-road vehicle use have degraded much of the remaining vegetation cover.",
+      "ar": "تواجه الكويت تحديات تصحر شديدة. أكثر من 90% من البلاد صحراء، وقد أدى الرعي الجائر والتحضر واستخدام المركبات على الطرق الوعرة إلى تدهور الغطاء النباتي المتبقي"
+    },
+    "desertCoverPercent": 90,
+    "vegetationCoverPercent": 8.5,
+    "annualVegetationLossTrend": "Declining",
+    "causes": [
+      {
+        "cause": "Overgrazing",
+        "causeAr": "الرعي الجائر",
+        "severity": "High"
+      },
+      {
+        "cause": "Urbanization and construction",
+        "causeAr": "التحضر والبناء",
+        "severity": "High"
+      },
+      {
+        "cause": "Off-road vehicle use (camping, recreation)",
+        "causeAr": "استخدام المركبات على الطرق الوعرة",
+        "severity": "Medium"
+      },
+      {
+        "cause": "Oil industry activities",
+        "causeAr": "أنشطة صناعة النفط",
+        "severity": "Medium"
+      },
+      {
+        "cause": "Climate change and reduced rainfall",
+        "causeAr": "تغير المناخ وانخفاض هطول الأمطار",
+        "severity": "High"
+      }
+    ],
+    "1991OilWellFires": {
+      "wellsBurned": 700,
+      "oilLakesFormed": 300,
+      "affectedAreaKm2": 114,
+      "note": "The 1991 Iraqi invasion caused unprecedented environmental damage; oil well fires and oil lakes devastated the desert ecosystem",
+      "source": "Kuwait Institute for Scientific Research (KISR)"
+    },
+    "remediation": {
+      "vegetationRestorationProjects": true,
+      "nativeSpeciesReplantation": true,
+      "fencedRestorationAreas": "Multiple EPA-managed sites",
+      "source": "EPA Kuwait"
+    }
+  },
+  "urbanHeatIsland": {
+    "overview": {
+      "en": "Kuwait City experiences significant urban heat island effects, with nighttime temperatures in urban areas averaging 3.6°C higher than surrounding rural areas. Daytime urban cool island effects have also been observed due to building shadows and sea breezes.",
+      "ar": "تشهد مدينة الكويت تأثيرات جزيرة الحرارة الحضرية بشكل ملحوظ، حيث ترتفع درجات الحرارة ليلاً في المناطق الحضرية بمعدل 3.6 درجة مئوية عن المناطق الريفية المحيطة"
+    },
+    "nighttimeUHI_deltaC": 3.6,
+    "daytimeUCI_deltaC": -1.1,
+    "urbanTemperatureIncrease_overDecadesC": "1.0-2.0",
+    "contributingFactors": [
+      "Extensive asphalt and concrete surfaces",
+      "High density of air conditioning exhaust heat",
+      "Limited green spaces and vegetation",
+      "Vehicle heat emissions",
+      "Building materials with high thermal mass"
+    ],
+    "mitigationMeasures": [
+      "Reflective roofing and cool pavements pilot projects",
+      "Urban greening initiatives",
+      "Building code requirements for thermal insulation",
+      "District cooling systems"
+    ],
+    "energyImplication": {
+      "note": "Air conditioning accounts for approximately 70% of peak electricity demand in summer. The UHI effect increases cooling energy demand by an estimated 15-20%.",
+      "peakElectricityDemandMW": 16500,
+      "acPercentOfPeakDemand": 70
+    },
+    "source": "KISR / Environmental Earth Sciences / ScienceDirect"
+  },
+  "environmentalGovernance": {
+    "keyInstitutions": [
+      {
+        "name": "Environment Public Authority (EPA)",
+        "nameAr": "الهيئة العامة للبيئة",
+        "role": "Primary environmental regulatory body",
+        "established": 2001
+      },
+      {
+        "name": "Kuwait Institute for Scientific Research (KISR)",
+        "nameAr": "معهد الكويت للأبحاث العلمية",
+        "role": "Environmental research and monitoring",
+        "established": 1967
+      },
+      {
+        "name": "Ministry of Electricity, Water and Renewable Energy",
+        "nameAr": "وزارة الكهرباء والماء والطاقة المتجددة",
+        "role": "Water desalination and renewable energy development"
+      },
+      {
+        "name": "Kuwait Authority for Partnership Projects (KAPP)",
+        "nameAr": "هيئة مشاريع الشراكة",
+        "role": "Manages public-private partnerships for energy projects"
+      }
+    ],
+    "internationalAgreements": [
+      "Paris Agreement (ratified 2018)",
+      "Kyoto Protocol",
+      "UNCCD (UN Convention to Combat Desertification)",
+      "CBD (Convention on Biological Diversity)",
+      "CITES",
+      "Basel Convention",
+      "MARPOL Convention",
+      "Kuwait Regional Convention for Co-operation on the Protection of the Marine Environment"
+    ],
+    "visionKuwait2035": {
+      "environmentalGoals": [
+        "15% renewable energy by 2030",
+        "Reduce greenhouse gas emissions",
+        "Expand protected areas to 20%",
+        "Improve waste management infrastructure",
+        "Address desertification and restore degraded land"
+      ],
+      "note": "Part of Kuwait's New Kuwait 2035 (Vision 2035) development plan"
+    }
+  }
+}

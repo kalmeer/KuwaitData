@@ -1,0 +1,379 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "Kuwait Finance House (KFH) Real Estate Reports, National Bank of Kuwait (NBK), Ministry of Justice, Ministry of Commerce & Industry, Public Authority for Housing Welfare (PAHW)",
+  "overview": {
+    "en": "Kuwait's real estate market saw significant growth in 2024, with total transaction values increasing 34% year-over-year. The market is divided into residential (private housing), investment (apartments), and commercial sectors. Foreign ownership is heavily restricted.",
+    "ar": "شهد سوق العقارات الكويتي نمواً ملحوظاً في عام 2024، حيث ارتفعت قيمة المعاملات الإجمالية بنسبة 34% مقارنة بالعام السابق. ينقسم السوق إلى قطاعات سكنية (سكن خاص) واستثمارية (شقق) وتجارية. تخضع ملكية الأجانب لقيود صارمة."
+  },
+  "marketOverview2024": {
+    "totalTransactions": 4950,
+    "totalValueBillionKWD": 3.73,
+    "totalValueBillionUSD": 12.15,
+    "yearOverYearGrowthPercent": 34,
+    "previousYearTransactions": 4442,
+    "previousYearValueBillionKWD": 2.78,
+    "year": 2024,
+    "source": "Ministry of Justice Real Estate Registration"
+  },
+  "transactionsByType": {
+    "residential": {
+      "valueBillionKWD": 1.5,
+      "shareOfTotalPercent": 40.2,
+      "description": "Private housing (villas) in designated residential areas",
+      "descriptionAr": "السكن الخاص (فلل) في المناطق السكنية المخصصة"
+    },
+    "investment": {
+      "valueBillionKWD": 1.2,
+      "shareOfTotalPercent": 32.2,
+      "description": "Apartment buildings and investment properties",
+      "descriptionAr": "عمارات الشقق والعقارات الاستثمارية"
+    },
+    "commercial": {
+      "valueBillionKWD": 0.745,
+      "shareOfTotalPercent": 20.0,
+      "description": "Offices, retail spaces, commercial buildings",
+      "descriptionAr": "مكاتب ومحلات تجارية ومبانٍ تجارية"
+    },
+    "crafts": {
+      "valueBillionKWD": 0.285,
+      "shareOfTotalPercent": 7.6,
+      "description": "Industrial and craft zone properties",
+      "descriptionAr": "عقارات المناطق الحرفية والصناعية"
+    },
+    "year": 2024,
+    "source": "Ministry of Justice, KFH Real Estate Report"
+  },
+  "averagePropertyPrices": {
+    "privatHousing": {
+      "averagePricePerSqmKWD": 1031,
+      "averagePricePerSqmUSD": 3358,
+      "quarterlyChangePercent": -0.3,
+      "annualTrend": "Marginal decline since Q4 2023",
+      "note": "Average price for private housing plots across Kuwait in Q1 2025"
+    },
+    "byType": {
+      "villa600sqm": {
+        "averagePriceRangeKWD": "250000-850000",
+        "averagePriceRangeUSD": "815000-2770000",
+        "note": "Wide range depending on governorate and area"
+      },
+      "apartmentInvestment": {
+        "averagePricePerSqmKWD": "800-1500",
+        "averagePricePerSqmUSD": "2600-4890",
+        "note": "Investment apartment buildings"
+      },
+      "commercialOffice": {
+        "averagePricePerSqmKWD": "2000-5000",
+        "averagePricePerSqmUSD": "6515-16290",
+        "note": "Prime commercial areas in Capital and Hawalli"
+      }
+    },
+    "affordabilityIndex": {
+      "medianPriceToIncomeRatio": 7.5,
+      "comparisonSaudiArabia": 3.0,
+      "comparisonUAE": 4.0,
+      "note": "Kuwait has one of the highest price-to-income ratios in the GCC"
+    },
+    "year": 2024,
+    "source": "KFH Real Estate Report Q1 2025, Sakan.co"
+  },
+  "pricesByGovernorate": {
+    "capital": {
+      "nameAr": "العاصمة",
+      "villaAveragePriceKWD": "500000-850000",
+      "villaAveragePriceUSD": "1630000-2770000",
+      "investmentPricePerSqmKWD": 1200,
+      "averageRent2BedKWD": 643,
+      "averageRent3BedKWD": 888,
+      "villaRentMonthlyKWD": "900-2100",
+      "note": "Highest prices in Kuwait, premium areas include Shuwaikh Residential, Nuzha, Shamiya"
+    },
+    "hawalli": {
+      "nameAr": "حولي",
+      "villaAveragePriceKWD": "600000-750000",
+      "villaAveragePriceUSD": "1955000-2445000",
+      "investmentPricePerSqmKWD": 1100,
+      "averageRent2BedKWD": 550,
+      "averageRent3BedKWD": 693,
+      "villaRentMonthlyKWD": "800-1970",
+      "note": "High demand area, includes Salmiya, Salwa, Jabriya. Dense investment apartment market."
+    },
+    "farwaniya": {
+      "nameAr": "الفروانية",
+      "villaAveragePriceKWD": "280000-450000",
+      "villaAveragePriceUSD": "912000-1465000",
+      "investmentPricePerSqmKWD": 850,
+      "averageRent2BedKWD": 279,
+      "averageRent3BedKWD": 400,
+      "villaRentMonthlyKWD": "600-1000",
+      "note": "More affordable. Includes Khaitan, Jleeb Al-Shuyoukh, Andalous."
+    },
+    "ahmadi": {
+      "nameAr": "الأحمدي",
+      "villaAveragePriceKWD": "250000-420000",
+      "villaAveragePriceUSD": "815000-1370000",
+      "investmentPricePerSqmKWD": 700,
+      "averageRent2BedKWD": 244,
+      "averageRent3BedKWD": 350,
+      "villaRentMonthlyKWD": "500-900",
+      "note": "Southern Kuwait, includes Mangaf, Fahaheel, Sabah Al-Ahmad new city."
+    },
+    "mubarakAlKabeer": {
+      "nameAr": "مبارك الكبير",
+      "villaAveragePriceKWD": "220000-650000",
+      "villaAveragePriceUSD": "717000-2120000",
+      "investmentPricePerSqmKWD": 900,
+      "averageRent2BedKWD": 300,
+      "averageRent3BedKWD": 430,
+      "villaRentMonthlyKWD": "600-1800",
+      "note": "Newer residential areas, wide price range. Includes Abu Fatira, Qurain, Sabah Al-Salem."
+    },
+    "jahra": {
+      "nameAr": "الجهراء",
+      "villaAveragePriceKWD": "180000-320000",
+      "villaAveragePriceUSD": "586000-1042000",
+      "investmentPricePerSqmKWD": 600,
+      "averageRent2BedKWD": 273,
+      "averageRent3BedKWD": 380,
+      "villaRentMonthlyKWD": "450-800",
+      "note": "Most affordable governorate. Location of Al-Mutlaa and South Saad Al-Abdullah new cities."
+    },
+    "year": 2024,
+    "source": "KFH Real Estate Report, Sakan.co, Arab Times"
+  },
+  "rentalMarket": {
+    "overview": {
+      "en": "Kuwait has a large rental market driven by its expatriate population (~70% of total residents). Rents have been rising steadily, particularly in Capital and Hawalli governorates.",
+      "ar": "يتمتع الكويت بسوق إيجارات كبير يدفعه عدد السكان الوافدين (~70% من إجمالي المقيمين). ارتفعت الإيجارات بشكل مطرد خاصة في محافظتي العاصمة وحولي."
+    },
+    "averageMonthlyRentsByType": {
+      "studio": {
+        "rangeKWD": "130-280",
+        "rangeUSD": "424-912"
+      },
+      "oneBedroom": {
+        "rangeKWD": "180-450",
+        "rangeUSD": "586-1466"
+      },
+      "twoBedroom": {
+        "rangeKWD": "240-650",
+        "rangeUSD": "782-2118"
+      },
+      "threeBedroom": {
+        "rangeKWD": "350-900",
+        "rangeUSD": "1140-2932"
+      },
+      "villa": {
+        "rangeKWD": "450-2100",
+        "rangeUSD": "1466-6840"
+      }
+    },
+    "rentalYield": {
+      "investmentApartmentsPercent": "6.5-8.5",
+      "commercialPercent": "7.0-9.0",
+      "residentialVillasPercent": "3.5-5.0"
+    },
+    "annualRentIncreasePercent": 3.2,
+    "year": 2024,
+    "source": "KFH Real Estate Report, Sakan.co"
+  },
+  "constructionPermits": {
+    "totalPermitsIssued": 8200,
+    "residentialPermits": 5100,
+    "commercialPermits": 1800,
+    "industrialPermits": 650,
+    "otherPermits": 650,
+    "yearOverYearChangePercent": 6.5,
+    "year": 2024,
+    "issuingAuthority": "Kuwait Municipality",
+    "source": "Kuwait Municipality, CSB"
+  },
+  "majorRealEstateCompanies": [
+    {
+      "name": "Mabanee Company",
+      "nameAr": "شركة المباني",
+      "type": "Developer / Operator",
+      "notableProjects": ["The Avenues Mall", "Avenues Riyadh"],
+      "listedOnBoursa": true
+    },
+    {
+      "name": "United Real Estate Company (URC)",
+      "nameAr": "شركة العقارات المتحدة",
+      "type": "Developer",
+      "notableProjects": ["Hessah Towers", "Marina World"],
+      "listedOnBoursa": true
+    },
+    {
+      "name": "National Real Estate Company (NREC)",
+      "nameAr": "الشركة الوطنية العقارية",
+      "type": "Developer",
+      "notableProjects": ["Reem Mall Abu Dhabi", "Grand Heights"],
+      "listedOnBoursa": true
+    },
+    {
+      "name": "Tamdeen Group",
+      "nameAr": "مجموعة تمدين",
+      "type": "Developer / Operator",
+      "notableProjects": ["360 Mall", "Al Kout Mall", "Tamdeen Square"],
+      "listedOnBoursa": false
+    },
+    {
+      "name": "Salhia Real Estate Company",
+      "nameAr": "شركة صالحية العقارية",
+      "type": "Developer / Operator",
+      "notableProjects": ["Salhia Complex", "Arraya Tower"],
+      "listedOnBoursa": true
+    },
+    {
+      "name": "Al Mazaya Holding",
+      "nameAr": "شركة المزايا القابضة",
+      "type": "Developer",
+      "notableProjects": ["Mazaya Towers", "Q-Line"],
+      "listedOnBoursa": true
+    },
+    {
+      "name": "Action Group Holdings (AGILITY Real Estate)",
+      "nameAr": "مجموعة المبادرة القابضة",
+      "type": "Developer / Logistics",
+      "notableProjects": ["Abdali Boulevard (Amman)"],
+      "listedOnBoursa": true
+    },
+    {
+      "name": "Kuwait Real Estate Company (AQAR)",
+      "nameAr": "شركة الكويت العقارية",
+      "type": "Developer / Investment",
+      "notableProjects": ["Multiple residential and commercial projects"],
+      "listedOnBoursa": true
+    }
+  ],
+  "newDevelopments": [
+    {
+      "name": "Al-Mutlaa City (South Mutlaa)",
+      "nameAr": "مدينة المطلاع",
+      "governorate": "Jahra",
+      "totalUnits": 28907,
+      "projectedPopulation": 400000,
+      "areaSqKm": 62.5,
+      "status": "Under construction",
+      "completionTarget": "Phased through 2028",
+      "note": "Largest housing project in Kuwait's history. Includes residential, commercial, educational, and healthcare facilities."
+    },
+    {
+      "name": "South Saad Al-Abdullah City",
+      "nameAr": "مدينة جنوب سعد العبدالله",
+      "governorate": "Jahra",
+      "totalUnits": 23551,
+      "completionRatePercent": 7.4,
+      "status": "Under construction - ahead of schedule",
+      "packages": 3,
+      "note": "Second-largest housing project after Al-Mutlaa. Divided into residential and investment suburbs."
+    },
+    {
+      "name": "South Sabah Al-Ahmad City",
+      "nameAr": "مدينة جنوب صباح الأحمد",
+      "governorate": "Ahmadi",
+      "totalUnits": 6568,
+      "status": "Under construction",
+      "infrastructureContractKWD": 109000000,
+      "note": "Major southern residential development near the Saudi border."
+    },
+    {
+      "name": "Sabah Al-Ahmad Residential City",
+      "nameAr": "مدينة صباح الأحمد السكنية",
+      "governorate": "Ahmadi",
+      "status": "Partially delivered",
+      "note": "Earlier phase already delivered and populated. Known for seaside location."
+    },
+    {
+      "name": "Jaber Al-Ahmad City",
+      "nameAr": "مدينة جابر الأحمد",
+      "governorate": "Farwaniya / Capital",
+      "status": "Delivered",
+      "totalUnits": 7600,
+      "note": "Modern residential development with schools, mosques, and commercial areas."
+    },
+    {
+      "name": "Silk City (Madinat Al-Hareer)",
+      "nameAr": "مدينة الحرير",
+      "location": "Subiya / Northern Kuwait",
+      "areaSqKm": 250,
+      "status": "In planning",
+      "estimatedCostBillionUSD": 132,
+      "note": "Mega project planned under Kuwait Vision 2035. Would include Burj Mubarak (1,001m tower), residential, commercial, and leisure areas."
+    }
+  ],
+  "foreignOwnership": {
+    "currentLaw": "Decree Law No. 7/2025 (amending Decree Law No. 74/1979)",
+    "effectiveDate": "February 10, 2025",
+    "rules": {
+      "kuwaitiCitizens": {
+        "restriction": "None",
+        "note": "Full ownership rights in all sectors"
+      },
+      "gccNationals": {
+        "restriction": "Same rights as Kuwaiti nationals",
+        "note": "Can purchase property without additional conditions"
+      },
+      "nonGccArabNationals": {
+        "restriction": "Restricted",
+        "conditions": [
+          "Must reside in Kuwait for minimum 10 years",
+          "Must have clean criminal record",
+          "Requires Council of Ministers approval",
+          "Limited to private residential use only"
+        ]
+      },
+      "nonArabForeigners": {
+        "restriction": "Not permitted",
+        "note": "Non-Arab expatriates cannot own real estate in Kuwait, even if married to a Kuwaiti citizen. However, individuals inheriting property from a Kuwaiti mother are exempt."
+      },
+      "foreignCompanies": {
+        "restriction": "Requires government approval",
+        "note": "Foreign companies may own property for business purposes with approval from Council of Ministers and Ministry of Commerce."
+      }
+    },
+    "source": "Decree Law No. 7/2025, Ministry of Justice, Sakan.co"
+  },
+  "governmentHousingSystem": {
+    "authority": "Public Authority for Housing Welfare (PAHW)",
+    "authorityAr": "المؤسسة العامة للرعاية السكنية",
+    "description": "The Kuwaiti government provides housing assistance to Kuwaiti citizens through a welfare allocation system. Eligible Kuwaiti families are entitled to government-provided housing or financial assistance for housing.",
+    "descriptionAr": "توفر الحكومة الكويتية مساعدات إسكانية للمواطنين الكويتيين عبر نظام الرعاية السكنية. يحق للأسر الكويتية المؤهلة الحصول على سكن حكومي أو مساعدة مالية للإسكان.",
+    "entitlements": [
+      {
+        "type": "Government House",
+        "typeAr": "بيت حكومي",
+        "description": "Fully built house in a government city (e.g., Al-Mutlaa, Sabah Al-Ahmad)"
+      },
+      {
+        "type": "Plot of Land + Loan",
+        "typeAr": "قسيمة وقرض",
+        "description": "Government-allocated land plot with an interest-free loan of KWD 70,000 for construction"
+      },
+      {
+        "type": "Rental Allowance",
+        "typeAr": "بدل إيجار",
+        "description": "Monthly rental stipend of KWD 150 while waiting for housing allocation"
+      }
+    ],
+    "waitingListApplicants": 92000,
+    "averageWaitTimeYears": "10-15",
+    "housingLoanAmountKWD": 70000,
+    "housingLoanInterest": "Interest-free",
+    "digitalPlatform": "Sahel App (سهل)",
+    "housingFilesOpened": 13587,
+    "challenges": [
+      "Long waiting list exceeding 90,000 applications",
+      "Average wait time of 10-15 years",
+      "High land and construction costs",
+      "Rapid population growth increasing demand",
+      "No mortgage law yet enacted (under discussion)"
+    ],
+    "source": "PAHW, Kuwait Government Online"
+  },
+  "outlook2025": {
+    "en": "Property prices expected to rise at a moderate pace in 2025, reflecting market stabilization after the 2024 surge. Positive outlook supported by improving non-oil economic growth, potential interest rate cuts, and the prospect of legislative reforms including a possible housing finance law.",
+    "ar": "من المتوقع ارتفاع أسعار العقارات بوتيرة معتدلة في 2025، مما يعكس استقراراً في السوق بعد الطفرة في 2024. نظرة إيجابية مدعومة بتحسن النمو الاقتصادي غير النفطي واحتمال خفض أسعار الفائدة وإصلاحات تشريعية محتملة.",
+    "source": "NBK, KFH Real Estate Report Q1 2025"
+  }
+}

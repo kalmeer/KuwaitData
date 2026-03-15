@@ -1,0 +1,389 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "Central Bank of Kuwait (CBK), Boursa Kuwait, Kuwait Investment Authority (KIA), KPMG, Oxford Business Group",
+  "overview": {
+    "en": "Kuwait's banking sector is one of the strongest in the GCC, with high capital adequacy ratios and a large Islamic banking segment. The sector is regulated by the Central Bank of Kuwait (CBK).",
+    "ar": "يُعد القطاع المصرفي الكويتي من أقوى القطاعات في دول مجلس التعاون الخليجي، ويتميز بنسب كفاية رأس مال مرتفعة وقطاع مصرفي إسلامي كبير. يخضع القطاع لرقابة بنك الكويت المركزي."
+  },
+  "sectorStructure": {
+    "totalBanks": 23,
+    "localConventionalBanks": 5,
+    "localIslamicBanks": 5,
+    "foreignBankBranches": 13,
+    "localBanksList": {
+      "conventional": [
+        "National Bank of Kuwait (NBK)",
+        "Gulf Bank",
+        "Burgan Bank",
+        "Commercial Bank of Kuwait (CBK)",
+        "Al Ahli Bank of Kuwait (ABK)"
+      ],
+      "islamic": [
+        "Kuwait Finance House (KFH)",
+        "Boubyan Bank",
+        "Warba Bank",
+        "Kuwait International Bank (KIB)",
+        "Ahli United Bank Kuwait (merged with KFH in 2024)"
+      ]
+    },
+    "foreignBanks": [
+      "HSBC Kuwait",
+      "Citibank Kuwait",
+      "BNP Paribas",
+      "Industrial and Commercial Bank of China (ICBC)",
+      "Bank of Bahrain and Kuwait",
+      "Mashreq Bank",
+      "National Bank of Abu Dhabi",
+      "Qatar National Bank (QNB)"
+    ],
+    "source": "CBK Regulated Entities List"
+  },
+  "totalBankingAssets": {
+    "totalBillionKWD": 92.5,
+    "totalBillionUSD": 301.3,
+    "year": 2024,
+    "annualGrowthPercent": 5.1,
+    "source": "CBK Financial Stability Report 2024"
+  },
+  "islamicBanking": {
+    "shareOfTotalAssetsPercent": 48.6,
+    "totalAssetsBillionKWD": 44.9,
+    "totalAssetsBillionUSD": 146.3,
+    "numberOfIslamicBanks": 5,
+    "note": "Kuwait has one of the highest Islamic banking penetration rates globally. KFH alone holds approximately 43% of total banking sector assets following its 2024 merger with Ahli United Bank.",
+    "growthRatePercent": 6.8,
+    "year": 2024,
+    "source": "CBK, Chambers & Partners Islamic Finance 2025"
+  },
+  "majorBanks": [
+    {
+      "name": "National Bank of Kuwait (NBK)",
+      "nameAr": "بنك الكويت الوطني",
+      "type": "Conventional",
+      "founded": 1952,
+      "totalAssetsBillionKWD": 40.3,
+      "totalAssetsBillionUSD": 131.5,
+      "branches": 70,
+      "atms": 310,
+      "employees": 7500,
+      "marketCapBillionUSD": 22.5,
+      "note": "First locally-owned bank in Kuwait and the Arabian Gulf region. Largest bank by market cap.",
+      "boursaKuwaitTicker": "NBK"
+    },
+    {
+      "name": "Kuwait Finance House (KFH)",
+      "nameAr": "بيت التمويل الكويتي",
+      "type": "Islamic",
+      "founded": 1977,
+      "totalAssetsBillionKWD": 36.7,
+      "totalAssetsBillionUSD": 119.5,
+      "branches": 65,
+      "atms": 280,
+      "employees": 8200,
+      "marketCapBillionUSD": 20.8,
+      "note": "Kuwait's first Islamic bank. Completed merger with Ahli United Bank Kuwait in 2024, becoming the world's second-largest Islamic bank.",
+      "boursaKuwaitTicker": "KFH"
+    },
+    {
+      "name": "Burgan Bank",
+      "nameAr": "بنك برقان",
+      "type": "Conventional",
+      "founded": 1977,
+      "totalAssetsBillionKWD": 8.16,
+      "totalAssetsBillionUSD": 26.6,
+      "branches": 30,
+      "atms": 90,
+      "employees": 3200,
+      "note": "Part of KIPCO Group. Regional network of over 160 branches and 360 ATMs including subsidiaries.",
+      "boursaKuwaitTicker": "BURG"
+    },
+    {
+      "name": "Gulf Bank",
+      "nameAr": "بنك الخليج",
+      "type": "Conventional",
+      "founded": 1960,
+      "totalAssetsBillionKWD": 7.5,
+      "totalAssetsBillionUSD": 24.4,
+      "branches": 53,
+      "atms": 200,
+      "employees": 1800,
+      "boursaKuwaitTicker": "GBK"
+    },
+    {
+      "name": "Boubyan Bank",
+      "nameAr": "بنك بوبيان",
+      "type": "Islamic",
+      "founded": 2004,
+      "totalAssetsBillionKWD": 7.8,
+      "totalAssetsBillionUSD": 25.4,
+      "branches": 47,
+      "atms": 180,
+      "employees": 1900,
+      "note": "Fastest-growing Islamic bank in Kuwait. Known for digital banking innovation.",
+      "boursaKuwaitTicker": "BOUBYAN"
+    },
+    {
+      "name": "Commercial Bank of Kuwait",
+      "nameAr": "البنك التجاري الكويتي",
+      "type": "Conventional",
+      "founded": 1960,
+      "totalAssetsBillionKWD": 5.2,
+      "totalAssetsBillionUSD": 16.9,
+      "branches": 33,
+      "atms": 120,
+      "employees": 1200,
+      "boursaKuwaitTicker": "CBK"
+    },
+    {
+      "name": "Al Ahli Bank of Kuwait (ABK)",
+      "nameAr": "البنك الأهلي الكويتي",
+      "type": "Conventional",
+      "founded": 1967,
+      "totalAssetsBillionKWD": 5.8,
+      "totalAssetsBillionUSD": 18.9,
+      "branches": 30,
+      "atms": 95,
+      "employees": 1500,
+      "boursaKuwaitTicker": "ABK"
+    },
+    {
+      "name": "Warba Bank",
+      "nameAr": "بنك وربة",
+      "type": "Islamic",
+      "founded": 2010,
+      "totalAssetsBillionKWD": 4.8,
+      "totalAssetsBillionUSD": 15.6,
+      "branches": 15,
+      "atms": 45,
+      "employees": 900,
+      "note": "Newest Islamic bank in Kuwait.",
+      "boursaKuwaitTicker": "WARBA"
+    },
+    {
+      "name": "Kuwait International Bank (KIB)",
+      "nameAr": "بنك الكويت الدولي",
+      "type": "Islamic",
+      "founded": 1973,
+      "totalAssetsBillionKWD": 3.2,
+      "totalAssetsBillionUSD": 10.4,
+      "branches": 20,
+      "atms": 60,
+      "employees": 750,
+      "note": "Originally conventional, converted to Islamic banking in 2007.",
+      "boursaKuwaitTicker": "KIB"
+    }
+  ],
+  "capitalAdequacy": {
+    "sectorAveragePercent": 18.5,
+    "regulatoryMinimumPercent": 13.0,
+    "year": 2024,
+    "note": "Kuwait's banking sector maintains capital adequacy ratios well above the regulatory minimum and Basel III requirements.",
+    "source": "CBK Financial Stability Report 2024"
+  },
+  "infrastructure": {
+    "totalATMs": 1850,
+    "totalBranches": 410,
+    "totalPOSTerminals": 82000,
+    "year": 2024,
+    "source": "CBK, KNET"
+  },
+  "digitalBanking": {
+    "mobileBankingUsers": 2800000,
+    "onlineBankingPenetrationPercent": 82,
+    "mobileAppAdoptionPercent": 75,
+    "wamdRealTimePaymentUsers": 1200000,
+    "wamdNote": "WAMD launched in June 2024 as Kuwait's real-time payment scheme, onboarding 30% of the banked population in its first 3 months.",
+    "year": 2024,
+    "source": "CBK, KNET, ACI Worldwide"
+  },
+  "creditCards": {
+    "totalCardsInCirculation": 5000000,
+    "debitCardSharePercent": 80,
+    "creditCardSharePercent": 20,
+    "knetShareOfOnlineTransactionsPercent": 80,
+    "year": 2024,
+    "source": "KNET, CBK"
+  },
+  "lending": {
+    "totalCreditFacilitiesBillionKWD": 57.2,
+    "personalLoansBillionKWD": 2.15,
+    "housingLoansBillionKWD": 16.8,
+    "personalLoanGrowthPercent": 4.1,
+    "housingLoanGrowthPercent": 1.9,
+    "maxPersonalLoanTermYears": 15,
+    "maxHousingLoanTermYears": 15,
+    "year": 2024,
+    "note": "CBK regulates consumer lending with strict debt-to-income ratios. Monthly installments must not exceed 40% of salary for consumer loans.",
+    "source": "CBK Monthly Statistical Bulletin"
+  },
+  "knet": {
+    "name": "KNET (Shared Electronic Banking Services Company)",
+    "nameAr": "شركة كي نت للخدمات المصرفية المشتركة",
+    "description": "Kuwait's national payment network connecting all banks, processing debit card, credit card, and online payment transactions.",
+    "descriptionAr": "شبكة الدفع الوطنية الكويتية التي تربط جميع البنوك وتعالج معاملات البطاقات وعمليات الدفع الإلكتروني.",
+    "yearEstablished": 1992,
+    "transactionGrowth2024Percent": 17,
+    "estimatedAnnualTransactionsMillions": 950,
+    "posDevicesUpgraded": "90% upgraded from 2G/3G to advanced networks",
+    "services": [
+      "Debit card processing",
+      "Online payment gateway (OPG)",
+      "WAMD real-time payments",
+      "Bill payment (ePay)",
+      "Merchant payment solutions",
+      "QR code payments"
+    ],
+    "year": 2024,
+    "source": "KNET, CBK"
+  },
+  "kuwaitInvestmentAuthority": {
+    "name": "Kuwait Investment Authority (KIA)",
+    "nameAr": "الهيئة العامة للاستثمار",
+    "established": 1953,
+    "estimatedAssetsBillionUSD": 1029,
+    "estimatedAssetsTrillionUSD": 1.03,
+    "globalRanking": 5,
+    "note": "Oldest sovereign wealth fund in the world. Surpassed the $1 trillion mark in 2025. Manages the Future Generations Fund (established 1976) and the General Reserve Fund.",
+    "managedFunds": [
+      {
+        "name": "General Reserve Fund",
+        "nameAr": "صندوق الاحتياطي العام",
+        "description": "Receives all state revenues including oil revenues"
+      },
+      {
+        "name": "Future Generations Fund",
+        "nameAr": "صندوق الأجيال القادمة",
+        "established": 1976,
+        "description": "Receives minimum 10% of state revenues annually. Cannot be drawn upon except with parliamentary approval."
+      }
+    ],
+    "asOfDate": "March 2025",
+    "source": "KIA, Global SWF, Sovereign Wealth Fund Institute"
+  },
+  "insuranceCompanies": {
+    "totalLicensed": 34,
+    "conventionalInsurers": 18,
+    "takafulOperators": 16,
+    "regulatoryBody": "Insurance Regulatory Unit (IRU) under Ministry of Commerce and Industry",
+    "regulatoryLaw": "Law No. 125/2019 on the Regulation of Insurance",
+    "majorCompanies": [
+      {
+        "name": "Gulf Insurance Group (GIG)",
+        "nameAr": "مجموعة الخليج للتأمين",
+        "type": "Conventional",
+        "note": "Largest insurer in Kuwait by GWP, part of KIPCO Group"
+      },
+      {
+        "name": "Kuwait Insurance Company",
+        "nameAr": "شركة التأمين الكويتية",
+        "type": "Conventional",
+        "founded": 1960,
+        "note": "Oldest insurance company in Kuwait"
+      },
+      {
+        "name": "Al Ahlia Insurance Company",
+        "nameAr": "شركة الأهلية للتأمين",
+        "type": "Conventional"
+      },
+      {
+        "name": "Warba Insurance Company",
+        "nameAr": "شركة وربة للتأمين",
+        "type": "Conventional"
+      },
+      {
+        "name": "Kuwait Reinsurance Company (Kuwait Re)",
+        "nameAr": "شركة الكويت لإعادة التأمين",
+        "type": "Reinsurance"
+      },
+      {
+        "name": "Gulf Takaful Insurance",
+        "nameAr": "شركة الخليج للتكافل",
+        "type": "Takaful",
+        "founded": 2020,
+        "note": "Subsidiary of Gulf Insurance Group"
+      },
+      {
+        "name": "First Takaful Insurance Company",
+        "nameAr": "شركة التكافل الأولى للتأمين",
+        "type": "Takaful"
+      },
+      {
+        "name": "Wethaq Takaful Insurance Company",
+        "nameAr": "شركة وثاق للتأمين التكافلي",
+        "type": "Takaful"
+      }
+    ],
+    "year": 2024,
+    "source": "Insurance Regulatory Unit (IRU), MoCI, Oxford Business Group"
+  },
+  "exchangeCompanies": {
+    "totalLicensed": 42,
+    "regulatoryBody": "Central Bank of Kuwait",
+    "majorCompanies": [
+      {
+        "name": "Al Muzaini Exchange Company",
+        "nameAr": "شركة المزيني للصرافة",
+        "founded": 1942,
+        "branches": 126,
+        "selfServiceKiosks": 20,
+        "note": "Kuwait's oldest and largest exchange company"
+      },
+      {
+        "name": "Al Mulla Exchange",
+        "nameAr": "صرافة الملا",
+        "branches": 55,
+        "note": "Part of Al Mulla Group"
+      },
+      {
+        "name": "BEC Exchange (Bahrain Exchange Company)",
+        "nameAr": "شركة البحرين للصرافة",
+        "branches": 48,
+        "note": "One of the largest exchange networks in Kuwait"
+      },
+      {
+        "name": "City Exchange",
+        "nameAr": "صرافة المدينة",
+        "branches": 25
+      },
+      {
+        "name": "Dollarco Exchange",
+        "nameAr": "صرافة دولاركو",
+        "branches": 22
+      },
+      {
+        "name": "Al Rajhi Exchange",
+        "nameAr": "صرافة الراجحي",
+        "branches": 18
+      },
+      {
+        "name": "Gulf Exchange",
+        "nameAr": "صرافة الخليج",
+        "branches": 15
+      }
+    ],
+    "services": [
+      "Foreign currency exchange",
+      "Remittances / money transfers",
+      "Corporate FX services",
+      "Bill payments"
+    ],
+    "source": "CBK Regulated Exchange Companies List"
+  },
+  "centralBankOfKuwait": {
+    "name": "Central Bank of Kuwait",
+    "nameAr": "بنك الكويت المركزي",
+    "established": 1969,
+    "governor": "Basel A. Al-Haroon",
+    "foreignReservesBillionUSD": 48.2,
+    "discountRatePercent": 4.0,
+    "functions": [
+      "Monetary policy",
+      "Banking supervision and regulation",
+      "Financial stability",
+      "Currency issuance",
+      "Payment systems oversight",
+      "Anti-money laundering supervision"
+    ],
+    "source": "CBK"
+  }
+}

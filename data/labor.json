@@ -1,0 +1,204 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "PACI (Public Authority for Civil Information), CSB (Central Statistical Bureau), Public Authority for Manpower (PAM), IMF",
+  "totalWorkforce": {
+    "total": 3212000,
+    "kuwaiti": 493400,
+    "nonKuwaiti": 2718600,
+    "kuwaitiPercentage": 20.4,
+    "nonKuwaitiPercentage": 79.6,
+    "year": 2025,
+    "growthFromPreviousYear": {
+      "absoluteIncrease": 262960,
+      "percentageGrowth": 8.9
+    },
+    "source": "PACI Q1 2025"
+  },
+  "sectorBreakdown": {
+    "publicSector": {
+      "totalWorkers": 525500,
+      "kuwaitiWorkers": 395110,
+      "expatWorkers": 130400,
+      "percentOfTotalWorkforce": 16.3,
+      "kuwaitiPercent": 75.2,
+      "expatPercent": 24.8,
+      "note": "Approximately 80% of employed Kuwaiti nationals work in the government sector"
+    },
+    "privateSector": {
+      "totalWorkers": 1825000,
+      "kuwaitiWorkers": 66300,
+      "expatWorkers": 1758700,
+      "percentOfTotalWorkforce": 56.8,
+      "kuwaitiPercent": 3.6,
+      "expatPercent": 96.4,
+      "note": "The private sector is overwhelmingly staffed by expatriate workers"
+    },
+    "domesticSector": {
+      "totalWorkers": 761152,
+      "percentOfTotalWorkforce": 25.2,
+      "note": "Domestic workers (household helpers, drivers, nannies, cooks) represent a significant portion of Kuwait's total labor force",
+      "topNationalities": ["Indian", "Filipino", "Sri Lankan", "Ethiopian", "Bangladeshi", "Nepali"]
+    },
+    "oilSector": {
+      "totalWorkers": 22000,
+      "kuwaitiPercent": 84,
+      "note": "Oil sector employs relatively few people despite its economic dominance"
+    },
+    "source": "PACI, CSB 2025"
+  },
+  "byEconomicSector": [
+    { "sector": "Public Administration & Defense", "workers": 395000, "kuwaitiPercent": 78 },
+    { "sector": "Wholesale & Retail Trade", "workers": 310000, "kuwaitiPercent": 3 },
+    { "sector": "Construction", "workers": 285000, "kuwaitiPercent": 1 },
+    { "sector": "Domestic Services", "workers": 761152, "kuwaitiPercent": 0 },
+    { "sector": "Manufacturing", "workers": 115000, "kuwaitiPercent": 4 },
+    { "sector": "Transport & Storage", "workers": 95000, "kuwaitiPercent": 5 },
+    { "sector": "Financial & Insurance", "workers": 48000, "kuwaitiPercent": 42 },
+    { "sector": "Education", "workers": 130500, "kuwaitiPercent": 38 },
+    { "sector": "Health & Social Work", "workers": 85000, "kuwaitiPercent": 15 },
+    { "sector": "Accommodation & Food", "workers": 125000, "kuwaitiPercent": 2 },
+    { "sector": "Mining & Quarrying (Oil/Gas)", "workers": 22000, "kuwaitiPercent": 84 },
+    { "sector": "Information & Communication", "workers": 28000, "kuwaitiPercent": 22 },
+    { "sector": "Real Estate", "workers": 18000, "kuwaitiPercent": 12 },
+    { "sector": "Professional & Scientific", "workers": 42000, "kuwaitiPercent": 8 },
+    { "sector": "Other Services", "workers": 152348, "kuwaitiPercent": 5 }
+  ],
+  "unemployment": {
+    "overall": {
+      "rate": 2.1,
+      "note": "Low overall rate due to large expatriate workforce on work visas"
+    },
+    "kuwaiti": {
+      "rate": 4.8,
+      "male": 3.2,
+      "female": 7.8,
+      "youthUnemployment15to24": 15.2,
+      "note": "Youth unemployment is a significant concern. Many Kuwaitis prefer public sector employment."
+    },
+    "year": 2024,
+    "source": "CSB, IMF"
+  },
+  "kuwaitization": {
+    "officialName": "National Labor Support Program (Kuwaitization)",
+    "description": "Government policy to increase the percentage of Kuwaiti nationals in the private sector workforce",
+    "targets": [
+      { "sector": "Banking", "targetPercentKuwaiti": 70, "currentPercentKuwaiti": 68 },
+      { "sector": "Insurance", "targetPercentKuwaiti": 65, "currentPercentKuwaiti": 48 },
+      { "sector": "Financial Services", "targetPercentKuwaiti": 55, "currentPercentKuwaiti": 42 },
+      { "sector": "Telecommunications", "targetPercentKuwaiti": 45, "currentPercentKuwaiti": 38 },
+      { "sector": "Retail (Large)", "targetPercentKuwaiti": 30, "currentPercentKuwaiti": 8 },
+      { "sector": "Oil & Gas (Private)", "targetPercentKuwaiti": 80, "currentPercentKuwaiti": 72 }
+    ],
+    "incentives": [
+      "Monthly salary supplement of KWD 60 for Kuwaitis working in private sector",
+      "Social allowance and children's allowance for private sector Kuwaiti workers",
+      "Government covers pension and social security contributions",
+      "Training and professional development subsidies"
+    ],
+    "challenges": [
+      "Significant salary gap between public and private sector for Kuwaitis",
+      "Kuwaitis prefer shorter working hours and benefits of public sector",
+      "Limited private sector compliance with quotas",
+      "Skills mismatch between Kuwaiti graduates and private sector needs"
+    ],
+    "source": "Public Authority for Manpower (PAM)"
+  },
+  "wages": {
+    "minimumWage": {
+      "kuwaitiKWD": null,
+      "nonKuwaitiKWD": 75,
+      "note": "There is no official minimum wage for Kuwaiti citizens. The minimum wage for expatriate workers is KWD 75 per month (approximately USD 245)."
+    },
+    "averageMonthlySalaryKWD": {
+      "overall": {
+        "kuwaiti": 1568,
+        "nonKuwaiti": 340
+      },
+      "publicSector": {
+        "kuwaiti": 1607,
+        "nonKuwaiti": 762,
+        "kuwaitiMale": 1953,
+        "kuwaitiFemale": 1280
+      },
+      "privateSector": {
+        "kuwaiti": 1365,
+        "nonKuwaiti": 320,
+        "kuwaitiMale": 1643,
+        "kuwaitiFemale": 1066
+      },
+      "year": 2024,
+      "source": "CSB 2024"
+    },
+    "averageSalaryBySector": [
+      { "sector": "Oil & Gas", "averageKWD": 2850, "note": "Highest paying sector" },
+      { "sector": "Financial & Banking", "averageKWD": 2400 },
+      { "sector": "Telecommunications", "averageKWD": 1950 },
+      { "sector": "Government / Public Admin", "averageKWD": 1607 },
+      { "sector": "Engineering & Construction", "averageKWD": 1100 },
+      { "sector": "Education", "averageKWD": 1050 },
+      { "sector": "Healthcare", "averageKWD": 980 },
+      { "sector": "IT & Technology", "averageKWD": 950 },
+      { "sector": "Retail & Trade", "averageKWD": 420 },
+      { "sector": "Hospitality", "averageKWD": 350 },
+      { "sector": "Construction (Labor)", "averageKWD": 180 },
+      { "sector": "Domestic Services", "averageKWD": 140 }
+    ],
+    "wageGrowth2024": {
+      "kuwaitiPublicSectorPercent": 0.37,
+      "kuwaitiPrivateSectorPercent": 2.55,
+      "expatPrivateSectorPercent": 0.94,
+      "source": "Times Kuwait"
+    }
+  },
+  "workPermits": {
+    "issuedAnnually": 380000,
+    "renewedAnnually": 1200000,
+    "transferredAnnually": 95000,
+    "averageProcessingDays": 7,
+    "year": 2024,
+    "issuingAuthority": "Public Authority for Manpower (PAM)",
+    "note": "Work permits are tied to a specific employer under the kafala (sponsorship) system. Reforms have been gradually introduced to allow limited transfer of sponsorship.",
+    "source": "PAM, 2024 estimates"
+  },
+  "domesticWorkers": {
+    "total": 761152,
+    "percentOfExpatWorkforce": 26.9,
+    "topSourceCountries": [
+      { "country": "India", "estimatedWorkers": 210000 },
+      { "country": "Philippines", "estimatedWorkers": 165000 },
+      { "country": "Sri Lanka", "estimatedWorkers": 105000 },
+      { "country": "Ethiopia", "estimatedWorkers": 95000 },
+      { "country": "Bangladesh", "estimatedWorkers": 80000 },
+      { "country": "Nepal", "estimatedWorkers": 55000 },
+      { "country": "Other", "estimatedWorkers": 51152 }
+    ],
+    "regulatoryBody": "Public Authority for Manpower (PAM)",
+    "averageMonthlyWageKWD": 140,
+    "note": "Domestic workers are governed by Law No. 68 of 2015, which guarantees minimum rights including a weekly day off, 30 days annual leave, and a 12-hour daily working limit",
+    "year": 2025,
+    "source": "PACI, PAM"
+  },
+  "topExpatWorkerNationalities": [
+    { "nationality": "Indian", "workers": 572300, "percentOfExpatWorkforce": 21.0 },
+    { "nationality": "Egyptian", "workers": 420000, "percentOfExpatWorkforce": 15.4 },
+    { "nationality": "Bangladeshi", "workers": 285000, "percentOfExpatWorkforce": 10.5 },
+    { "nationality": "Filipino", "workers": 230000, "percentOfExpatWorkforce": 8.5 },
+    { "nationality": "Sri Lankan", "workers": 155000, "percentOfExpatWorkforce": 5.7 },
+    { "nationality": "Pakistani", "workers": 120000, "percentOfExpatWorkforce": 4.4 },
+    { "nationality": "Nepali", "workers": 85000, "percentOfExpatWorkforce": 3.1 },
+    { "nationality": "Ethiopian", "workers": 95000, "percentOfExpatWorkforce": 3.5 },
+    { "nationality": "Syrian", "workers": 65000, "percentOfExpatWorkforce": 2.4 },
+    { "nationality": "Other", "workers": 691300, "percentOfExpatWorkforce": 25.5 }
+  ],
+  "workingHours": {
+    "standardWeeklyHours": 48,
+    "standardDailyHours": 8,
+    "ramadanDailyHours": 6,
+    "weeklyRestDay": "Friday (typically Friday and Saturday off for public sector)",
+    "annualLeave": "30 days per year after 1 year of service",
+    "publicHolidays": 13,
+    "overtimeRate": "125% of base hourly wage",
+    "nightShiftRate": "110% of base hourly wage",
+    "source": "Kuwait Labor Law (Law No. 6 of 2010)"
+  }
+}

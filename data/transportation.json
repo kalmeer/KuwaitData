@@ -1,0 +1,509 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "Kuwait Ministry of Interior (MOI), Directorate General of Civil Aviation (DGCA), PACI, Kuwait Ports Authority (KPA), Central Statistical Bureau (CSB), Ministry of Public Works",
+  "registeredVehicles": {
+    "total": 2380000,
+    "year": 2024,
+    "byType": {
+      "privateCars": 1895000,
+      "pickupTrucksAndSUVs": 215000,
+      "heavyTrucksAndTrailers": 82000,
+      "buses": 16500,
+      "motorcycles": 12500,
+      "taxis": 28000,
+      "governmentVehicles": 45000,
+      "diplomaticVehicles": 6200,
+      "other": 79800
+    },
+    "vehicleOwnershipRate": {
+      "vehiclesPer1000People": 467,
+      "vehiclesPerHousehold": 2.1,
+      "note": "One of the highest vehicle ownership rates in the world"
+    },
+    "annualNewRegistrations": 185000,
+    "source": "Ministry of Interior Traffic Department"
+  },
+  "roadNetwork": {
+    "totalLengthKm": 7800,
+    "pavedKm": 7620,
+    "unpavedKm": 180,
+    "expresswaysKm": 310,
+    "mainHighwaysKm": 1150,
+    "secondaryRoadsKm": 2540,
+    "localRoadsKm": 3800,
+    "numberOfBridges": 52,
+    "numberOfInterchanges": 148,
+    "source": "Ministry of Public Works"
+  },
+  "majorExpressways": [
+    {
+      "name": "First Ring Road",
+      "nameAr": "الطريق الدائري الأول",
+      "number": "25",
+      "lengthKm": 12.5,
+      "description": "Innermost ring road circling Kuwait City center"
+    },
+    {
+      "name": "Second Ring Road",
+      "nameAr": "الطريق الدائري الثاني",
+      "number": "35",
+      "lengthKm": 16,
+      "description": "Second ring road around greater Kuwait City"
+    },
+    {
+      "name": "Third Ring Road",
+      "nameAr": "الطريق الدائري الثالث",
+      "number": "40",
+      "lengthKm": 19,
+      "description": "Major ring road passing through Shuwaikh, Kaifan, and Hawalli"
+    },
+    {
+      "name": "Fourth Ring Road",
+      "nameAr": "الطريق الدائري الرابع",
+      "number": "45",
+      "lengthKm": 22.5,
+      "description": "Ring road connecting Shuwaikh Industrial to Jabriya"
+    },
+    {
+      "name": "Fifth Ring Road (King Fahad bin Abdul Aziz Expressway)",
+      "nameAr": "الطريق الدائري الخامس (طريق الملك فهد بن عبدالعزيز السريع)",
+      "number": "50",
+      "lengthKm": 38,
+      "description": "Major expressway connecting Airport Road to Fahaheel"
+    },
+    {
+      "name": "Sixth Ring Road (Sheikh Jaber Al-Ahmad Al-Sabah Expressway)",
+      "nameAr": "الطريق الدائري السادس (طريق الشيخ جابر الأحمد الصباح السريع)",
+      "number": "55",
+      "lengthKm": 52,
+      "description": "Outermost ring road, major commuter expressway"
+    },
+    {
+      "name": "Seventh Ring Road",
+      "nameAr": "الطريق الدائري السابع",
+      "number": "60",
+      "lengthKm": 68,
+      "description": "Kuwait's longest ring road connecting outer suburbs and new cities"
+    },
+    {
+      "name": "Fahaheel Expressway",
+      "nameAr": "طريق الفحيحيل السريع",
+      "number": "30",
+      "lengthKm": 58,
+      "description": "North-south expressway connecting Kuwait City to Fahaheel and Ahmadi"
+    },
+    {
+      "name": "King Faisal Expressway",
+      "nameAr": "طريق الملك فيصل السريع",
+      "number": "65",
+      "lengthKm": 42,
+      "description": "Western expressway connecting Jahra to southern areas"
+    },
+    {
+      "name": "Jahra Road",
+      "nameAr": "طريق الجهراء",
+      "number": "80",
+      "lengthKm": 32,
+      "description": "Historic highway connecting Kuwait City to Jahra"
+    },
+    {
+      "name": "Ghazali Expressway",
+      "nameAr": "طريق الغزالي السريع",
+      "number": "70",
+      "lengthKm": 25,
+      "description": "Major east-west highway through Farwaniya"
+    },
+    {
+      "name": "Sheikh Jaber Al-Ahmad Al-Sabah Causeway",
+      "nameAr": "جسر الشيخ جابر الأحمد الصباح",
+      "number": null,
+      "lengthKm": 36,
+      "description": "One of the longest causeways in the world, connecting Kuwait City to Subiya (Silk City). Opened in 2019."
+    },
+    {
+      "name": "Doha Link / Doha Spur",
+      "nameAr": "وصلة الدوحة",
+      "number": null,
+      "lengthKm": 12.4,
+      "description": "Second section of the Jaber Causeway connecting to Doha area"
+    }
+  ],
+  "airport": {
+    "name": "Kuwait International Airport",
+    "nameAr": "مطار الكويت الدولي",
+    "iataCode": "KWI",
+    "icaoCode": "OKBK",
+    "location": "Farwaniya Governorate",
+    "runways": 2,
+    "terminals": 4,
+    "terminalDetails": [
+      {
+        "name": "Terminal 1 (T1)",
+        "status": "Operational",
+        "airlines": "Kuwait Airways and other carriers"
+      },
+      {
+        "name": "Terminal 2 (Sheikh Saad Terminal)",
+        "status": "Operational",
+        "airlines": "Low-cost carriers including Jazeera Airways, flynas, Air Arabia"
+      },
+      {
+        "name": "Terminal 3 (T3 / Dedicated)",
+        "status": "Operational",
+        "airlines": "Select international carriers"
+      },
+      {
+        "name": "Terminal 4 (New Terminal / T2)",
+        "nameAr": "المبنى الجديد",
+        "status": "Under construction",
+        "capacity": 25000000,
+        "expectedCompletion": "2027",
+        "designedBy": "Foster + Partners",
+        "note": "The new terminal designed to handle 25 million passengers annually with state-of-the-art facilities"
+      }
+    ],
+    "statistics": {
+      "year": 2024,
+      "totalPassengers": 16250000,
+      "internationalPassengers": 16250000,
+      "domesticPassengers": 0,
+      "cargoTonnes": 235000,
+      "aircraftMovements": 118500,
+      "averageFlightsPerDay": 325,
+      "note": "Kuwait has no domestic flights as it has only one airport"
+    },
+    "passengerHistory": [
+      { "year": 2019, "passengers": 15440000 },
+      { "year": 2020, "passengers": 4820000 },
+      { "year": 2021, "passengers": 6150000 },
+      { "year": 2022, "passengers": 12380000 },
+      { "year": 2023, "passengers": 15100000 },
+      { "year": 2024, "passengers": 16250000 }
+    ],
+    "airlines": {
+      "totalOperating": 42,
+      "nationalCarrier": {
+        "name": "Kuwait Airways",
+        "nameAr": "الخطوط الجوية الكويتية",
+        "iataCode": "KU",
+        "founded": 1953,
+        "fleet": 33,
+        "destinations": 52,
+        "ownership": "Government of Kuwait (100%)"
+      },
+      "majorAirlines": [
+        "Kuwait Airways",
+        "Jazeera Airways",
+        "Emirates",
+        "Qatar Airways",
+        "Turkish Airlines",
+        "Etihad Airways",
+        "Saudi Arabian Airlines",
+        "Gulf Air",
+        "EgyptAir",
+        "Air India",
+        "flydubai",
+        "Air Arabia",
+        "Oman Air",
+        "British Airways",
+        "Lufthansa",
+        "Ethiopian Airlines",
+        "Pakistan International Airlines",
+        "SriLankan Airlines",
+        "Biman Bangladesh Airlines",
+        "Nepal Airlines"
+      ],
+      "lowCostCarrier": {
+        "name": "Jazeera Airways",
+        "nameAr": "طيران الجزيرة",
+        "iataCode": "J9",
+        "founded": 2004,
+        "fleet": 22,
+        "destinations": 60,
+        "ownership": "Private (listed on Boursa Kuwait)",
+        "hub": "Kuwait International Airport T2"
+      }
+    },
+    "source": "DGCA Kuwait, Kuwait Airways, Jazeera Airways"
+  },
+  "publicTransportation": {
+    "overview": {
+      "note": "Kuwait relies heavily on private vehicles. Public transportation usage is limited, primarily used by lower-income expatriate workers.",
+      "publicTransportSharePercent": 5.2
+    },
+    "kptc": {
+      "name": "Kuwait Public Transportation Company",
+      "nameAr": "شركة النقل العام الكويتية",
+      "founded": 1962,
+      "ownership": "Government-owned",
+      "totalBuses": 540,
+      "totalRoutes": 68,
+      "dailyRidership": 85000,
+      "annualRidership": 28500000,
+      "coverageAreas": "All six governorates",
+      "fareKWD": {
+        "standard": 0.250,
+        "express": 0.500
+      },
+      "source": "KPTC"
+    },
+    "cityBus": {
+      "name": "CityBus",
+      "nameAr": "سيتي باص",
+      "ownership": "Private operator",
+      "totalBuses": 210,
+      "totalRoutes": 32,
+      "dailyRidership": 42000,
+      "annualRidership": 14500000,
+      "note": "Private bus company operating alongside KPTC"
+    },
+    "schoolBuses": {
+      "totalSchoolBuses": 4200,
+      "dailyStudentsTransported": 180000,
+      "source": "Ministry of Education"
+    }
+  },
+  "taxisAndRideHailing": {
+    "registeredTaxis": 28000,
+    "taxiFareKWD": {
+      "flagDrop": 0.500,
+      "perKm": 0.150,
+      "minimumFare": 1.000,
+      "airportSurcharge": 1.500
+    },
+    "rideHailing": {
+      "platforms": [
+        {
+          "name": "Careem",
+          "launchedInKuwait": 2015,
+          "status": "Active",
+          "estimatedActiveDrivers": 18000,
+          "estimatedMonthlyRides": 2800000,
+          "services": ["Economy", "Business", "MAX (motorcycle delivery)"],
+          "note": "Acquired by Uber in 2020 but operates independently in Kuwait"
+        },
+        {
+          "name": "Uber",
+          "launchedInKuwait": null,
+          "status": "Not directly operational",
+          "note": "Uber does not operate directly in Kuwait; Careem handles the market post-acquisition"
+        }
+      ],
+      "estimatedTotalMonthlyTrips": 3200000,
+      "source": "Industry estimates"
+    }
+  },
+  "trafficAccidents": {
+    "year": 2024,
+    "totalAccidents": 42800,
+    "fatalities": 410,
+    "injuries": 9150,
+    "majorInjuries": 1850,
+    "minorInjuries": 7300,
+    "fatalityRatePer100000People": 8.0,
+    "fatalityRatePer100000Vehicles": 17.2,
+    "topCauses": [
+      { "cause": "Speeding", "percentage": 34 },
+      { "cause": "Distracted driving (mobile phone use)", "percentage": 22 },
+      { "cause": "Reckless driving / lane changing", "percentage": 18 },
+      { "cause": "Running red lights", "percentage": 11 },
+      { "cause": "Tailgating", "percentage": 8 },
+      { "cause": "Driving under influence", "percentage": 2 },
+      { "cause": "Other", "percentage": 5 }
+    ],
+    "historicalFatalities": [
+      { "year": 2019, "fatalities": 480 },
+      { "year": 2020, "fatalities": 345 },
+      { "year": 2021, "fatalities": 395 },
+      { "year": 2022, "fatalities": 425 },
+      { "year": 2023, "fatalities": 418 },
+      { "year": 2024, "fatalities": 410 }
+    ],
+    "source": "Ministry of Interior Traffic Department"
+  },
+  "fuelPrices": {
+    "asOf": "2025-03-01",
+    "currency": "KWD",
+    "perLiter": {
+      "ultraGasoline98": 0.165,
+      "superGasoline95": 0.135,
+      "regularGasoline91": 0.105,
+      "dieselRegular": 0.115,
+      "dieselPremium": 0.145,
+      "kerosene": 0.110
+    },
+    "subsidiaryNote": "Kuwait fuel prices are among the lowest in the world due to government subsidies, though partial subsidy reform increased prices in 2016.",
+    "source": "Kuwait National Petroleum Company (KNPC)"
+  },
+  "ports": {
+    "overview": {
+      "totalPorts": 3,
+      "totalCargoMillionTonnes": 32.5,
+      "totalContainerTEUs": 1580000,
+      "year": 2024
+    },
+    "ports": [
+      {
+        "name": "Shuwaikh Port",
+        "nameAr": "ميناء الشويخ",
+        "type": "General cargo, containers, vehicles",
+        "location": "Kuwait City, Capital Governorate",
+        "established": 1960,
+        "totalBerthingCapacity": 21,
+        "annualCargoMillionTonnes": 8.2,
+        "containerTEUs": 420000,
+        "vehiclesImported": 285000,
+        "note": "Kuwait's oldest and most central port, handles most general cargo and vehicle imports",
+        "source": "Kuwait Ports Authority"
+      },
+      {
+        "name": "Shuaiba Port",
+        "nameAr": "ميناء الشعيبة",
+        "type": "Industrial, containers, oil products",
+        "location": "Ahmadi Governorate",
+        "established": 1968,
+        "totalBerthingCapacity": 24,
+        "annualCargoMillionTonnes": 18.6,
+        "containerTEUs": 1090000,
+        "note": "Kuwait's largest port by cargo volume, handles most container traffic and industrial goods. Includes Shuaiba Industrial Zone.",
+        "source": "Kuwait Ports Authority"
+      },
+      {
+        "name": "Mubarak Al-Kabeer Port (Boubyan Island)",
+        "nameAr": "ميناء مبارك الكبير (جزيرة بوبيان)",
+        "type": "Container mega-port",
+        "location": "Boubyan Island, Jahra Governorate",
+        "status": "Under construction (Phase 1)",
+        "plannedCapacityTEUs": 3600000,
+        "plannedBerths": 60,
+        "estimatedCostBillionUSD": 3.2,
+        "expectedPhase1Completion": "2027",
+        "note": "Major strategic port project on Boubyan Island, intended to position Kuwait as a regional trade hub. Part of Kuwait Vision 2035.",
+        "source": "Kuwait Ports Authority / MPW"
+      }
+    ],
+    "oilTerminals": [
+      {
+        "name": "Mina Al-Ahmadi",
+        "nameAr": "ميناء الأحمدي",
+        "type": "Crude oil export terminal",
+        "capacityBarrelsPerDay": 2000000,
+        "note": "Kuwait's primary crude oil export terminal"
+      },
+      {
+        "name": "Mina Abdullah",
+        "nameAr": "ميناء عبدالله",
+        "type": "Refined products export terminal",
+        "capacityBarrelsPerDay": 600000,
+        "note": "Handles refined petroleum products from KNPC refineries"
+      },
+      {
+        "name": "Mina Al-Zour",
+        "nameAr": "ميناء الزور",
+        "type": "LNG import / refined products export",
+        "capacityBarrelsPerDay": 615000,
+        "note": "New terminal serving the Al-Zour refinery and LNG regasification facility"
+      }
+    ],
+    "source": "Kuwait Ports Authority (KPA)"
+  },
+  "plannedMetroAndRail": {
+    "kuwaitMetro": {
+      "name": "Kuwait Metro",
+      "nameAr": "مترو الكويت",
+      "status": "In planning / pre-construction",
+      "plannedLines": 3,
+      "totalPlannedLengthKm": 171,
+      "plannedStations": 69,
+      "estimatedCostBillionUSD": 7.5,
+      "lines": [
+        {
+          "line": "Line 1 (Red)",
+          "routeDescription": "Kuwait City to Kuwait International Airport to Ahmadi",
+          "lengthKm": 56,
+          "stations": 22,
+          "status": "Detailed design phase"
+        },
+        {
+          "line": "Line 2 (Blue)",
+          "routeDescription": "Mangaf to Salmiya to Kuwait City to Jahra",
+          "lengthKm": 64,
+          "stations": 26,
+          "status": "Feasibility study"
+        },
+        {
+          "line": "Line 3 (Green)",
+          "routeDescription": "Circular line connecting suburbs and new cities",
+          "lengthKm": 51,
+          "stations": 21,
+          "status": "Conceptual planning"
+        }
+      ],
+      "note": "The Kuwait Metro has been in planning for over a decade as part of Kuwait Vision 2035. Multiple delays have pushed timelines. As of 2025, no construction has commenced.",
+      "source": "Ministry of Public Works / Kuwait Authority for Partnership Projects"
+    },
+    "gccRailway": {
+      "name": "GCC Railway (Kuwait Section)",
+      "nameAr": "سكة حديد دول مجلس التعاون (قطاع الكويت)",
+      "status": "Planned",
+      "plannedLengthKm": 111,
+      "route": "Kuwait City to Saudi Arabia border (connecting to broader GCC railway network)",
+      "estimatedCostBillionUSD": 4.2,
+      "note": "Part of the wider 2,177 km GCC-wide rail network connecting all six GCC states. Kuwait's section has seen minimal progress.",
+      "source": "GCC Railway Authority"
+    },
+    "kuwaitNationalRailroad": {
+      "name": "Kuwait National Railroad",
+      "nameAr": "السكة الحديد الوطنية الكويتية",
+      "status": "Planned",
+      "plannedLengthKm": 511,
+      "plannedSegments": [
+        "Kuwait City to Boubyan Island",
+        "Kuwait City to Airport",
+        "Kuwait City to Ahmadi/Fahaheel",
+        "Connection to GCC Rail"
+      ],
+      "note": "Ambitious national rail plan to provide passenger and freight services across Kuwait. Still in early planning stages.",
+      "source": "Ministry of Public Works"
+    }
+  },
+  "drivingAndLicensing": {
+    "minimumDrivingAge": 18,
+    "licenseValidityYears": 10,
+    "licenseFeeKWD": 10,
+    "totalActiveLicenses": 2100000,
+    "speedLimits": {
+      "urbanKmh": 45,
+      "mainRoadsKmh": 80,
+      "highwaysKmh": 120
+    },
+    "trafficFines": {
+      "speeding": "10-150 KWD depending on severity",
+      "runningRedLight": "100 KWD",
+      "mobilePhoneUse": "30-75 KWD",
+      "seatbeltViolation": "10-20 KWD",
+      "recklessDriving": "100-200 KWD, vehicle impoundment"
+    },
+    "expatLicenseNote": "Expatriates must hold a valid residency permit and meet salary requirements (typically 600 KWD/month minimum for some nationalities) to obtain a Kuwaiti driving license.",
+    "source": "Ministry of Interior Traffic Department"
+  },
+  "parkingAndInfrastructure": {
+    "totalPublicParkingSpaces": 82000,
+    "paidParkingZones": true,
+    "parkingFeeKWDPerHour": 0.200,
+    "multiStoryParkingGarages": 38,
+    "source": "Kuwait Municipality"
+  },
+  "congestion": {
+    "averageCommuteTimeMinutes": 42,
+    "peakHourSpeedKmh": 18,
+    "congestionIndex": {
+      "rank": "High",
+      "globalRanking": "Top 50 most congested cities globally",
+      "peakMorning": "6:30 AM - 8:30 AM",
+      "peakEvening": "4:00 PM - 7:00 PM"
+    },
+    "note": "Kuwait City experiences severe traffic congestion due to high vehicle ownership, limited public transportation, and ongoing road construction projects.",
+    "source": "TomTom Traffic Index / MOI"
+  }
+}

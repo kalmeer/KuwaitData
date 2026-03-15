@@ -1,0 +1,235 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "National Assembly of Kuwait, Council of Ministers, Kuwait e-Government Portal, IPU Parline, Freedom House, IFES Election Guide",
+  "systemOfGovernment": {
+    "type": "Constitutional hereditary emirate with parliamentary system",
+    "constitution": {
+      "adopted": "1962-11-11",
+      "effectiveDate": "1963-01-29",
+      "note": "One of the oldest constitutions in the Gulf region"
+    },
+    "headOfState": {
+      "title": "Emir",
+      "currentEmir": "Sheikh Mishal Al-Ahmad Al-Jaber Al-Sabah",
+      "since": "2023-12-16",
+      "rulingFamily": "Al Sabah",
+      "rulingFamilySince": 1752,
+      "succession": "Hereditary within the Al Sabah family, confirmed by National Assembly"
+    },
+    "headOfGovernment": {
+      "title": "Prime Minister",
+      "current": "Sheikh Ahmad Abdullah Al-Ahmad Al-Sabah",
+      "since": "2024-04-15",
+      "cabinetNumber": 46,
+      "appointedBy": "Emir"
+    }
+  },
+  "nationalAssembly": {
+    "arabicName": "مجلس الأمة",
+    "type": "Unicameral",
+    "totalSeats": 65,
+    "electedSeats": 50,
+    "cabinetMinisterSeats": 15,
+    "cabinetMinistersNote": "Up to 15 cabinet ministers serve as ex-officio members with full voting rights",
+    "termYears": 4,
+    "electoralDistricts": 5,
+    "seatsPerDistrict": 10,
+    "votingSystem": "Single non-transferable vote (SNTV) — each voter selects one candidate",
+    "currentStatus": {
+      "status": "Suspended",
+      "suspendedDate": "2024-05-10",
+      "suspensionPeriod": "Up to 4 years",
+      "reason": "Emir Sheikh Mishal dissolved parliament and suspended certain constitutional articles for up to 4 years, citing political deadlock, corruption, and legislative dysfunction",
+      "lastElection": "2024-04-04",
+      "lastSessionDate": "2024-04-17"
+    },
+    "source": "IPU Parline, Constitution of Kuwait"
+  },
+  "elections": {
+    "lastElection": {
+      "date": "2024-04-04",
+      "type": "Snap general election",
+      "registeredVoters": 834733,
+      "turnoutPercent": 62.1,
+      "candidatesRegistered": 255,
+      "registrationPeriod": "March 4-13, 2024",
+      "femaleCandidates": 14,
+      "femaleElected": 0,
+      "note": "Parliament was dissolved just 36 days after this election on May 10, 2024"
+    },
+    "voterEligibility": {
+      "minimumAge": 21,
+      "citizenshipRequirement": "Kuwaiti citizen for at least 20 years",
+      "fatherRequirement": "Must have a Kuwaiti father",
+      "womenSuffrage": "Granted in 2005",
+      "militaryAndPolice": "Not eligible to vote",
+      "excludedGroups": "Naturalized citizens must wait 20 years; members of the military and police are excluded"
+    },
+    "historicalTurnout": [
+      { "year": 2024, "turnoutPercent": 62.1 },
+      { "year": 2023, "turnoutPercent": 54.0 },
+      { "year": 2022, "turnoutPercent": 63.0 },
+      { "year": 2020, "turnoutPercent": 55.0 },
+      { "year": 2016, "turnoutPercent": 70.0 }
+    ],
+    "frequentDissolutions": "Kuwait has held 4 parliamentary elections in the last 4 years (2020, 2022, 2023, 2024), reflecting recurring political crises between the government and parliament",
+    "source": "IFES Election Guide, Kuwait Information Ministry"
+  },
+  "ministries": [
+    { "name": "Ministry of Foreign Affairs" },
+    { "name": "Ministry of Defense" },
+    { "name": "Ministry of Interior" },
+    { "name": "Ministry of Finance" },
+    { "name": "Ministry of Oil" },
+    { "name": "Ministry of Education" },
+    { "name": "Ministry of Health" },
+    { "name": "Ministry of Justice" },
+    { "name": "Ministry of Commerce and Industry" },
+    { "name": "Ministry of Social Affairs" },
+    { "name": "Ministry of Awqaf and Islamic Affairs" },
+    { "name": "Ministry of Public Works" },
+    { "name": "Ministry of Electricity, Water and Renewable Energy" },
+    { "name": "Ministry of Information" },
+    { "name": "Ministry of State for National Assembly Affairs" },
+    { "name": "Ministry of State for Municipal Affairs" },
+    { "name": "Ministry of State for Housing Affairs" },
+    { "name": "Ministry of State for Youth Affairs" },
+    { "name": "Ministry of State for Communications Affairs" }
+  ],
+  "judiciary": {
+    "system": "Civil law system with Islamic law influence for personal status matters",
+    "courts": [
+      {
+        "name": "Constitutional Court",
+        "role": "Interprets the constitution and rules on constitutionality of laws",
+        "established": 1973
+      },
+      {
+        "name": "Court of Cassation",
+        "role": "Highest court of appeal in the judicial system"
+      },
+      {
+        "name": "Court of Appeals",
+        "role": "Hears appeals from lower courts"
+      },
+      {
+        "name": "Courts of First Instance (Summary Courts)",
+        "role": "Handle initial civil, criminal, commercial, and personal status cases",
+        "divisions": ["Civil", "Criminal", "Commercial", "Personal Status", "Administrative", "Traffic"]
+      }
+    ],
+    "supremeJudicialCouncil": "Oversees the independence of the judiciary",
+    "shariaCourts": "Personal status matters (marriage, divorce, inheritance) for Muslims are handled under Islamic law within the civil court system",
+    "source": "Ministry of Justice"
+  },
+  "governorates": {
+    "total": 6,
+    "list": [
+      {
+        "name": "Al Asimah (Capital)",
+        "capital": "Kuwait City",
+        "governor": "Appointed by Emir"
+      },
+      {
+        "name": "Hawalli",
+        "capital": "Hawalli",
+        "governor": "Appointed by Emir"
+      },
+      {
+        "name": "Al Farwaniyah",
+        "capital": "Al Farwaniyah",
+        "governor": "Appointed by Emir"
+      },
+      {
+        "name": "Mubarak Al-Kabeer",
+        "capital": "Mubarak Al-Kabeer",
+        "governor": "Appointed by Emir"
+      },
+      {
+        "name": "Al Ahmadi",
+        "capital": "Al Ahmadi",
+        "governor": "Appointed by Emir"
+      },
+      {
+        "name": "Al Jahra",
+        "capital": "Al Jahra",
+        "governor": "Appointed by Emir"
+      }
+    ],
+    "source": "Kuwait Municipality"
+  },
+  "municipality": {
+    "name": "Kuwait Municipality",
+    "arabicName": "بلدية الكويت",
+    "established": 1930,
+    "councilMembers": 10,
+    "electedMembers": 10,
+    "role": "Responsible for urban planning, public cleanliness, building permits, and municipal services",
+    "note": "Kuwait Municipality is a single national-level entity covering all governorates"
+  },
+  "governmentEmployees": {
+    "totalPublicSectorWorkers": 525500,
+    "kuwaitiPublicSectorWorkers": 395110,
+    "expatPublicSectorWorkers": 130400,
+    "kuwaitiWorkforceInPublicSectorPercent": 80,
+    "publicSectorPercentOfTotalEmployment": 16.3,
+    "note": "Approximately 80% of employed Kuwaiti nationals work in the public sector, making government the largest employer of citizens",
+    "year": 2024,
+    "source": "CSB, PACI"
+  },
+  "embassies": {
+    "kuwaitEmbassiesAbroad": 82,
+    "foreignEmbassiesInKuwait": 95,
+    "internationalOrganizationsInKuwait": 15,
+    "note": "Kuwait maintains diplomatic relations with most UN member states",
+    "source": "Ministry of Foreign Affairs, 2024 estimates"
+  },
+  "keyGovernmentBodies": [
+    {
+      "name": "Kuwait Investment Authority (KIA)",
+      "role": "Manages sovereign wealth funds including the Future Generations Fund",
+      "established": 1982
+    },
+    {
+      "name": "Public Authority for Civil Information (PACI)",
+      "role": "National civil registry and identification"
+    },
+    {
+      "name": "Central Bank of Kuwait (CBK)",
+      "role": "Monetary policy and banking regulation",
+      "established": 1969
+    },
+    {
+      "name": "Kuwait Petroleum Corporation (KPC)",
+      "role": "Manages the oil sector and its subsidiaries"
+    },
+    {
+      "name": "Public Authority for Manpower (PAM)",
+      "role": "Regulates labor market and work permits"
+    },
+    {
+      "name": "Communication and Information Technology Regulatory Authority (CITRA)",
+      "role": "Regulates telecommunications and IT sectors"
+    },
+    {
+      "name": "Capital Markets Authority (CMA)",
+      "role": "Regulates financial markets"
+    },
+    {
+      "name": "Supreme Council for Planning and Development",
+      "role": "Strategic planning and Kuwait Vision 2035 implementation"
+    }
+  ],
+  "freedomIndices": {
+    "freedomHouse2024": {
+      "status": "Partly Free",
+      "score": 36,
+      "outOf": 100,
+      "politicalRights": 13,
+      "politicalRightsOutOf": 40,
+      "civilLiberties": 23,
+      "civilLibertiesOutOf": 60,
+      "source": "Freedom House, Freedom in the World 2024"
+    }
+  }
+}

@@ -1,0 +1,184 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "U.S. State Department International Religious Freedom Report 2023, Ministry of Awqaf and Islamic Affairs, PACI, CIA World Factbook",
+  "officialReligion": "Islam",
+  "constitutionalProvision": "Article 2 of the Constitution states Islam is the religion of the State and Sharia is a main source of legislation. Article 35 guarantees freedom of belief.",
+  "demographics": {
+    "totalPopulation": 5096170,
+    "muslimPercentage": 74.6,
+    "christianPercentage": 18.2,
+    "hinduPercentage": 5.0,
+    "buddhistPercentage": 1.3,
+    "otherPercentage": 0.9,
+    "breakdown": {
+      "muslimTotal": 3802000,
+      "christianTotal": 928000,
+      "hinduTotal": 300000,
+      "buddhistTotal": 66000,
+      "otherTotal": 46000
+    },
+    "note": "Religious demographics heavily influenced by expatriate population (69.5% of total). Among Kuwaiti citizens, virtually all are Muslim.",
+    "source": "CIA World Factbook, U.S. State Department 2023 IRF Report"
+  },
+  "islamicDemographics": {
+    "citizenSunniPercent": 70,
+    "citizenShiaPercent": 30,
+    "shiaNote": "Includes Twelver Shia, as well as smaller Ismaili and Ahmadi communities that the government counts as Shia",
+    "sunniSchools": ["Maliki", "Hanbali", "Shafi'i"],
+    "shiaSchools": ["Ja'fari (Twelver)"],
+    "noOfficialCensusNote": "There is no official national census disclosing sectarian affiliation",
+    "source": "U.S. State Department International Religious Freedom Report 2023"
+  },
+  "mosques": {
+    "totalMosques": 1828,
+    "year": 2024,
+    "byGovernorate": [
+      { "governorate": "Al Asimah (Capital)", "count": 285 },
+      { "governorate": "Hawalli", "count": 310 },
+      { "governorate": "Al Farwaniyah", "count": 380 },
+      { "governorate": "Mubarak Al-Kabeer", "count": 195 },
+      { "governorate": "Al Ahmadi", "count": 385 },
+      { "governorate": "Al Jahra", "count": 273 }
+    ],
+    "registeredImams": 2034,
+    "husseiniyasRegistered": 570,
+    "husseiniyasNote": "Additional unregistered husseiniyas exist",
+    "majorMosques": [
+      {
+        "name": "Grand Mosque of Kuwait",
+        "arabicName": "المسجد الكبير",
+        "location": "Kuwait City",
+        "totalAreaSqM": 45000,
+        "buildingAreaSqM": 20000,
+        "mainHallCapacity": 10000,
+        "womensHallCapacity": 950,
+        "totalCapacity": 10950,
+        "constructionStarted": 1979,
+        "completed": 1986,
+        "style": "Islamic architecture with Andalusian influence",
+        "note": "Largest mosque in Kuwait; major tourist and cultural landmark"
+      },
+      {
+        "name": "Fatima Mosque (Al-Fatiha)",
+        "location": "Kuwait City",
+        "note": "One of the oldest mosques in Kuwait"
+      },
+      {
+        "name": "Al-Masjid Al-Aqsa",
+        "location": "Hawalli",
+        "note": "Large congregation mosque in Hawalli governorate"
+      },
+      {
+        "name": "Bilal bin Rabah Mosque",
+        "location": "Al Farwaniyah",
+        "note": "Major mosque serving dense population area"
+      },
+      {
+        "name": "Al-Othman Mosque",
+        "location": "Al Ahmadi",
+        "note": "Prominent mosque in southern Kuwait"
+      }
+    ],
+    "source": "Ministry of Awqaf and Islamic Affairs, Kuwait e-Government Portal"
+  },
+  "churches": {
+    "officiallyRegistered": 8,
+    "estimatedTotalCongregations": 75,
+    "registeredChurches": [
+      {
+        "name": "National Evangelical Church of Kuwait (NECK)",
+        "denomination": "Protestant (Inter-denominational)",
+        "established": 1931,
+        "note": "Oldest official church in Kuwait; hosts multiple congregations of various denominations on its compound"
+      },
+      {
+        "name": "Holy Family Cathedral",
+        "denomination": "Roman Catholic",
+        "note": "Serves the largest single Christian community in Kuwait"
+      },
+      {
+        "name": "Greek Catholic (Melkite) Church",
+        "denomination": "Greek Catholic"
+      },
+      {
+        "name": "Coptic Orthodox Church",
+        "denomination": "Coptic Orthodox"
+      },
+      {
+        "name": "Armenian Orthodox Church",
+        "denomination": "Armenian Apostolic"
+      },
+      {
+        "name": "Greek Orthodox Church",
+        "denomination": "Greek Orthodox"
+      },
+      {
+        "name": "Anglican Church",
+        "denomination": "Anglican"
+      },
+      {
+        "name": "Church of Jesus Christ of Latter-day Saints",
+        "denomination": "LDS"
+      }
+    ],
+    "christianPopulation": 928000,
+    "note": "The NECK compound in Kuwait City hosts worship services for over 80 different Christian groups in multiple languages. Many unregistered congregations worship in private residences and rented spaces.",
+    "source": "U.S. State Department IRF Report 2023"
+  },
+  "hinduTemples": {
+    "officiallyRegistered": 0,
+    "privateWorshipCenters": "Multiple (exact number undisclosed)",
+    "hinduPopulation": 300000,
+    "note": "The government does not permit construction of non-Abrahamic places of worship. Hindus worship privately in homes and community gathering places without government interference.",
+    "source": "U.S. State Department IRF Report 2023"
+  },
+  "otherReligiousCommunities": {
+    "sikh": {
+      "estimatedPopulation": 20000,
+      "officialPlacesOfWorship": 0,
+      "note": "Worship privately in homes and community spaces"
+    },
+    "buddhist": {
+      "estimatedPopulation": 66000,
+      "officialPlacesOfWorship": 0,
+      "note": "Primarily Southeast Asian expatriates"
+    },
+    "bahai": {
+      "estimatedPopulation": 400,
+      "officialPlacesOfWorship": 0
+    }
+  },
+  "ramadan": {
+    "observance": "Nationwide",
+    "workingHours": {
+      "publicSector": "5 hours per day during Ramadan",
+      "privateSector": "6 hours per day during Ramadan (reduced from standard 8)",
+      "note": "By law, working hours are reduced for all workers during Ramadan"
+    },
+    "publicBehavior": "Eating, drinking, and smoking in public during daylight hours is prohibited and punishable by law during Ramadan",
+    "iftar": "Many mosques, charities, and organizations set up free communal iftar tents",
+    "girgian": "A beloved Kuwaiti tradition during mid-Ramadan where children go door-to-door collecting sweets and nuts",
+    "ramadanTents": "Hundreds of iftar tents erected across the country serving free meals to workers and the public"
+  },
+  "hajj": {
+    "annualPilgrimsFromKuwait": 7400,
+    "quotaMethod": "1 pilgrim visa per 1,000 Muslim citizens (per Saudi Arabia's quota system)",
+    "governmentSupport": "Ministry of Awqaf organizes official Hajj missions and coordinates with Saudi authorities",
+    "averageCostKWD": 2500,
+    "year": 2024,
+    "source": "Ministry of Awqaf and Islamic Affairs"
+  },
+  "religiousEducation": {
+    "islamicStudiesInSchools": true,
+    "quranMemorizationCenters": 250,
+    "islamicUniversity": "College of Sharia and Islamic Studies (Kuwait University)",
+    "note": "Islamic studies are mandatory in public schools for Muslim students. Non-Muslim students are exempt."
+  },
+  "religiousFreedomNotes": [
+    "Kuwait constitution guarantees freedom of belief but restricts public practice of non-Abrahamic faiths",
+    "Blasphemy laws exist and criticism of Islam is punishable",
+    "Conversion from Islam (apostasy) is not explicitly criminalized but may result in civil consequences",
+    "Non-Muslim expatriates may worship privately without government interference",
+    "Only registered religious groups may operate public places of worship"
+  ]
+}

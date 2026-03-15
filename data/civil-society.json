@@ -1,0 +1,305 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "Ministry of Social Affairs (MoSA), Kuwait e-Government Portal, Wilson Center, UNDP, arab.org",
+  "overview": {
+    "regulatoryBody": "Ministry of Social Affairs (MoSA)",
+    "governingLaw": "Law No. 24 of 1962 (amended by Law No. 12 of 2020)",
+    "registeredCivilSocietyOrganizations": 168,
+    "note": "Kuwait has one of the more developed civil society environments in the Gulf region, though organizations face restrictions on political and religious activities",
+    "restrictions": [
+      "CSOs are prohibited from involvement in political or religious activities",
+      "All communications with government entities require MoSA approval",
+      "Government retains the right to dissolve organizations",
+      "Foreign funding requires government approval",
+      "Board elections are subject to MoSA oversight"
+    ]
+  },
+  "diwaniyas": {
+    "description": "Traditional Kuwaiti social gathering place, typically a dedicated room or hall in a private home where men meet to discuss politics, business, social issues, and community matters",
+    "estimatedNumber": 10000,
+    "culturalSignificance": "Diwaniyas are a cornerstone of Kuwaiti culture and political life. They serve as informal forums for political discussion, social networking, business dealings, and community bonding.",
+    "types": [
+      {
+        "type": "Political Diwaniyas",
+        "description": "Hosted by current or former MPs and political figures; function as informal campaign venues and policy discussion forums"
+      },
+      {
+        "type": "Family Diwaniyas",
+        "description": "Regular family gatherings, often weekly, where extended family meets"
+      },
+      {
+        "type": "Business Diwaniyas",
+        "description": "Networking gatherings for merchants and professionals"
+      },
+      {
+        "type": "Cultural/Literary Diwaniyas",
+        "description": "Focus on intellectual discussions, poetry, literature, and arts"
+      },
+      {
+        "type": "Tribal Diwaniyas",
+        "description": "Gatherings organized along tribal lines, maintaining tribal solidarity"
+      },
+      {
+        "type": "Workplace Diwaniyas",
+        "description": "Modern adaptation used by companies and organizations for mentorship and team building"
+      }
+    ],
+    "schedule": "Most diwaniyas operate on a weekly schedule, typically on specific evenings; major ones are open nightly",
+    "genderNote": "Traditionally male-only, but women's diwaniyas have become increasingly common since the 2000s"
+  },
+  "cooperativeSocieties": {
+    "totalActive": 62,
+    "marketShareOfRetailPercent": 65,
+    "description": "Consumer cooperative societies unique to Kuwait that operate supermarkets and retail outlets in residential areas, returning profits as dividends to members",
+    "governingLaw": "Law No. 24 of 1979 for Cooperative Societies",
+    "regulatoryBody": "Ministry of Social Affairs",
+    "totalMembership": 850000,
+    "majorCooperatives": [
+      {
+        "name": "Mishref Co-operative Society",
+        "note": "One of the largest and most well-known"
+      },
+      {
+        "name": "Salmiya Co-operative Society",
+        "note": "Serves the densely populated Salmiya area"
+      },
+      {
+        "name": "Kaifan Co-operative Society",
+        "note": "One of the oldest cooperatives"
+      },
+      {
+        "name": "Jabriya Co-operative Society",
+        "note": "Large membership base"
+      },
+      {
+        "name": "Rumaithiya Co-operative Society",
+        "note": "Active community programs"
+      }
+    ],
+    "features": [
+      "Every residential area in Kuwait has its own cooperative society",
+      "Members receive annual dividends based on purchases",
+      "Societies provide essential goods at competitive prices",
+      "Many offer additional services: pharmacies, restaurants, tailoring, electronics",
+      "Democratic governance with elected boards"
+    ],
+    "source": "Ministry of Social Affairs, Union of Consumer Cooperative Societies"
+  },
+  "charitableOrganizations": {
+    "total": 95,
+    "majorOrganizations": [
+      {
+        "name": "Zakat House",
+        "arabicName": "بيت الزكاة",
+        "established": 1982,
+        "type": "Government-affiliated charitable organization",
+        "role": "Collects and distributes Zakat (Islamic alms) funds to eligible recipients domestically and internationally",
+        "note": "Considered the largest charity in Kuwait; manages billions in charitable funds",
+        "activities": ["Zakat collection and distribution", "Education sponsorship", "Healthcare support", "Emergency relief", "Orphan care", "Debt relief"]
+      },
+      {
+        "name": "Kuwait Red Crescent Society (KRCS)",
+        "arabicName": "الهلال الأحمر الكويتي",
+        "established": 1966,
+        "type": "National humanitarian organization",
+        "membership": "Member of IFRC (International Federation of Red Cross and Red Crescent Societies)",
+        "role": "Disaster relief, humanitarian aid, health services, and community support both domestically and internationally",
+        "internationalOperations": "Active in over 70 countries",
+        "activities": ["Disaster response", "Medical aid", "Refugee support", "Education programs", "Blood donation campaigns"]
+      },
+      {
+        "name": "International Islamic Charitable Organization (IICO)",
+        "arabicName": "الهيئة الخيرية الإسلامية العالمية",
+        "established": 1986,
+        "type": "International Islamic charity",
+        "role": "One of the largest Islamic charities globally, operating in over 100 countries",
+        "activities": ["Education", "Healthcare", "Water projects", "Orphan sponsorship", "Emergency relief"]
+      },
+      {
+        "name": "Kuwait Awqaf Public Foundation",
+        "established": 1993,
+        "type": "Government endowment body",
+        "role": "Manages endowments (waqf) and channels returns to charitable purposes"
+      },
+      {
+        "name": "Direct Aid (formerly Africa Muslims Agency)",
+        "established": 1981,
+        "type": "International development charity",
+        "role": "Education, healthcare, and development projects primarily in Africa"
+      },
+      {
+        "name": "Al-Najat Charity Society",
+        "established": 1978,
+        "type": "Islamic charity",
+        "activities": ["Quran education", "Orphan care", "Relief work"]
+      },
+      {
+        "name": "Khair Al-Kuwait Charity",
+        "established": 2004,
+        "type": "Domestic charity",
+        "activities": ["Support for elderly", "Disability services", "Family welfare"]
+      }
+    ],
+    "fundingSources": "Zakat (Islamic charitable giving), private donations, government grants, and endowment returns",
+    "source": "Ministry of Social Affairs, arab.org"
+  },
+  "professionalAssociations": {
+    "total": 32,
+    "majorAssociations": [
+      {
+        "name": "Kuwait Medical Association",
+        "members": 8500,
+        "established": 1963
+      },
+      {
+        "name": "Kuwait Society of Engineers",
+        "members": 15000,
+        "established": 1962
+      },
+      {
+        "name": "Kuwait Bar Association (Lawyers)",
+        "members": 4200,
+        "established": 1963
+      },
+      {
+        "name": "Kuwait Journalists Association",
+        "members": 650,
+        "established": 1964
+      },
+      {
+        "name": "Kuwait Teachers Society",
+        "members": 22000,
+        "established": 1962
+      },
+      {
+        "name": "Kuwait Pharmacists Society",
+        "members": 3800
+      },
+      {
+        "name": "Kuwait Accountants and Auditors Society",
+        "members": 2500
+      },
+      {
+        "name": "Kuwait Economic Society",
+        "members": 1800,
+        "established": 1970
+      },
+      {
+        "name": "Kuwait Dental Association",
+        "members": 1200
+      }
+    ],
+    "note": "Professional associations serve as advocacy bodies, professional development platforms, and social networking organizations for their respective professions",
+    "source": "Ministry of Social Affairs"
+  },
+  "womensOrganizations": {
+    "total": 12,
+    "licensedOrganizations": [
+      {
+        "name": "Women's Cultural and Social Society",
+        "arabicName": "جمعية النساء الثقافية الاجتماعية",
+        "established": 1963,
+        "note": "First women's organization in Kuwait; played a pivotal role in the campaign for women's suffrage"
+      },
+      {
+        "name": "Girls' Club",
+        "established": 1975
+      },
+      {
+        "name": "Bayadir Al-Salam (Threshing Fields of Peace)",
+        "established": 1981
+      },
+      {
+        "name": "Islamic Care Society",
+        "established": 1982
+      },
+      {
+        "name": "Volunteer Women's Association for Community Services",
+        "established": 1991
+      }
+    ],
+    "umbrellaBody": {
+      "name": "Kuwaiti Union of Women's Associations",
+      "established": 1994,
+      "role": "Coordinates activities among women's organizations and advocates for women's rights"
+    },
+    "womenInLeadership": {
+      "kuwaitWomenEconomicEmpowermentPlatform": "KWEEP - established to promote women's economic participation",
+      "firstFemaleMP": "2009 (four women elected to National Assembly)",
+      "womenSuffrageYear": 2005
+    },
+    "source": "Union of Kuwaiti Women Associations, MERIP"
+  },
+  "youthOrganizations": {
+    "total": 18,
+    "majorOrganizations": [
+      {
+        "name": "Kuwait Boy Scouts Association",
+        "established": 1936
+      },
+      {
+        "name": "Kuwait Girl Guides Association",
+        "established": 1957
+      },
+      {
+        "name": "LOYAC (Lot's of Youth Actions)",
+        "type": "Non-profit youth development organization",
+        "note": "One of the most active youth organizations, providing training, internships, and cultural programs"
+      },
+      {
+        "name": "Kuwait Youth Foundation",
+        "type": "Government-affiliated youth development body"
+      }
+    ],
+    "source": "Ministry of State for Youth Affairs"
+  },
+  "tradeUnions": {
+    "total": 80,
+    "umbrellaBody": {
+      "name": "Kuwait Trade Union Federation (KTUF)",
+      "established": 1968,
+      "affiliatedUnions": 65,
+      "members": 55000
+    },
+    "note": "Workers in the private and oil sectors may form unions. Government workers and domestic workers are not permitted to form unions. Only one union federation is allowed by law.",
+    "restrictions": [
+      "Only Kuwaiti citizens may establish unions",
+      "Non-Kuwaitis may join unions but cannot vote or hold leadership positions",
+      "Government employees may not form unions",
+      "Domestic workers are excluded from union protections",
+      "Only one trade union federation is legally permitted"
+    ],
+    "source": "International Labour Organization (ILO), KTUF"
+  },
+  "humanRightsOrganizations": [
+    {
+      "name": "Kuwait Society for Human Rights",
+      "established": 2004,
+      "role": "Monitors and advocates for human rights in Kuwait"
+    },
+    {
+      "name": "Kuwait Association for the Care of Children in Hospitals",
+      "role": "Children's welfare and healthcare advocacy"
+    },
+    {
+      "name": "Kuwait Association for Learning Differences",
+      "role": "Advocacy and support for individuals with learning disabilities"
+    }
+  ],
+  "environmentalOrganizations": [
+    {
+      "name": "Kuwait Environment Protection Society (KEPS)",
+      "established": 1974,
+      "note": "Oldest environmental organization in Kuwait"
+    },
+    {
+      "name": "Green Line Environmental Group",
+      "role": "Environmental awareness and conservation"
+    },
+    {
+      "name": "Kuwait Diving Team",
+      "established": 1986,
+      "role": "Marine conservation, reef cleaning, and environmental awareness"
+    }
+  ]
+}
