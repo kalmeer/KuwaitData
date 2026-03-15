@@ -1,0 +1,272 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "Public Authority for Agricultural Affairs and Fish Resources (PAAAFR), FAO, U.S. Department of Agriculture (USDA), Kuwait CSB",
+  "overview": {
+    "agriculturalContributionToGDPPercent": 0.4,
+    "foodImportDependencyPercent": 92,
+    "arableLandPercent": 0.6,
+    "totalLandAreaKm2": 17818,
+    "agriculturalLandKm2": 1521,
+    "irrigatedLandKm2": 105,
+    "desertLandPercent": 90,
+    "waterScarcity": "Severe — virtually no freshwater resources; relies on desalination for over 90% of potable water",
+    "climateChallenge": "Arid desert climate with extreme summer temperatures (up to 54°C), minimal rainfall (~120mm/year), and frequent sandstorms",
+    "regulatoryBody": "Public Authority for Agricultural Affairs and Fish Resources (PAAAFR)"
+  },
+  "farms": {
+    "totalFarms": 2880,
+    "totalFarmAreaSqM": 141000000,
+    "totalFarmAreaKm2": 141,
+    "majorAgriculturalAreas": [
+      {
+        "name": "Al-Wafra",
+        "location": "Southern Kuwait (near Saudi border)",
+        "type": "Major agricultural zone",
+        "farms": 1250,
+        "mainProducts": ["Vegetables", "Fruits", "Dairy", "Poultry"],
+        "note": "Largest farming area in Kuwait; uses drip irrigation and greenhouse technology"
+      },
+      {
+        "name": "Al-Abdali",
+        "location": "Northern Kuwait (near Iraqi border)",
+        "type": "Major agricultural zone",
+        "farms": 1100,
+        "mainProducts": ["Vegetables", "Dates", "Fodder crops", "Livestock"],
+        "note": "Second largest farming area; historically important for date palm cultivation"
+      },
+      {
+        "name": "Al-Sulaibiya",
+        "location": "Central Kuwait",
+        "type": "Smaller agricultural zone",
+        "farms": 530,
+        "mainProducts": ["Vegetables", "Nursery plants", "Poultry"],
+        "note": "Treated wastewater reuse for irrigation; smallest of the three main areas"
+      }
+    ],
+    "farmOwnership": "Farms are allocated by the government to Kuwaiti citizens through PAAAFR",
+    "source": "PAAAFR"
+  },
+  "cropProduction": {
+    "totalCropProductionTonnes": 285000,
+    "year": 2024,
+    "openFieldPercent": 85,
+    "greenhousePercent": 15,
+    "majorCrops": [
+      { "crop": "Tomatoes", "annualProductionTonnes": 52000, "selfSufficiencyPercent": 45 },
+      { "crop": "Cucumbers", "annualProductionTonnes": 38000, "selfSufficiencyPercent": 42 },
+      { "crop": "Lettuce & Leafy Greens", "annualProductionTonnes": 22000, "selfSufficiencyPercent": 55 },
+      { "crop": "Eggplant", "annualProductionTonnes": 15000, "selfSufficiencyPercent": 38 },
+      { "crop": "Potatoes", "annualProductionTonnes": 8500, "selfSufficiencyPercent": 12 },
+      { "crop": "Dates", "annualProductionTonnes": 18000, "selfSufficiencyPercent": 70 },
+      { "crop": "Onions", "annualProductionTonnes": 7200, "selfSufficiencyPercent": 15 },
+      { "crop": "Peppers", "annualProductionTonnes": 9500, "selfSufficiencyPercent": 32 },
+      { "crop": "Melons & Watermelons", "annualProductionTonnes": 6800, "selfSufficiencyPercent": 20 },
+      { "crop": "Fodder (Alfalfa/Rhodes grass)", "annualProductionTonnes": 95000, "selfSufficiencyPercent": 25 }
+    ],
+    "vegetableSelfSufficiency": {
+      "overallPercent": 51,
+      "note": "Kuwait has achieved 51% self-sufficiency in fresh vegetables overall, its highest category"
+    },
+    "grainSelfSufficiency": {
+      "wheatPercent": 0.05,
+      "barleyPercent": 0.05,
+      "ricePercent": 0,
+      "note": "Less than 0.05% of staple grain demand is met by local production; virtually all grains are imported"
+    },
+    "source": "PAAAFR, FAO"
+  },
+  "greenhouses": {
+    "totalGreenhouses": 4200,
+    "coveredAreaHectares": 850,
+    "types": [
+      { "type": "Plastic tunnel greenhouses", "percent": 72 },
+      { "type": "Glass greenhouses", "percent": 12 },
+      { "type": "Shade net houses", "percent": 10 },
+      { "type": "Vertical/Hydroponic farms", "percent": 6 }
+    ],
+    "technology": [
+      "Drip irrigation",
+      "Hydroponics",
+      "Aeroponics",
+      "Climate-controlled greenhouses",
+      "Vertical farming systems",
+      "Solar-powered irrigation"
+    ],
+    "growthTrend": "Greenhouse farming has increased 35% since 2019, driven by food security concerns and government incentives",
+    "smartFarming": {
+      "verticalFarms": 12,
+      "hydroponicFacilities": 28,
+      "note": "Government and private sector investing in controlled-environment agriculture and smart farming technologies"
+    },
+    "source": "PAAAFR, USDA"
+  },
+  "livestock": {
+    "totalLivestockFarms": 480,
+    "animals": [
+      { "type": "Sheep", "count": 850000, "note": "Largest livestock category" },
+      { "type": "Goats", "count": 180000 },
+      { "type": "Cattle", "count": 32000 },
+      { "type": "Camels", "count": 22000, "note": "Culturally significant; camel racing is popular" },
+      { "type": "Poultry (chickens)", "count": 42000000, "note": "Large-scale commercial operations" },
+      { "type": "Horses", "count": 5500, "note": "Arabian horse breeding tradition" }
+    ],
+    "poultryProduction": {
+      "annualEggProductionBillion": 1.3,
+      "percentOfGCCEggProduction": 10.8,
+      "broilerProductionTonnes": 68000,
+      "selfSufficiencyEggsPercent": 45,
+      "selfSufficiencyPoultryMeatPercent": 38,
+      "note": "Kuwait is the second-largest egg producer in the GCC after Saudi Arabia"
+    },
+    "dairyProduction": {
+      "annualMilkProductionLitres": 65000000,
+      "selfSufficiencyPercent": 35,
+      "majorProducers": ["Kuwait Dairy Company", "Al-Wafra Dairy Farms"],
+      "note": "Most dairy products are imported"
+    },
+    "redMeatSelfSufficiencyPercent": 18,
+    "source": "PAAAFR, FAO, GCC Statistical Centre"
+  },
+  "fisheries": {
+    "totalFishCatchTonnes": 5200,
+    "artisanalFleetCatchTonnes": 3700,
+    "shrimpCatchTonnes": 2800,
+    "artisanalFleetPercentOfFinfishCatch": 90,
+    "artisanalFleetPercentOfShrimpCatch": 45,
+    "selfSufficiency": {
+      "fishPercent": 9,
+      "shrimpPercent": 19,
+      "note": "Historically, Kuwait's shrimp fishery (especially the Penaeus semisulcatus) was a major industry, but overfishing and environmental degradation have significantly reduced catches"
+    },
+    "fishingBoats": 1850,
+    "fishermenRegistered": 3200,
+    "majorSpecies": [
+      "Zubaidi (Silver pomfret) — most prized fish in Kuwaiti cuisine",
+      "Hamour (Orange-spotted grouper)",
+      "Sheim (Giant sea catfish)",
+      "Nuwaibi (Hilsa shad)",
+      "Suboor (Indian shad)",
+      "Shrimp (Penaeus semisulcatus)"
+    ],
+    "fishMarket": {
+      "name": "Sharq Fish Market (Souq Al-Samak)",
+      "location": "Sharq, Kuwait City",
+      "note": "Largest and most famous fish market in Kuwait; recently renovated"
+    },
+    "aquaculture": {
+      "facilityCount": 8,
+      "annualProductionTonnes": 350,
+      "status": "Emerging sector with government support for expansion",
+      "species": ["Seabream", "Seabass", "Tilapia", "Shrimp"]
+    },
+    "source": "PAAAFR, FAO Country Profile"
+  },
+  "foodImports": {
+    "totalFoodImportsBillionUSD": 5.8,
+    "foodImportsAsPercentOfTotalImports": 17.7,
+    "dependencyPercent": 92,
+    "year": 2024,
+    "topFoodImportCategories": [
+      { "category": "Cereals & Grains (wheat, rice, barley)", "percentOfFoodImports": 18 },
+      { "category": "Meat (beef, lamb, poultry)", "percentOfFoodImports": 16 },
+      { "category": "Dairy Products", "percentOfFoodImports": 12 },
+      { "category": "Fruits", "percentOfFoodImports": 11 },
+      { "category": "Vegetables", "percentOfFoodImports": 9 },
+      { "category": "Processed Foods", "percentOfFoodImports": 14 },
+      { "category": "Sugar & Confectionery", "percentOfFoodImports": 5 },
+      { "category": "Oils & Fats", "percentOfFoodImports": 6 },
+      { "category": "Fish & Seafood", "percentOfFoodImports": 5 },
+      { "category": "Other", "percentOfFoodImports": 4 }
+    ],
+    "topFoodImportSources": [
+      { "country": "Brazil", "note": "Beef, poultry, sugar" },
+      { "country": "Australia", "note": "Lamb, beef, dairy" },
+      { "country": "India", "note": "Rice, spices, vegetables" },
+      { "country": "United States", "note": "Grains, poultry, processed foods" },
+      { "country": "Saudi Arabia", "note": "Dairy, poultry, vegetables" },
+      { "country": "Netherlands", "note": "Dairy, processed foods" },
+      { "country": "New Zealand", "note": "Lamb, dairy" },
+      { "country": "Egypt", "note": "Fruits, vegetables" },
+      { "country": "Thailand", "note": "Rice, canned goods" },
+      { "country": "Turkey", "note": "Fruits, vegetables, grains" }
+    ],
+    "source": "CSB, USDA Foreign Agricultural Service"
+  },
+  "foodSecurity": {
+    "globalFoodSecurityIndex": {
+      "rank": 42,
+      "outOf": 113,
+      "score": 68.5,
+      "year": 2024,
+      "source": "Economist Impact, Global Food Security Index"
+    },
+    "selfSufficiencyByCategory": [
+      { "category": "Fresh Vegetables", "percent": 51 },
+      { "category": "Eggs", "percent": 45 },
+      { "category": "Poultry Meat", "percent": 38 },
+      { "category": "Dairy", "percent": 35 },
+      { "category": "Fruits", "percent": 8 },
+      { "category": "Red Meat", "percent": 18 },
+      { "category": "Fish & Seafood", "percent": 12 },
+      { "category": "Cereals & Grains", "percent": 0.05 }
+    ],
+    "strategicReserves": {
+      "grainReserveMonths": 6,
+      "note": "Kuwait maintains strategic food reserves managed by the Kuwait Flour Mills and Bakeries Company"
+    },
+    "challenges": [
+      "Extreme water scarcity — virtually no freshwater; dependent on desalination",
+      "Only 0.6% of land is arable",
+      "Extreme summer temperatures (50°C+) limit growing seasons",
+      "High soil salinity and sandy terrain",
+      "Limited agricultural workforce",
+      "High vulnerability to global supply chain disruptions"
+    ],
+    "governmentInitiatives": [
+      {
+        "name": "Kuwait Vision 2035 Food Security Strategy",
+        "description": "National plan to increase food self-sufficiency through technology adoption and greenhouse expansion"
+      },
+      {
+        "name": "PAAAFR Farm Allocation Program",
+        "description": "Government allocates farmland and provides subsidies for water, seeds, fertilizers, and equipment to Kuwaiti farmers"
+      },
+      {
+        "name": "Smart Farming Initiative",
+        "description": "Investment in hydroponic, aeroponic, and vertical farming technologies"
+      },
+      {
+        "name": "Overseas Agricultural Investments",
+        "description": "Kuwait has invested in agricultural land in Sudan, Philippines, Cambodia, and other countries to secure food supply"
+      },
+      {
+        "name": "Treated Wastewater Reuse Program",
+        "description": "Expansion of treated wastewater for agricultural irrigation to reduce desalination dependency"
+      }
+    ],
+    "source": "PAAAFR, Kuwait Food and Nutrition Administration"
+  },
+  "waterForAgriculture": {
+    "totalWaterConsumptionForAgriculturePercent": 54,
+    "primarySources": [
+      { "source": "Brackish groundwater", "percent": 60, "note": "Pumped from underground aquifers; limited and declining" },
+      { "source": "Treated wastewater", "percent": 25, "note": "Increasingly used for irrigation at Sulaibiya treatment plant" },
+      { "source": "Desalinated water", "percent": 12, "note": "Expensive; used sparingly for agriculture" },
+      { "source": "Collected rainwater", "percent": 3, "note": "Minimal due to low rainfall" }
+    ],
+    "irrigationMethods": [
+      { "method": "Drip irrigation", "adoptionPercent": 62, "note": "Most water-efficient; increasingly mandated" },
+      { "method": "Sprinkler irrigation", "adoptionPercent": 22 },
+      { "method": "Flood irrigation", "adoptionPercent": 16, "note": "Traditional method; declining due to water waste" }
+    ],
+    "source": "PAAAFR, Ministry of Electricity, Water and Renewable Energy"
+  },
+  "dateProduction": {
+    "annualProductionTonnes": 18000,
+    "palmTreeCount": 350000,
+    "mainVarieties": ["Khalas", "Barhi", "Hilali", "Sukary", "Khanaizy"],
+    "primaryGrowingArea": "Al-Abdali",
+    "note": "Date palms are culturally significant and one of the few crops that thrive in Kuwait's climate. Al-Abdali is known as the date capital of Kuwait.",
+    "source": "PAAAFR"
+  }
+}

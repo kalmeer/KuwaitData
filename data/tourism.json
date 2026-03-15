@@ -1,0 +1,585 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "Kuwait Tourism Authority, Central Statistical Bureau (CSB), World Bank, UN Tourism, Statista, Oxford Business Group",
+  "overview": {
+    "en": "Kuwait's tourism sector is growing steadily, driven by regional business travel, shopping tourism, and cultural attractions. While not as tourism-focused as Dubai or Saudi Arabia, Kuwait is investing in major entertainment and cultural projects under Vision 2035 to diversify its economy.",
+    "ar": "ينمو قطاع السياحة الكويتي بشكل مطرد، مدفوعاً بسياحة الأعمال الإقليمية والتسوق والمعالم الثقافية. تستثمر الكويت في مشاريع ترفيهية وثقافية كبرى ضمن رؤية 2035 لتنويع اقتصادها."
+  },
+  "touristArrivals": {
+    "byYear": [
+      { "year": 2019, "arrivals": 8800000, "note": "Pre-pandemic peak" },
+      { "year": 2020, "arrivals": 2100000, "note": "COVID-19 impact" },
+      { "year": 2021, "arrivals": 3400000, "note": "Partial recovery" },
+      { "year": 2022, "arrivals": 6500000, "note": "Strong recovery" },
+      { "year": 2023, "arrivals": 9800000, "note": "Exceeded pre-pandemic levels" },
+      { "year": 2024, "arrivals": 10300000, "note": "Estimated, continued growth" }
+    ],
+    "projections": {
+      "2025": 10800000,
+      "2026": 11200000,
+      "2028": 11800000,
+      "averageAnnualGrowthPercent": 2.9
+    },
+    "byCountryOfOrigin2024": [
+      { "country": "Saudi Arabia", "countryAr": "المملكة العربية السعودية", "sharePercent": 22.5 },
+      { "country": "India", "countryAr": "الهند", "sharePercent": 14.8 },
+      { "country": "Egypt", "countryAr": "مصر", "sharePercent": 11.2 },
+      { "country": "Iran", "countryAr": "إيران", "sharePercent": 6.8 },
+      { "country": "Philippines", "countryAr": "الفلبين", "sharePercent": 5.5 },
+      { "country": "Pakistan", "countryAr": "باكستان", "sharePercent": 5.2 },
+      { "country": "Iraq", "countryAr": "العراق", "sharePercent": 4.8 },
+      { "country": "UAE", "countryAr": "الإمارات", "sharePercent": 4.1 },
+      { "country": "Bangladesh", "countryAr": "بنغلاديش", "sharePercent": 3.8 },
+      { "country": "Syria", "countryAr": "سوريا", "sharePercent": 3.2 },
+      { "country": "Other", "countryAr": "أخرى", "sharePercent": 18.1 }
+    ],
+    "note": "Arrivals include business travelers, tourists, and visiting workers. A significant portion is business and transit travel.",
+    "source": "World Bank, CEIC Data, Trading Economics"
+  },
+  "tourismRevenue": {
+    "totalBillionUSD": 19.2,
+    "year": 2024,
+    "projected2028BillionUSD": 21.4,
+    "averageAnnualGrowthPercent": 2.8,
+    "averageSpendPerVisitorUSD": 1864,
+    "source": "Statista, WTTC"
+  },
+  "hotels": {
+    "totalProperties": 136,
+    "totalRooms": 13593,
+    "totalSaleableRoomNightsPerYear": 4960000,
+    "occupancyRate2024Percent": 48,
+    "occupancyRate2023Percent": 30,
+    "projectedOccupancy2026Percent": 58,
+    "averageDailyRateUSD": 185,
+    "revParUSD": 89,
+    "starDistribution": {
+      "fiveStar": 24,
+      "fourStar": 35,
+      "threeStar": 42,
+      "twoStarAndBelow": 35
+    },
+    "majorHotels": [
+      {
+        "name": "Four Seasons Hotel Kuwait at Burj Alshaya",
+        "nameAr": "فندق فور سيزونز الكويت في برج الشايع",
+        "rooms": 284,
+        "stars": 5,
+        "location": "Kuwait City",
+        "category": "Ultra-luxury"
+      },
+      {
+        "name": "JW Marriott Kuwait City",
+        "nameAr": "جي دبليو ماريوت مدينة الكويت",
+        "rooms": 316,
+        "stars": 5,
+        "location": "Kuwait City"
+      },
+      {
+        "name": "Hilton Kuwait Resort",
+        "nameAr": "منتجع هيلتون الكويت",
+        "rooms": 350,
+        "stars": 5,
+        "location": "Mangaf"
+      },
+      {
+        "name": "Hilton Garden Inn Kuwait",
+        "nameAr": "هيلتون جاردن إن الكويت",
+        "rooms": 240,
+        "stars": 4,
+        "location": "Salmiya"
+      },
+      {
+        "name": "Waldorf Astoria Kuwait",
+        "nameAr": "والدورف أستوريا الكويت",
+        "rooms": 200,
+        "stars": 5,
+        "location": "Kuwait City",
+        "category": "Ultra-luxury"
+      },
+      {
+        "name": "Sheraton Kuwait Hotel",
+        "nameAr": "فندق شيراتون الكويت",
+        "rooms": 312,
+        "stars": 5,
+        "location": "Kuwait City",
+        "note": "One of the oldest five-star hotels in Kuwait"
+      },
+      {
+        "name": "Radisson Blu Hotel, Kuwait",
+        "nameAr": "فندق راديسون بلو الكويت",
+        "rooms": 189,
+        "stars": 5,
+        "location": "Kuwait City"
+      },
+      {
+        "name": "Millennium Hotel & Convention Centre Kuwait",
+        "nameAr": "فندق ميلينيوم ومركز المؤتمرات الكويت",
+        "rooms": 295,
+        "stars": 5,
+        "location": "Salmiya"
+      },
+      {
+        "name": "Crowne Plaza Kuwait Al Thuraya City",
+        "nameAr": "كراون بلازا الكويت مدينة الثريا",
+        "rooms": 290,
+        "stars": 5,
+        "location": "Farwaniya"
+      },
+      {
+        "name": "Holiday Inn Kuwait Al Thuraya City",
+        "nameAr": "هوليداي إن الكويت مدينة الثريا",
+        "rooms": 360,
+        "stars": 4,
+        "location": "Farwaniya"
+      },
+      {
+        "name": "Le Méridien Kuwait",
+        "nameAr": "لو ميريديان الكويت",
+        "rooms": 180,
+        "stars": 5,
+        "location": "Bneid Al-Gar"
+      },
+      {
+        "name": "Grand Hyatt Kuwait",
+        "nameAr": "جراند حياة الكويت",
+        "rooms": 302,
+        "stars": 5,
+        "location": "Kuwait City",
+        "note": "Located in the landmark 360 Mall complex"
+      },
+      {
+        "name": "Jumeirah Messilah Beach Hotel & Spa",
+        "nameAr": "فندق ومنتجع جميرا شاطئ المسيلة",
+        "rooms": 316,
+        "stars": 5,
+        "location": "Messilah",
+        "category": "Beachfront resort"
+      },
+      {
+        "name": "Symphony Style Hotel Kuwait",
+        "nameAr": "فندق سيمفوني ستايل الكويت",
+        "rooms": 222,
+        "stars": 5,
+        "location": "Salmiya"
+      },
+      {
+        "name": "Costa Del Sol Hotel",
+        "nameAr": "فندق كوستا ديل سول",
+        "rooms": 165,
+        "stars": 4,
+        "location": "Salmiya"
+      }
+    ],
+    "chainPresence": [
+      { "chain": "Hilton (all brands)", "rooms": 1045 },
+      { "chain": "IHG (Crowne Plaza, Holiday Inn)", "rooms": 926 },
+      { "chain": "Marriott (JW Marriott, Courtyard, Sheraton)", "rooms": 750 },
+      { "chain": "Four Seasons", "rooms": 284 },
+      { "chain": "Hyatt (Grand Hyatt)", "rooms": 302 },
+      { "chain": "Jumeirah", "rooms": 316 },
+      { "chain": "Radisson", "rooms": 189 },
+      { "chain": "Accor", "rooms": 280 }
+    ],
+    "source": "STR Global, Ali Bahbahani Consulting, Ken Research"
+  },
+  "touristAttractions": {
+    "landmarks": [
+      {
+        "name": "Kuwait Towers",
+        "nameAr": "أبراج الكويت",
+        "type": "Landmark",
+        "description": "Kuwait's most iconic landmark, built in 1979. Three towers with the main tower at 187m featuring a revolving observation sphere and restaurants.",
+        "descriptionAr": "أبرز معلم في الكويت، بُنيت عام 1979. ثلاثة أبراج يبلغ ارتفاع البرج الرئيسي 187 متراً ويضم كرة مراقبة دوارة ومطاعم.",
+        "location": "Dasman, Capital",
+        "yearBuilt": 1979,
+        "unescoTentativeList": true
+      },
+      {
+        "name": "Liberation Tower",
+        "nameAr": "برج التحرير",
+        "type": "Landmark / Telecom Tower",
+        "description": "Second tallest structure in Kuwait at 372m. Built to commemorate liberation from Iraqi occupation in 1991.",
+        "location": "Kuwait City, Capital",
+        "heightMeters": 372,
+        "yearBuilt": 1993
+      },
+      {
+        "name": "Al Hamra Tower",
+        "nameAr": "برج الحمراء",
+        "type": "Skyscraper",
+        "description": "Tallest sculpted skyscraper in the world at 414m. Features luxury offices, retail, and a fine dining restaurant on the top floor.",
+        "location": "Kuwait City, Capital",
+        "heightMeters": 414,
+        "yearCompleted": 2011
+      },
+      {
+        "name": "Grand Mosque of Kuwait",
+        "nameAr": "المسجد الكبير",
+        "type": "Religious / Cultural",
+        "description": "The largest mosque in Kuwait, 8th largest in the world. Built in 1986 over 45,000 sqm. Offers free guided tours to visitors.",
+        "descriptionAr": "أكبر مسجد في الكويت وثامن أكبر مسجد في العالم. بُني عام 1986 على مساحة 45,000 متر مربع.",
+        "location": "Kuwait City, Capital",
+        "areaSqm": 45000,
+        "capacity": 10000,
+        "yearBuilt": 1986,
+        "freeGuidedTours": true
+      },
+      {
+        "name": "Souq Al-Mubarakiya",
+        "nameAr": "سوق المباركية",
+        "type": "Heritage / Shopping",
+        "description": "Kuwait's oldest traditional market dating back over 200 years. Famous for spices, perfumes, textiles, gold, and traditional Kuwaiti food stalls.",
+        "location": "Kuwait City, Capital"
+      }
+    ],
+    "museums": [
+      {
+        "name": "Kuwait National Museum",
+        "nameAr": "متحف الكويت الوطني",
+        "type": "National Museum",
+        "description": "Established in 1983, renovated in 2018. Houses artifacts, artwork, and historical documents narrating Kuwait's history from ancient times to the present. Includes a planetarium.",
+        "location": "Kuwait City, Capital",
+        "yearEstablished": 1983
+      },
+      {
+        "name": "Tareq Rajab Museum",
+        "nameAr": "متحف طارق رجب",
+        "type": "Private Museum",
+        "description": "Houses the personal collection of Tareq Rajab, Kuwait's first Minister of Antiquities. Features Islamic arts, ceramics, jewelry, manuscripts, costumes, and musical instruments.",
+        "location": "Jabriya, Hawalli"
+      },
+      {
+        "name": "Tareq Rajab Museum of Islamic Calligraphy",
+        "nameAr": "متحف طارق رجب للخط العربي",
+        "type": "Private Museum",
+        "description": "Dedicated to Islamic calligraphy with a rare collection of manuscripts and calligraphic art.",
+        "location": "Kuwait City, Capital"
+      },
+      {
+        "name": "The Scientific Center",
+        "nameAr": "المركز العلمي",
+        "type": "Science Center / Aquarium",
+        "description": "Features a large aquarium, discovery center, and IMAX theater. One of the largest aquariums in the Middle East with over 100 species.",
+        "location": "Salmiya, Hawalli"
+      },
+      {
+        "name": "Bait Al-Othman Museum",
+        "nameAr": "بيت العثمان",
+        "type": "Heritage Museum",
+        "description": "Showcases Kuwaiti heritage and traditional life through period rooms and artifacts.",
+        "location": "Hawalli"
+      },
+      {
+        "name": "Kuwait House of National Works Museum",
+        "nameAr": "بيت الأعمال الوطنية",
+        "type": "Historical Museum",
+        "description": "Documents Kuwait's resistance and liberation during the 1990 Iraqi invasion.",
+        "location": "Kuwait City, Capital"
+      },
+      {
+        "name": "Al Qurain Martyrs Museum",
+        "nameAr": "متحف شهداء القرين",
+        "type": "Historical Museum",
+        "description": "Preserved house where a group of Kuwaiti resistance fighters made their last stand during the 1990 Iraqi invasion.",
+        "location": "Qurain, Mubarak Al-Kabeer"
+      },
+      {
+        "name": "Sheikh Abdullah Al-Salem Cultural Centre",
+        "nameAr": "مركز الشيخ عبدالله السالم الثقافي",
+        "type": "Cultural Complex",
+        "description": "One of the largest museum complexes in the world. Opened in 2018 with six museums covering natural history, science, space, Arabic Islamic science, fine arts, and transport.",
+        "location": "Sharq, Capital",
+        "yearOpened": 2018,
+        "areaSqm": 130000,
+        "numberOfMuseums": 6
+      },
+      {
+        "name": "Mirror House (Beit Al-Miraya)",
+        "nameAr": "بيت المرايا",
+        "type": "Art Installation / Museum",
+        "description": "A unique private home entirely decorated with mirrors, mosaics, and artwork by Italian-Kuwaiti artist Lidia Al-Qattan.",
+        "location": "Qadsiya, Capital"
+      }
+    ],
+    "parks": [
+      {
+        "name": "Al Shaheed Park",
+        "nameAr": "حديقة الشهيد",
+        "type": "Urban Park / Cultural",
+        "description": "Kuwait's largest urban park spanning 200,000 sqm. Features two museums (Habitat and Al Shaheed museums), botanical gardens, a lake, walking paths, and amphitheater.",
+        "location": "Kuwait City, Capital",
+        "areaSqm": 200000
+      },
+      {
+        "name": "Green Island (Al-Jazeera Al-Khadra)",
+        "nameAr": "الجزيرة الخضراء",
+        "type": "Artificial Island / Park",
+        "description": "Kuwait's first artificial island, connected by a walkway to the mainland. Features a castle, amphitheater, swimming pool, and restaurants.",
+        "location": "Kuwait City waterfront, Capital"
+      },
+      {
+        "name": "Al Kout Beach & Waterfront",
+        "nameAr": "ساحل الكوت",
+        "type": "Waterfront / Entertainment",
+        "description": "Popular seaside promenade in Fahaheel with the Al Kout Mall, restaurants, marina, and family entertainment areas.",
+        "location": "Fahaheel, Ahmadi"
+      },
+      {
+        "name": "Failaka Island",
+        "nameAr": "جزيرة فيلكا",
+        "type": "Island / Archaeological Site",
+        "description": "Historic island with Greek archaeological ruins dating to Alexander the Great's era. Being developed as a cultural tourism destination.",
+        "location": "20 km off Kuwait City coast"
+      },
+      {
+        "name": "Kubbar Island",
+        "nameAr": "جزيرة كبر",
+        "type": "Island / Nature",
+        "description": "Uninhabited island popular for diving, snorkeling, and day trips.",
+        "location": "30 km off southern coast"
+      }
+    ],
+    "entertainment": [
+      {
+        "name": "The Avenues Mall",
+        "nameAr": "مجمع الأفنيوز",
+        "type": "Shopping / Entertainment",
+        "description": "Largest mall in Kuwait and one of the largest in the Middle East with over 1,200 stores, restaurants, cinema, and entertainment zones.",
+        "location": "Rai, Farwaniya",
+        "stores": 1200
+      },
+      {
+        "name": "Marina Mall & Marina Crescent",
+        "nameAr": "مجمع المارينا وممشى المارينا",
+        "type": "Shopping / Waterfront",
+        "description": "Waterfront mall and popular walking promenade with restaurants, cafes, and sea views.",
+        "location": "Salmiya, Hawalli"
+      },
+      {
+        "name": "360 Mall",
+        "nameAr": "مجمع 360",
+        "type": "Luxury Shopping",
+        "description": "Premium luxury mall with high-end international brands.",
+        "location": "Zahra, Hawalli"
+      },
+      {
+        "name": "Kuwait Magic Mall & Aqua Park",
+        "nameAr": "حديقة الكويت المائية",
+        "type": "Water Park / Entertainment",
+        "description": "Largest water park in Kuwait with slides, wave pools, and family entertainment.",
+        "location": "Doha, Capital area"
+      },
+      {
+        "name": "Sky Zone Kuwait",
+        "nameAr": "سكاي زون الكويت",
+        "type": "Indoor Entertainment",
+        "description": "Indoor trampoline park and adventure zone.",
+        "location": "Shuwaikh, Capital"
+      },
+      {
+        "name": "KidZania Kuwait",
+        "nameAr": "كيدزانيا الكويت",
+        "type": "Children's Entertainment",
+        "description": "Interactive children's city where kids roleplay adult professions.",
+        "location": "The Avenues Mall, Farwaniya"
+      },
+      {
+        "name": "Infunity Bowling & Arcade",
+        "nameAr": "إنفنيتي بولينغ",
+        "type": "Family Entertainment",
+        "description": "Bowling, arcade games, and dining center.",
+        "location": "Multiple locations"
+      }
+    ]
+  },
+  "visaTypes": {
+    "overview": {
+      "en": "Kuwait offers several visa types through its e-Visa platform. GCC nationals can enter freely. E-Visas are available to citizens of 53 countries. As of August 2025, all foreign residents of GCC countries can get a tourist visa on arrival.",
+      "ar": "تقدم الكويت عدة أنواع من التأشيرات عبر منصة التأشيرة الإلكترونية. يمكن لمواطني دول مجلس التعاون الخليجي الدخول بحرية. التأشيرة الإلكترونية متاحة لمواطني 53 دولة."
+    },
+    "types": [
+      {
+        "type": "Tourist Visa (e-Visa)",
+        "typeAr": "تأشيرة سياحية (إلكترونية)",
+        "validity": "90 days from issue",
+        "maxStay": "30 days per visit",
+        "feeKWD": 3,
+        "feeUSD": 10,
+        "eligibleCountries": 53,
+        "requirements": ["Valid passport (6 months)", "Passport photo", "Return ticket", "Hotel booking or host address"]
+      },
+      {
+        "type": "Visa on Arrival (GCC Residents)",
+        "typeAr": "تأشيرة عند الوصول (مقيمي دول الخليج)",
+        "validity": "30 days",
+        "maxStay": "30 days",
+        "feeKWD": 3,
+        "note": "Available to all foreign residents of GCC countries since August 2025"
+      },
+      {
+        "type": "Simplified e-Visa (US/Schengen/UK visa holders)",
+        "typeAr": "تأشيرة إلكترونية مبسطة",
+        "validity": "90 days",
+        "maxStay": "30 days",
+        "note": "Nationals of most countries holding valid visa/residence from US, Schengen, or UK are eligible"
+      },
+      {
+        "type": "Family Visit Visa",
+        "typeAr": "تأشيرة زيارة عائلية",
+        "validity": "30 days",
+        "maxStay": "30 days",
+        "note": "Must be sponsored by a resident of Kuwait"
+      },
+      {
+        "type": "Business Visa",
+        "typeAr": "تأشيرة تجارية",
+        "validity": "30 days",
+        "maxStay": "30 days",
+        "requirements": ["Company invitation letter", "Valid passport", "Business registration documents"]
+      },
+      {
+        "type": "Transit Visa",
+        "typeAr": "تأشيرة عبور",
+        "validity": "7 days",
+        "maxStay": "7 days",
+        "note": "For travelers transiting through Kuwait exceeding 24 hours"
+      },
+      {
+        "type": "Work/Employment Visa",
+        "typeAr": "تأشيرة عمل",
+        "validity": "Per employment contract",
+        "requirements": ["Job offer from Kuwaiti employer", "Medical certificate", "Police clearance", "Educational certificates"]
+      }
+    ],
+    "gccCitizensVisaFree": true,
+    "eVisaPortal": "https://kuwaitvisa.moi.gov.kw",
+    "generalRequirements": "All visitors except GCC citizens must hold a passport valid for minimum 6 months",
+    "source": "Ministry of Interior, Kuwait e-Visa Portal"
+  },
+  "tourismDevelopmentPlans": {
+    "kuwaitVision2035": {
+      "name": "New Kuwait (Kuwait Vision 2035)",
+      "nameAr": "كويت جديدة (رؤية الكويت 2035)",
+      "tourismGoals": [
+        "Transform Kuwait into a regional financial, commercial, and cultural hub",
+        "Develop entertainment and leisure sectors to diversify economy",
+        "Attract 15 million visitors annually by 2035",
+        "Increase tourism contribution to GDP",
+        "Develop Failaka Island as a cultural and tourism destination",
+        "Build world-class entertainment infrastructure"
+      ]
+    },
+    "majorProjects": [
+      {
+        "name": "Kuwait Entertainment City",
+        "nameAr": "مدينة الكويت الترفيهية",
+        "estimatedCostMillionKWD": 200,
+        "estimatedCostMillionUSD": 652,
+        "areaSqm": 2750000,
+        "status": "Under development",
+        "projectedAnnualVisitors": 900000,
+        "features": [
+          "Outdoor theme parks",
+          "Indoor theme parks",
+          "Indoor snow park",
+          "Water parks",
+          "Aquarium and dolphinarium",
+          "Museum and planetarium",
+          "High street retail mall",
+          "Luxury district",
+          "Icon hotel",
+          "Sports and international festival areas"
+        ],
+        "managedBy": "Kuwait Investment Authority (KIA)",
+        "note": "One of the largest entertainment projects in the GCC region, targeting Gulf tourism rivals."
+      },
+      {
+        "name": "Failaka Island Development",
+        "nameAr": "تطوير جزيرة فيلكا",
+        "status": "In planning / early development",
+        "description": "Plans to develop Failaka Island into a cultural and eco-tourism destination with archaeological preservation, resorts, and maritime activities."
+      },
+      {
+        "name": "Silk City (Madinat Al-Hareer)",
+        "nameAr": "مدينة الحرير",
+        "status": "In planning",
+        "estimatedCostBillionUSD": 132,
+        "description": "Mega project in northern Kuwait (Subiya) with residential, commercial, leisure, and tourism components. Would include the 1,001m Burj Mubarak tower."
+      },
+      {
+        "name": "Mubarak Al-Kabeer Port",
+        "nameAr": "ميناء مبارك الكبير",
+        "status": "Under construction",
+        "description": "Major port on Boubyan Island that will include potential cruise terminal facilities."
+      },
+      {
+        "name": "Sheikh Jaber Al-Ahmad Causeway",
+        "nameAr": "جسر جابر الأحمد",
+        "status": "Completed 2019",
+        "description": "36km bridge connecting Kuwait City to Subiya, the longest bridge in the Middle East. Facilitates access to northern development areas.",
+        "lengthKm": 36
+      }
+    ],
+    "source": "Kuwait Vision 2035, AGBI, Times Kuwait"
+  },
+  "bestTimeToVisit": {
+    "en": "November to March (cooler months with temperatures between 8-25 C). Summers (June-September) are extremely hot with temperatures exceeding 50 C.",
+    "ar": "من نوفمبر إلى مارس (الأشهر المعتدلة بدرجات حرارة بين 8-25 درجة مئوية). الصيف حار جداً وتتجاوز درجات الحرارة 50 درجة.",
+    "peakSeason": "November - March",
+    "avgWinterTempC": "8-25",
+    "avgSummerTempC": "35-52"
+  },
+  "transportForTourists": {
+    "mainAirport": {
+      "name": "Kuwait International Airport (KWI)",
+      "nameAr": "مطار الكويت الدولي",
+      "terminals": 4,
+      "note": "New Terminal 2 (T2) opened in 2022. Terminal 4 (Sheikh Saad) operational.",
+      "airlines": 45,
+      "annualPassengers2024": 16500000,
+      "newTerminalProject": "New Terminal under development to expand capacity"
+    },
+    "localTransport": [
+      "KPTC public buses",
+      "CityBus service",
+      "Taxis (metered and ride-hailing)",
+      "Ride-hailing apps (Careem, Uber)",
+      "Car rental widely available",
+      "Kuwait Metro (planned)"
+    ]
+  },
+  "annualEvents": [
+    {
+      "name": "Hala February Festival",
+      "nameAr": "مهرجان هلا فبراير",
+      "month": "February",
+      "description": "Kuwait's largest annual shopping and entertainment festival featuring fireworks, concerts, sales, and cultural events.",
+      "descriptionAr": "أكبر مهرجان تسوق وترفيه سنوي في الكويت يتضمن ألعاب نارية وحفلات وعروض وفعاليات ثقافية."
+    },
+    {
+      "name": "Kuwait National Day & Liberation Day",
+      "nameAr": "العيد الوطني وعيد التحرير",
+      "month": "February 25-26",
+      "description": "Two-day national celebration with fireworks, parades, and festivities."
+    },
+    {
+      "name": "Kuwait International Book Fair",
+      "nameAr": "معرض الكويت الدولي للكتاب",
+      "month": "November",
+      "description": "One of the largest book fairs in the Arab world."
+    },
+    {
+      "name": "Qurain Cultural Festival",
+      "nameAr": "مهرجان القرين الثقافي",
+      "month": "January",
+      "description": "Major cultural festival featuring theater, music, art exhibitions, and literary events."
+    },
+    {
+      "name": "Kuwait Yacht Show",
+      "nameAr": "معرض الكويت لليخوت",
+      "month": "March-April",
+      "description": "Annual yacht and marine show at Marina Crescent."
+    }
+  ]
+}

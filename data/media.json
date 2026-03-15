@@ -1,0 +1,417 @@
+{
+  "lastUpdated": "2025-06-30",
+  "source": "Ministry of Information, Reporters Without Borders (RSF), DataReportal Digital 2025, Kuwait Journalists Association",
+  "overview": {
+    "pressFreedomStatus": "Partly Free",
+    "note": "Kuwait has the freest press in the Gulf region and is the only Gulf country classified as 'Partly Free'. Media is diverse and largely privately owned, though legal restrictions exist on criticizing the Emir, ruling family, Islam, and allied nations.",
+    "regulatoryBody": "Ministry of Information",
+    "pressLaw": "Press and Publication Law No. 3 of 2006 (amended 2020)"
+  },
+  "pressFreedomIndex": {
+    "rsf2025": {
+      "rank": 128,
+      "outOf": 180,
+      "score": 44.06,
+      "indicators": {
+        "political": { "rank": 135, "score": 33.04 },
+        "economic": { "rank": 148, "score": 31.50 },
+        "legislative": { "rank": 139, "score": 43.50 },
+        "social": { "rank": 167, "score": 29.08 },
+        "security": { "rank": 76, "score": 83.18 }
+      },
+      "source": "Reporters Without Borders (RSF) 2025"
+    },
+    "rsf2024": {
+      "rank": 131,
+      "outOf": 180,
+      "score": 44.66
+    },
+    "freedomHouse2024": {
+      "pressStatus": "Partly Free",
+      "note": "Only Gulf state with this classification; others ranked 'Not Free'"
+    }
+  },
+  "newspapers": {
+    "totalNewspapers": 20,
+    "arabicLanguage": 14,
+    "englishLanguage": 2,
+    "otherLanguages": 4,
+    "ownership": "All privately owned",
+    "majorArabicNewspapers": [
+      {
+        "name": "Al-Qabas",
+        "arabicName": "القبس",
+        "founded": 1972,
+        "type": "Daily",
+        "language": "Arabic",
+        "circulation": 85000,
+        "note": "One of the most widely read and influential Arabic dailies",
+        "website": "alqabas.com"
+      },
+      {
+        "name": "Al-Rai",
+        "arabicName": "الرأي",
+        "founded": 1961,
+        "type": "Daily",
+        "language": "Arabic",
+        "circulation": 75000,
+        "note": "Oldest existing newspaper in Kuwait",
+        "website": "alraimedia.com"
+      },
+      {
+        "name": "Al-Anba",
+        "arabicName": "الأنباء",
+        "founded": 1976,
+        "type": "Daily",
+        "language": "Arabic",
+        "circulation": 62000,
+        "website": "alanba.com.kw"
+      },
+      {
+        "name": "Al-Jarida",
+        "arabicName": "الجريدة",
+        "founded": 2007,
+        "type": "Daily",
+        "language": "Arabic",
+        "circulation": 55000,
+        "website": "aljarida.com"
+      },
+      {
+        "name": "Al-Seyassah",
+        "arabicName": "السياسة",
+        "founded": 1965,
+        "type": "Daily",
+        "language": "Arabic",
+        "circulation": 42000,
+        "website": "al-seyassah.com"
+      },
+      {
+        "name": "Al-Watan",
+        "arabicName": "الوطن",
+        "founded": 1962,
+        "type": "Daily",
+        "language": "Arabic",
+        "circulation": 38000
+      }
+    ],
+    "majorEnglishNewspapers": [
+      {
+        "name": "Kuwait Times",
+        "founded": 1961,
+        "type": "Daily",
+        "language": "English",
+        "circulation": 28000,
+        "note": "Oldest English-language daily in the Gulf region",
+        "website": "kuwaittimes.com"
+      },
+      {
+        "name": "Arab Times",
+        "founded": 1977,
+        "type": "Daily",
+        "language": "English",
+        "circulation": 35000,
+        "note": "Most widely circulated English daily in Kuwait",
+        "website": "arabtimesonline.com"
+      }
+    ],
+    "onlineNewsPortals": [
+      { "name": "Times Kuwait", "language": "English", "website": "timeskuwait.com" },
+      { "name": "KUNA (Kuwait News Agency)", "language": "Arabic/English", "website": "kuna.net.kw", "type": "State news agency" },
+      { "name": "Al-Watan Online", "language": "Arabic" },
+      { "name": "Kuwait Local", "language": "English" }
+    ],
+    "newsAgency": {
+      "name": "Kuwait News Agency (KUNA)",
+      "arabicName": "وكالة الأنباء الكويتية",
+      "established": 1976,
+      "type": "State-owned",
+      "languages": ["Arabic", "English", "French", "Spanish"],
+      "note": "Official state news agency; one of the oldest in the Gulf"
+    }
+  },
+  "television": {
+    "totalChannels": 28,
+    "governmentOwned": 9,
+    "privatelyOwned": 21,
+    "freeToAirSatellite": 28,
+    "stateTelevision": {
+      "name": "Kuwait Television (KTV)",
+      "arabicName": "تلفزيون الكويت",
+      "established": 1961,
+      "operator": "Ministry of Information",
+      "channels": [
+        {
+          "name": "KTV1",
+          "language": "Arabic",
+          "launched": 1961,
+          "type": "General entertainment, cultural, religious, and state events",
+          "note": "Main state channel; 24-hour broadcasting since 1992"
+        },
+        {
+          "name": "KTV2",
+          "language": "English",
+          "launched": 1978,
+          "type": "English-language programming",
+          "note": "Only state-run English-language channel"
+        },
+        {
+          "name": "KTV Sport",
+          "language": "Arabic",
+          "launched": 1993,
+          "type": "Sports programming",
+          "note": "Switched to satellite transmission in 2002"
+        },
+        {
+          "name": "KTV Sports Plus",
+          "language": "Arabic",
+          "type": "Additional sports coverage"
+        },
+        {
+          "name": "Al Araby",
+          "language": "Arabic",
+          "launched": 2009,
+          "type": "Literary, cultural, scientific, and artistic programming"
+        },
+        {
+          "name": "Ithra' (Ethra')",
+          "language": "Arabic",
+          "type": "Religious programming dedicated to Islamic education"
+        },
+        {
+          "name": "Al-Akhbar",
+          "language": "Arabic",
+          "type": "24-hour news channel",
+          "note": "State-run international news coverage"
+        },
+        {
+          "name": "Al-Qurain",
+          "language": "Arabic",
+          "type": "Cultural and heritage programming"
+        },
+        {
+          "name": "Al-Majlis",
+          "language": "Arabic",
+          "type": "Parliamentary and government affairs"
+        }
+      ],
+      "streamingPlatform": {
+        "name": "51 Kuwait",
+        "launched": "May 2024",
+        "note": "Named to commemorate the first radio broadcast from Kuwait in May 1951; offers all KTV shows and live channel access"
+      }
+    },
+    "majorPrivateChannels": [
+      { "name": "Al-Rai TV", "type": "General entertainment" },
+      { "name": "Funoon TV", "type": "Drama and entertainment" },
+      { "name": "Al-Watan TV", "type": "News and current affairs" },
+      { "name": "Scope TV", "type": "Youth entertainment" },
+      { "name": "Al-Adala TV", "type": "News and political discussion" },
+      { "name": "Marina TV", "type": "General entertainment" },
+      { "name": "Al-Shahed TV", "type": "Entertainment and drama" }
+    ]
+  },
+  "radio": {
+    "totalStations": 14,
+    "governmentOwned": 9,
+    "privatelyOwned": 5,
+    "governmentStations": [
+      {
+        "name": "Kuwait Radio One",
+        "frequency": "FM",
+        "language": "Arabic",
+        "type": "Main Arabic general programming",
+        "note": "First radio broadcast in Kuwait was in May 1951"
+      },
+      {
+        "name": "Radio Kuwait (FM 96.9)",
+        "language": "English",
+        "type": "English-language programming"
+      },
+      {
+        "name": "Easy FM 92.5",
+        "language": "English",
+        "type": "English-language music and lifestyle"
+      },
+      {
+        "name": "Super Station FM 99.7",
+        "language": "English/Arabic",
+        "type": "Music and entertainment"
+      },
+      {
+        "name": "Al-Qur'an Al-Kareem",
+        "language": "Arabic",
+        "type": "Quran recitation and Islamic programming"
+      },
+      {
+        "name": "Traditional Station",
+        "language": "Arabic",
+        "type": "Traditional Kuwaiti and Gulf music"
+      },
+      {
+        "name": "Old Arabic Singing Station",
+        "language": "Arabic",
+        "type": "Classic Arabic music"
+      },
+      {
+        "name": "BBC World Service FM 100.1",
+        "language": "English",
+        "type": "International news",
+        "note": "Rebroadcast of BBC World Service"
+      }
+    ],
+    "privateStations": [
+      { "name": "Marina FM 88.8", "type": "Music and entertainment", "note": "Most popular private radio station" },
+      { "name": "Nabth Al-Kuwait", "type": "General programming" },
+      { "name": "Q8 Pulse FM", "type": "Music" }
+    ],
+    "radioHistory": "Kuwait's first radio broadcast was in May 1951, making it one of the earliest in the Gulf region"
+  },
+  "socialMedia": {
+    "year": 2025,
+    "source": "DataReportal Digital 2025: Kuwait",
+    "internetUsers": {
+      "total": 4940000,
+      "penetrationPercent": 99.0,
+      "yearOverYearGrowth": {
+        "absolute": 100000,
+        "percent": 2.1
+      }
+    },
+    "socialMediaUsers": {
+      "totalIdentities": 3990000,
+      "penetrationPercent": 80.1,
+      "percentOfInternetUsers": 80.9,
+      "yearOverYearChange": {
+        "absolute": -163000,
+        "percent": -3.9,
+        "note": "Slight decrease attributed to platform policy changes and bot account removal"
+      },
+      "genderBreakdown": {
+        "malePercent": 62.6,
+        "femalePercent": 37.4
+      }
+    },
+    "platformPopularity": [
+      {
+        "platform": "WhatsApp",
+        "usersEstimate": 3800000,
+        "note": "Most used messaging and communication platform"
+      },
+      {
+        "platform": "Instagram",
+        "usersEstimate": 2900000,
+        "note": "Most popular visual social platform; widely used by businesses"
+      },
+      {
+        "platform": "TikTok",
+        "usersEstimate": 2500000,
+        "note": "Fastest growing platform, especially among youth"
+      },
+      {
+        "platform": "Snapchat",
+        "usersEstimate": 2400000,
+        "note": "Very high penetration; Kuwait among top globally"
+      },
+      {
+        "platform": "X (Twitter)",
+        "usersEstimate": 2200000,
+        "note": "Very active; Kuwait has one of the highest per-capita X usage rates globally; heavily used for political discourse"
+      },
+      {
+        "platform": "Facebook",
+        "usersEstimate": 1800000,
+        "note": "Declining among youth but still used"
+      },
+      {
+        "platform": "YouTube",
+        "usersEstimate": 3500000,
+        "note": "Widely used for content consumption"
+      },
+      {
+        "platform": "LinkedIn",
+        "usersEstimate": 820000,
+        "note": "Growing professional network"
+      },
+      {
+        "platform": "Telegram",
+        "usersEstimate": 1200000,
+        "note": "Used for news channels and group messaging"
+      }
+    ],
+    "internetSpeed": {
+      "medianDownloadMbps": 414.6,
+      "note": "Among the fastest internet speeds in the world",
+      "mobileConnectionsPercentOfPopulation": 171,
+      "mobileConnectionsNote": "More mobile connections than residents, indicating multiple SIM usage"
+    }
+  },
+  "majorMediaCompanies": [
+    {
+      "name": "Kuwait Ministry of Information",
+      "type": "Government",
+      "assets": "KTV (9 channels), Kuwait Radio (9 stations), KUNA, 51 Kuwait streaming platform",
+      "note": "Oversees all state media and issues media licenses"
+    },
+    {
+      "name": "Al-Rai Media Group",
+      "type": "Private",
+      "assets": "Al-Rai newspaper, Al-Rai TV",
+      "note": "One of the largest private media groups"
+    },
+    {
+      "name": "Dar Al-Seyassah",
+      "type": "Private",
+      "assets": "Al-Seyassah newspaper, Arab Times newspaper",
+      "founder": "Ahmad Al-Jarallah",
+      "note": "Publishes both Arabic and English dailies"
+    },
+    {
+      "name": "Al-Qabas Publishing",
+      "type": "Private",
+      "assets": "Al-Qabas newspaper",
+      "note": "One of the most influential media outlets"
+    },
+    {
+      "name": "Dar Al-Anba",
+      "type": "Private",
+      "assets": "Al-Anba newspaper"
+    },
+    {
+      "name": "Kuwait Times Publishing House",
+      "type": "Private",
+      "assets": "Kuwait Times newspaper",
+      "note": "Oldest English daily in the Gulf"
+    },
+    {
+      "name": "Rotana Media Group (Kuwait operations)",
+      "type": "Private/Regional",
+      "note": "Operates entertainment and music channels with Kuwait presence"
+    },
+    {
+      "name": "OSN (Orbit Showtime Network)",
+      "type": "Subscription",
+      "note": "Major pay-TV provider in Kuwait"
+    }
+  ],
+  "mediaRestrictions": [
+    "Criticizing the Emir is prohibited under law and punishable by imprisonment",
+    "Insulting religion (Islam) is illegal",
+    "Publishing information deemed harmful to national security is prohibited",
+    "Censorship of books and films by the Ministry of Information",
+    "Journalists can face imprisonment for certain publications",
+    "Self-censorship is widespread, particularly regarding the ruling family",
+    "Electronic media law of 2016 extended print media restrictions to online platforms"
+  ],
+  "mediaHistory": {
+    "firstNewspaper": { "name": "Kuwait Al-Yawm", "year": 1954, "type": "Official government gazette" },
+    "firstPrivateNewspaper": { "name": "Al-Rai Al-Aam", "year": 1961 },
+    "firstRadioBroadcast": 1951,
+    "firstTelevisionBroadcast": 1961,
+    "firstInternetService": 1994,
+    "pressLawTimeline": [
+      { "year": 1961, "event": "First Press and Publications Law" },
+      { "year": 2006, "event": "New Press Law (Law No. 3) passed — ended government ability to close newspapers" },
+      { "year": 2016, "event": "Electronic media law extended regulations to online content" }
+    ]
+  }
+}
