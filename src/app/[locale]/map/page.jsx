@@ -74,16 +74,16 @@ export default function MapPage() {
   const maxDensity = Math.max(...densities);
 
   return (
-    <div className="min-h-screen bg-white dark:bg-[#0A1628]">
+    <div className="min-h-screen bg-white">
       <Navbar locale={locale} />
 
       <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="mb-6">
-          <h1 className="text-3xl font-bold text-gray-900 dark:text-white">
+          <h1 className="text-3xl font-bold text-gray-900">
             {t("map.title")}
           </h1>
-          <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
+          <p className="mt-1 text-sm text-gray-500">
             {t("map.description")}
           </p>
         </div>
@@ -98,14 +98,14 @@ export default function MapPage() {
             />
 
             {/* Legend */}
-            <div className="mt-4 rounded-xl border border-gray-200 bg-white p-4 dark:border-gray-700 dark:bg-gray-900">
-              <h3 className="mb-2 text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400">
+            <div className="mt-4 rounded-xl border border-gray-200 bg-white p-4">
+              <h3 className="mb-2 text-xs font-semibold uppercase tracking-wider text-gray-500">
                 {locale === "ar"
                   ? "الكثافة السكانية (لكل كم²)"
                   : "Population Density (per km²)"}
               </h3>
               <div className="flex items-center gap-1">
-                <span className="text-xs text-gray-500 dark:text-gray-400">
+                <span className="text-xs text-gray-500">
                   {minDensity}
                 </span>
                 {CHOROPLETH_SCALE.map((color, i) => (
@@ -115,7 +115,7 @@ export default function MapPage() {
                     style={{ backgroundColor: color }}
                   />
                 ))}
-                <span className="text-xs text-gray-500 dark:text-gray-400">
+                <span className="text-xs text-gray-500">
                   {maxDensity.toLocaleString()}
                 </span>
               </div>
@@ -123,7 +123,7 @@ export default function MapPage() {
 
             {/* Hint */}
             {!selectedGov && (
-              <p className="mt-3 text-center text-sm text-gray-400 dark:text-gray-500">
+              <p className="mt-3 text-center text-sm text-gray-400">
                 {t("map.clickToExplore")}
               </p>
             )}
@@ -132,13 +132,13 @@ export default function MapPage() {
           {/* Sidebar — Selected Governorate Info */}
           <div className="w-full shrink-0 lg:w-80">
             {selectedGov ? (
-              <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm dark:border-gray-700 dark:bg-gray-900">
+              <div className="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
                 <div className="mb-4 flex items-start justify-between">
                   <div>
-                    <h2 className="text-xl font-bold text-gray-900 dark:text-white">
+                    <h2 className="text-xl font-bold text-gray-900">
                       {locale === "ar" ? selectedGov.nameAr : selectedGov.name}
                     </h2>
-                    <p className="text-xs text-gray-500 dark:text-gray-400">
+                    <p className="text-xs text-gray-500">
                       {locale === "ar"
                         ? selectedGov.capitalAr
                         : selectedGov.capital}
@@ -146,7 +146,7 @@ export default function MapPage() {
                   </div>
                   <button
                     onClick={() => setSelectedGov(null)}
-                    className="rounded-lg p-1 text-gray-400 transition-colors hover:bg-gray-100 hover:text-gray-600 dark:hover:bg-gray-800 dark:hover:text-gray-300"
+                    className="rounded-lg p-1 text-gray-400 transition-colors hover:bg-gray-100 hover:text-gray-600"
                     aria-label={t("common.close")}
                   >
                     <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -181,8 +181,8 @@ export default function MapPage() {
                 </div>
 
                 {/* Key facts */}
-                <div className="mt-4 rounded-xl bg-[#007A3D]/5 p-3 dark:bg-[#007A3D]/10">
-                  <p className="text-xs leading-relaxed text-gray-600 dark:text-gray-300">
+                <div className="mt-4 rounded-xl bg-[#007A3D]/5 p-3">
+                  <p className="text-xs leading-relaxed text-gray-600">
                     {selectedGov.keyFacts}
                   </p>
                 </div>
@@ -190,7 +190,7 @@ export default function MapPage() {
                 {/* Top areas */}
                 {selectedGov.majorAreas && selectedGov.majorAreas.length > 0 && (
                   <div className="mt-4">
-                    <h3 className="mb-2 text-xs font-semibold uppercase tracking-wider text-gray-500 dark:text-gray-400">
+                    <h3 className="mb-2 text-xs font-semibold uppercase tracking-wider text-gray-500">
                       {locale === "ar"
                         ? "أبرز المناطق"
                         : "Top Areas by Population"}
@@ -202,12 +202,12 @@ export default function MapPage() {
                         .map((area) => (
                           <li
                             key={area.name}
-                            className="flex items-center justify-between rounded-lg px-2 py-1.5 text-sm hover:bg-gray-50 dark:hover:bg-gray-800"
+                            className="flex items-center justify-between rounded-lg px-2 py-1.5 text-sm hover:bg-gray-50"
                           >
-                            <span className="text-gray-700 dark:text-gray-300">
+                            <span className="text-gray-700">
                               {locale === "ar" ? area.nameAr : area.name}
                             </span>
-                            <span className="font-medium text-[#D4AF37]">
+                            <span className="font-medium text-[#007A3D]">
                               {area.population.toLocaleString()}
                             </span>
                           </li>
@@ -229,8 +229,8 @@ export default function MapPage() {
               </div>
             ) : (
               /* Empty state — list all governorates */
-              <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
-                <h2 className="mb-4 text-lg font-bold text-gray-900 dark:text-white">
+              <div className="rounded-2xl border border-gray-200 bg-white p-5">
+                <h2 className="mb-4 text-lg font-bold text-gray-900">
                   {t("stats.governorates")}
                 </h2>
                 <ul className="space-y-2">
@@ -238,13 +238,13 @@ export default function MapPage() {
                     <li key={gov.slug}>
                       <button
                         onClick={() => setSelectedGov(gov)}
-                        className="flex w-full items-center justify-between rounded-xl px-3 py-2.5 text-left transition-colors hover:bg-gray-50 dark:hover:bg-gray-800"
+                        className="flex w-full items-center justify-between rounded-xl px-3 py-2.5 text-left transition-colors hover:bg-gray-50"
                       >
                         <div>
-                          <span className="block text-sm font-medium text-gray-800 dark:text-gray-200">
+                          <span className="block text-sm font-medium text-gray-800">
                             {locale === "ar" ? gov.nameAr : gov.name}
                           </span>
-                          <span className="text-xs text-gray-400 dark:text-gray-500">
+                          <span className="text-xs text-gray-400">
                             {gov.population.toLocaleString()}{" "}
                             {locale === "ar" ? "نسمة" : "people"}
                           </span>

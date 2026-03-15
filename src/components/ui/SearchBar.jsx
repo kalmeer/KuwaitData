@@ -107,7 +107,7 @@ export default function SearchBar({ areas = [] }) {
           onFocus={() => results.length > 0 && setOpen(true)}
           onKeyDown={handleKeyDown}
           placeholder="Search areas..."
-          className="w-full rounded-xl border border-gray-200 bg-white py-2.5 pl-10 pr-4 text-sm text-gray-800 placeholder-gray-400 shadow-sm outline-none transition-colors focus:border-[#007A3D] focus:ring-2 focus:ring-[#007A3D]/20 dark:border-gray-700 dark:bg-gray-900 dark:text-gray-100 dark:placeholder-gray-500 dark:focus:border-[#D4AF37] dark:focus:ring-[#D4AF37]/20"
+          className="w-full rounded-xl border border-gray-200 bg-white py-2.5 pl-10 pr-4 text-sm text-gray-800 placeholder-gray-400 shadow-sm outline-none transition-colors focus:border-[#007A3D] focus:ring-2 focus:ring-[#007A3D]/20"
           role="combobox"
           aria-expanded={open}
           aria-autocomplete="list"
@@ -120,7 +120,7 @@ export default function SearchBar({ areas = [] }) {
         <ul
           id="search-results"
           role="listbox"
-          className="absolute z-50 mt-1 max-h-64 w-full overflow-auto rounded-xl border border-gray-200 bg-white py-1 shadow-lg dark:border-gray-700 dark:bg-gray-900"
+          className="absolute z-50 mt-1 max-h-64 w-full overflow-auto rounded-xl border border-gray-200 bg-white py-1 shadow-lg"
         >
           {results.map((area, idx) => (
             <li
@@ -129,15 +129,15 @@ export default function SearchBar({ areas = [] }) {
               aria-selected={idx === activeIndex}
               className={`cursor-pointer px-4 py-2 text-sm transition-colors ${
                 idx === activeIndex
-                  ? "bg-[#007A3D]/10 text-[#007A3D] dark:bg-[#D4AF37]/10 dark:text-[#D4AF37]"
-                  : "text-gray-700 hover:bg-gray-50 dark:text-gray-300 dark:hover:bg-gray-800"
+                  ? "bg-[#007A3D]/10 text-[#007A3D]"
+                  : "text-gray-700 hover:bg-gray-50"
               }`}
               onClick={() => handleSelect(area)}
               onMouseEnter={() => setActiveIndex(idx)}
             >
               <span className="font-medium">{area.name}</span>
               {area.population != null && (
-                <span className="ml-2 text-gray-400 dark:text-gray-500">
+                <span className="ml-2 text-gray-400">
                   &mdash; {area.population.toLocaleString()}
                 </span>
               )}

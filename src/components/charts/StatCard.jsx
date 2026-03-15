@@ -126,25 +126,25 @@ export default function StatCard({
   const displayValue = useAnimatedCounter(value);
 
   return (
-    <div className="flex flex-col gap-1 rounded-2xl border border-gray-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md dark:border-gray-700 dark:bg-gray-900">
+    <div className="flex flex-col gap-1 rounded-2xl border border-gray-200 bg-white p-5 shadow-sm transition-shadow hover:shadow-md">
       <div className="flex items-center justify-between">
-        <span className="text-xs font-medium uppercase tracking-wider text-gray-500 dark:text-gray-400">
+        <span className="text-xs font-medium uppercase tracking-wider text-gray-500">
           {title}
         </span>
         {icon && (
-          <span className="text-[#007A3D] dark:text-[#D4AF37]">{icon}</span>
+          <span className="text-[#007A3D]">{icon}</span>
         )}
       </div>
 
       <div className="flex items-end gap-2">
-        <span className="text-3xl font-bold text-[#D4AF37]">
+        <span className="text-3xl font-bold text-[#007A3D]">
           {displayValue}
         </span>
         {trend && <TrendArrow trend={trend} />}
       </div>
 
       {subtitle && (
-        <p className="text-sm text-gray-500 dark:text-gray-400">{subtitle}</p>
+        <p className="text-sm text-gray-500">{subtitle}</p>
       )}
     </div>
   );

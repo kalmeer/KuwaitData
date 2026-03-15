@@ -3,21 +3,21 @@ import Link from "next/link";
 export default function NotFound() {
   return (
     <html lang="en">
-      <body className="bg-white dark:bg-[#0A1628]">
+      <body className="bg-white">
         <div className="flex min-h-screen flex-col items-center justify-center px-4 text-center">
           {/* Kuwait-themed decorative elements */}
           <div className="relative mb-8">
             {/* Kuwait flag colors as decorative stripes */}
             <div className="flex gap-1 mb-6">
               <div className="h-2 w-16 rounded-full bg-[#007A3D]" />
-              <div className="h-2 w-16 rounded-full bg-white border border-gray-200 dark:border-gray-700" />
+              <div className="h-2 w-16 rounded-full bg-white border border-gray-200" />
               <div className="h-2 w-16 rounded-full bg-[#CE1126]" />
             </div>
 
             {/* 404 number */}
             <h1 className="text-8xl font-extrabold tracking-tight sm:text-9xl">
               <span className="text-[#007A3D]">4</span>
-              <span className="text-[#D4AF37]">0</span>
+              <span className="text-[#000000]">0</span>
               <span className="text-[#CE1126]">4</span>
             </h1>
           </div>
@@ -30,7 +30,7 @@ export default function NotFound() {
               viewBox="0 0 200 60"
               fill="none"
               xmlns="http://www.w3.org/2000/svg"
-              className="text-[#D4AF37]"
+              className="text-[#CE1126]"
             >
               {/* Sand dunes */}
               <path
@@ -52,14 +52,14 @@ export default function NotFound() {
             </svg>
           </div>
 
-          <h2 className="mb-2 text-2xl font-bold text-gray-800 dark:text-gray-200">
+          <h2 className="mb-2 text-2xl font-bold text-gray-800">
             Page Not Found
           </h2>
-          <p className="mb-2 text-xl font-bold text-gray-600 dark:text-gray-400" dir="rtl">
+          <p className="mb-2 text-xl font-bold text-gray-600" dir="rtl">
             الصفحة غير موجودة
           </p>
 
-          <p className="mb-8 max-w-md text-sm text-gray-500 dark:text-gray-400">
+          <p className="mb-8 max-w-md text-sm text-gray-500">
             The page you are looking for does not exist or has been moved.
             Let us guide you back to the data.
           </p>
@@ -87,7 +87,7 @@ export default function NotFound() {
             </Link>
             <Link
               href="/ar"
-              className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#D4AF37] px-6 py-3 text-sm font-semibold text-[#D4AF37] transition-all hover:bg-[#D4AF37] hover:text-white"
+              className="inline-flex items-center justify-center gap-2 rounded-xl border border-[#CE1126] px-6 py-3 text-sm font-semibold text-[#CE1126] transition-all hover:bg-[#CE1126] hover:text-white"
             >
               <svg
                 xmlns="http://www.w3.org/2000/svg"
@@ -111,7 +111,7 @@ export default function NotFound() {
           <div className="mt-12">
             <p className="text-lg font-bold">
               <span className="text-[#007A3D]">Kuwait</span>
-              <span className="text-[#D4AF37]">Data</span>
+              <span className="text-[#CE1126]">Data</span>
             </p>
           </div>
         </div>

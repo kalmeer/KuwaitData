@@ -23,16 +23,16 @@ export default function FactCard({ facts = [] }) {
   if (!facts.length) return null;
 
   return (
-    <div className="rounded-2xl border border-[#D4AF37]/30 bg-[#D4AF37]/5 p-5 dark:border-[#D4AF37]/20 dark:bg-[#D4AF37]/5">
-      <p className="mb-1 text-xs font-semibold uppercase tracking-wider text-[#D4AF37]">
+    <div className="rounded-2xl border border-[#CE1126]/30 bg-[#CE1126]/5 p-5">
+      <p className="mb-1 text-xs font-semibold uppercase tracking-wider text-[#CE1126]">
         Did you know?
       </p>
-      <p className="mb-4 text-sm leading-relaxed text-gray-700 dark:text-gray-300">
+      <p className="mb-4 text-sm leading-relaxed text-gray-700">
         {facts[index]}
       </p>
       <button
         onClick={showNext}
-        className="rounded-lg bg-[#D4AF37] px-4 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-[#b8962e]"
+        className="rounded-lg bg-[#CE1126] px-4 py-1.5 text-xs font-semibold text-white transition-colors hover:bg-[#a80e1f]"
       >
         Next Fact
       </button>

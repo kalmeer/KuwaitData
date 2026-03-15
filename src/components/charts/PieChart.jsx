@@ -11,8 +11,8 @@ import {
 
 const KUWAIT_PALETTE = [
   "#007A3D", // green
-  "#D4AF37", // gold
   "#CE1126", // red (Kuwait flag)
+  "#000000", // black (Kuwait flag)
   "#0A1628", // navy
   "#2563eb", // blue
   "#9333ea", // purple
@@ -43,7 +43,7 @@ export default function PieChart({ data = [], nameKey, valueKey, title }) {
   return (
     <div className="w-full">
       {title && (
-        <h3 className="mb-3 text-sm font-semibold text-gray-700 dark:text-gray-300">
+        <h3 className="mb-3 text-sm font-semibold text-gray-700">
           {title}
         </h3>
       )}

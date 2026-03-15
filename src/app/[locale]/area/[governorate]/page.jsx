@@ -54,7 +54,7 @@ export default function GovernoratePage() {
 
   if (!gov) {
     return (
-      <div className="min-h-screen bg-white dark:bg-[#0A1628]">
+      <div className="min-h-screen bg-white">
         <Navbar locale={locale} />
         <main className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <EmptyState
@@ -95,15 +95,15 @@ export default function GovernoratePage() {
   ];
 
   return (
-    <div className="min-h-screen bg-white dark:bg-[#0A1628]">
+    <div className="min-h-screen bg-white">
       <Navbar locale={locale} />
 
       <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         {/* Breadcrumb */}
-        <nav className="mb-6 flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
+        <nav className="mb-6 flex items-center gap-2 text-sm text-gray-500">
           <Link
             href="/"
-            className="transition-colors hover:text-[#007A3D] dark:hover:text-[#D4AF37]"
+            className="transition-colors hover:text-[#007A3D]"
           >
             {t("nav.home")}
           </Link>
@@ -112,24 +112,24 @@ export default function GovernoratePage() {
           </svg>
           <Link
             href="/map"
-            className="transition-colors hover:text-[#007A3D] dark:hover:text-[#D4AF37]"
+            className="transition-colors hover:text-[#007A3D]"
           >
             {t("map.title")}
           </Link>
           <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="rtl:rotate-180">
             <polyline points="9 18 15 12 9 6" />
           </svg>
-          <span className="font-medium text-gray-800 dark:text-gray-200">
+          <span className="font-medium text-gray-800">
             {locale === "ar" ? gov.nameAr : gov.name}
           </span>
         </nav>
 
         {/* Header */}
         <div className="mb-8">
-          <h1 className="text-3xl font-bold text-gray-900 dark:text-white">
+          <h1 className="text-3xl font-bold text-gray-900">
             {locale === "ar" ? gov.nameAr : gov.name}
           </h1>
-          <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
+          <p className="mt-1 text-sm text-gray-500">
             {locale === "ar"
               ? `العاصمة: ${gov.capitalAr}`
               : `Capital: ${gov.capital}`}
@@ -173,8 +173,8 @@ export default function GovernoratePage() {
         </div>
 
         {/* Key Facts */}
-        <div className="mt-6 rounded-xl border border-[#D4AF37]/30 bg-[#D4AF37]/5 p-4 dark:border-[#D4AF37]/20 dark:bg-[#D4AF37]/5">
-          <p className="text-sm leading-relaxed text-gray-700 dark:text-gray-300">
+        <div className="mt-6 rounded-xl border border-[#CE1126]/30 bg-[#CE1126]/5 p-4">
+          <p className="text-sm leading-relaxed text-gray-700">
             {gov.keyFacts}
           </p>
         </div>
@@ -183,7 +183,7 @@ export default function GovernoratePage() {
         <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2">
           {/* Small map highlighting this governorate */}
           <div>
-            <h2 className="mb-3 text-lg font-semibold text-gray-800 dark:text-gray-200">
+            <h2 className="mb-3 text-lg font-semibold text-gray-800">
               {locale === "ar" ? "الموقع على الخريطة" : "Location on Map"}
             </h2>
             <KuwaitMap
@@ -194,7 +194,7 @@ export default function GovernoratePage() {
           </div>
 
           {/* Population share pie */}
-          <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+          <div className="rounded-2xl border border-gray-200 bg-white p-5">
             <PieChart
               data={pieData}
               nameKey="name"
@@ -209,7 +209,7 @@ export default function GovernoratePage() {
         </div>
 
         {/* Bar chart of areas */}
-        <div className="mt-8 rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="mt-8 rounded-2xl border border-gray-200 bg-white p-5">
           <BarChart
             data={areaChartData}
             xKey="name"
@@ -224,9 +224,9 @@ export default function GovernoratePage() {
 
         {/* Areas List */}
         <div className="mt-10">
-          <h2 className="mb-4 text-xl font-bold text-gray-900 dark:text-white">
+          <h2 className="mb-4 text-xl font-bold text-gray-900">
             {locale === "ar" ? "المناطق" : "Areas & Districts"}{" "}
-            <span className="text-sm font-normal text-gray-500 dark:text-gray-400">
+            <span className="text-sm font-normal text-gray-500">
               ({sortedAreas.length})
             </span>
           </h2>
@@ -235,26 +235,26 @@ export default function GovernoratePage() {
             {sortedAreas.map((area, index) => (
               <div
                 key={area.name}
-                className="flex items-center justify-between rounded-xl border border-gray-200 bg-white p-4 transition-colors hover:border-[#007A3D]/30 dark:border-gray-700 dark:bg-gray-900 dark:hover:border-[#D4AF37]/30"
+                className="flex items-center justify-between rounded-xl border border-gray-200 bg-white p-4 transition-colors hover:border-[#007A3D]/30"
               >
                 <div className="flex items-center gap-3">
-                  <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#007A3D]/10 text-xs font-bold text-[#007A3D] dark:bg-[#D4AF37]/10 dark:text-[#D4AF37]">
+                  <span className="flex h-8 w-8 items-center justify-center rounded-lg bg-[#007A3D]/10 text-xs font-bold text-[#007A3D]">
                     {index + 1}
                   </span>
                   <div>
-                    <p className="text-sm font-medium text-gray-800 dark:text-gray-200">
+                    <p className="text-sm font-medium text-gray-800">
                       {locale === "ar" ? area.nameAr : area.name}
                     </p>
-                    <p className="text-xs text-gray-400 dark:text-gray-500">
+                    <p className="text-xs text-gray-400">
                       {locale === "ar" ? area.name : area.nameAr}
                     </p>
                   </div>
                 </div>
                 <div className="text-right">
-                  <p className="text-sm font-bold text-[#D4AF37]">
+                  <p className="text-sm font-bold text-[#007A3D]">
                     {area.population.toLocaleString()}
                   </p>
-                  <p className="text-[10px] text-gray-400 dark:text-gray-500">
+                  <p className="text-[10px] text-gray-400">
                     {((area.population / gov.population) * 100).toFixed(1)}%
                   </p>
                 </div>
@@ -267,7 +267,7 @@ export default function GovernoratePage() {
         <div className="mt-10 flex justify-center">
           <Link
             href="/compare"
-            className="inline-flex items-center gap-2 rounded-xl border border-[#007A3D] px-5 py-2.5 text-sm font-semibold text-[#007A3D] transition-colors hover:bg-[#007A3D] hover:text-white dark:border-[#D4AF37] dark:text-[#D4AF37] dark:hover:bg-[#D4AF37] dark:hover:text-white"
+            className="inline-flex items-center gap-2 rounded-xl border border-[#007A3D] px-5 py-2.5 text-sm font-semibold text-[#007A3D] transition-colors hover:bg-[#007A3D] hover:text-white"
           >
             <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
               <line x1="18" y1="20" x2="18" y2="10" /><line x1="12" y1="20" x2="12" y2="4" /><line x1="6" y1="20" x2="6" y2="14" />

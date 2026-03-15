@@ -10,8 +10,8 @@ import dynamic from "next/dynamic";
 const MapInner = dynamic(() => import("./KuwaitMapInner"), {
   ssr: false,
   loading: () => (
-    <div className="flex h-[500px] w-full items-center justify-center rounded-2xl bg-gray-100 dark:bg-gray-800">
-      <p className="text-sm text-gray-500 dark:text-gray-400">
+    <div className="flex h-[500px] w-full items-center justify-center rounded-2xl bg-gray-100">
+      <p className="text-sm text-gray-500">
         Loading map...
       </p>
     </div>

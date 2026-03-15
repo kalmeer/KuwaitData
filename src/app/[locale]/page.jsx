@@ -90,11 +90,11 @@ function HeroStat({ label, value, suffix = "", delay = 0 }) {
   const { display, ref } = useAnimatedCounter(value, 2000 + delay, true);
   return (
     <div ref={ref} className="flex flex-col items-center gap-1">
-      <span className="text-3xl font-bold text-[#D4AF37] sm:text-4xl md:text-5xl">
+      <span className="text-3xl font-bold text-[#007A3D] sm:text-4xl md:text-5xl">
         {display}
         {suffix && <span className="text-xl sm:text-2xl md:text-3xl">{suffix}</span>}
       </span>
-      <span className="text-xs font-medium uppercase tracking-wider text-white/70 sm:text-sm">
+      <span className="text-xs font-medium uppercase tracking-wider text-gray-500 sm:text-sm">
         {label}
       </span>
     </div>
@@ -243,42 +243,34 @@ export default function HomePage() {
   ];
 
   return (
-    <div className="min-h-screen bg-white dark:bg-[#0A1628]">
+    <div className="min-h-screen bg-white">
       <Navbar locale={locale} />
 
       {/* ===== HERO SECTION ===== */}
-      <section className="relative overflow-hidden bg-gradient-to-br from-[#007A3D] via-[#005c2e] to-[#0A1628]">
-        {/* Decorative elements */}
-        <div className="pointer-events-none absolute inset-0">
-          <div className="absolute -left-20 -top-20 h-72 w-72 rounded-full bg-[#D4AF37]/10 blur-3xl" />
-          <div className="absolute -bottom-32 -right-32 h-96 w-96 rounded-full bg-[#007A3D]/20 blur-3xl" />
-          <div className="absolute left-1/2 top-1/4 h-48 w-48 -translate-x-1/2 rounded-full bg-[#CE1126]/5 blur-2xl" />
-          {/* Grid pattern overlay */}
-          <div
-            className="absolute inset-0 opacity-5"
-            style={{
-              backgroundImage:
-                "linear-gradient(rgba(255,255,255,0.1) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.1) 1px, transparent 1px)",
-              backgroundSize: "40px 40px",
-            }}
-          />
+      <section className="relative overflow-hidden bg-white">
+        {/* Kuwait flag stripe accent at top */}
+        <div className="absolute left-0 right-0 top-0 flex h-1">
+          <div className="flex-1 bg-[#007A3D]" />
+          <div className="flex-1 bg-white" />
+          <div className="flex-1 bg-[#CE1126]" />
+          <div className="flex-1 bg-black" />
         </div>
 
-        <div className="relative mx-auto max-w-7xl px-4 pb-20 pt-24 sm:px-6 sm:pb-28 sm:pt-32 lg:px-8 lg:pb-32 lg:pt-40">
+        <div className="relative mx-auto max-w-7xl px-4 pb-16 pt-20 sm:px-6 sm:pb-20 sm:pt-24 lg:px-8 lg:pb-24 lg:pt-28">
           <div className="text-center">
             {/* Badge */}
-            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/10 px-4 py-1.5 backdrop-blur-sm">
-              <span className="h-2 w-2 rounded-full bg-[#D4AF37] animate-pulse" />
-              <span className="text-xs font-medium text-white/80">
+            <div className="mb-6 inline-flex items-center gap-2 rounded-full border border-gray-200 bg-gray-50 px-4 py-1.5">
+              <span className="h-2 w-2 rounded-full bg-[#007A3D] animate-pulse" />
+              <span className="text-xs font-medium text-gray-600">
                 {locale === "ar" ? "بيانات محدّثة 2025" : "Updated 2025 Data"}
               </span>
             </div>
 
             {/* Title */}
-            <h1 className="text-4xl font-extrabold tracking-tight text-white sm:text-5xl md:text-6xl lg:text-7xl">
+            <h1 className="text-4xl font-extrabold tracking-tight text-gray-900 sm:text-5xl md:text-6xl lg:text-7xl">
               {t("hero.title")}
             </h1>
-            <p className="mx-auto mt-4 max-w-2xl text-base text-white/70 sm:text-lg md:text-xl">
+            <p className="mx-auto mt-4 max-w-2xl text-base text-gray-500 sm:text-lg md:text-xl">
               {t("hero.description")}
             </p>
 
@@ -312,7 +304,7 @@ export default function HomePage() {
             <div className="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row sm:gap-4">
               <Link
                 href="/map"
-                className="inline-flex items-center gap-2 rounded-xl bg-[#D4AF37] px-6 py-3 text-sm font-semibold text-white shadow-lg transition-all hover:bg-[#b8962e] hover:shadow-xl"
+                className="inline-flex items-center gap-2 rounded-xl bg-[#007A3D] px-6 py-3 text-sm font-semibold text-white shadow-md transition-all hover:bg-[#005c2e] hover:shadow-lg"
               >
                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6" /><line x1="8" y1="2" x2="8" y2="18" /><line x1="16" y1="6" x2="16" y2="22" />
@@ -321,7 +313,7 @@ export default function HomePage() {
               </Link>
               <Link
                 href="/compare"
-                className="inline-flex items-center gap-2 rounded-xl border border-white/30 bg-white/10 px-6 py-3 text-sm font-semibold text-white backdrop-blur-sm transition-all hover:bg-white/20"
+                className="inline-flex items-center gap-2 rounded-xl border border-gray-300 bg-white px-6 py-3 text-sm font-semibold text-gray-700 transition-all hover:border-gray-400 hover:bg-gray-50"
               >
                 <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                   <line x1="18" y1="20" x2="18" y2="10" /><line x1="12" y1="20" x2="12" y2="4" /><line x1="6" y1="20" x2="6" y2="14" />
@@ -332,16 +324,10 @@ export default function HomePage() {
           </div>
         </div>
 
-        {/* Bottom wave */}
-        <div className="absolute bottom-0 left-0 right-0">
-          <svg viewBox="0 0 1440 80" fill="none" xmlns="http://www.w3.org/2000/svg" className="w-full">
-            <path d="M0 40L48 36C96 32 192 24 288 28C384 32 480 48 576 52C672 56 768 48 864 40C960 32 1056 24 1152 28C1248 32 1344 48 1392 56L1440 64V80H0V40Z" className="fill-white dark:fill-[#0A1628]" />
-          </svg>
-        </div>
       </section>
 
       {/* ===== SEARCH SECTION ===== */}
-      <section className="relative z-10 mx-auto -mt-6 max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section className="mx-auto mt-8 max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="flex justify-center">
           <SearchBar areas={allAreas} />
         </div>
@@ -355,10 +341,10 @@ export default function HomePage() {
       {/* ===== CATEGORY GRID ===== */}
       <section className="mx-auto mt-16 max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-8 text-center">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-white sm:text-3xl">
+          <h2 className="text-2xl font-bold text-gray-900 sm:text-3xl">
             {locale === "ar" ? "استكشف البيانات" : "Explore the Data"}
           </h2>
-          <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">
+          <p className="mt-2 text-sm text-gray-500">
             {locale === "ar"
               ? "اختر فئة للبدء في استكشاف البيانات"
               : "Choose a category to start exploring"}
@@ -381,10 +367,10 @@ export default function HomePage() {
       {/* ===== QUICK STATS OVERVIEW ===== */}
       <section className="mx-auto mt-20 max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="mb-8 text-center">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-white sm:text-3xl">
+          <h2 className="text-2xl font-bold text-gray-900 sm:text-3xl">
             {locale === "ar" ? "نظرة سريعة" : "Quick Stats Overview"}
           </h2>
-          <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">
+          <p className="mt-2 text-sm text-gray-500">
             {locale === "ar"
               ? "أبرز الأرقام من كل فئة"
               : "Key numbers from every category at a glance"}
@@ -473,10 +459,10 @@ export default function HomePage() {
       {/* ===== GOVERNORATES OVERVIEW ===== */}
       <section className="mx-auto mt-20 max-w-7xl px-4 pb-20 sm:px-6 lg:px-8">
         <div className="mb-8 text-center">
-          <h2 className="text-2xl font-bold text-gray-900 dark:text-white sm:text-3xl">
+          <h2 className="text-2xl font-bold text-gray-900 sm:text-3xl">
             {t("stats.governorates")}
           </h2>
-          <p className="mt-2 text-sm text-gray-500 dark:text-gray-400">
+          <p className="mt-2 text-sm text-gray-500">
             {locale === "ar"
               ? "تعرف على محافظات الكويت الست"
               : "Discover Kuwait's six governorates"}
@@ -488,24 +474,24 @@ export default function HomePage() {
             <Link
               key={gov.slug}
               href={`/area/${gov.slug}`}
-              className="group relative overflow-hidden rounded-2xl border border-gray-200 bg-white p-6 transition-all hover:-translate-y-0.5 hover:border-[#007A3D]/40 hover:shadow-lg dark:border-gray-700 dark:bg-gray-900 dark:hover:border-[#D4AF37]/40"
+              className="group relative overflow-hidden rounded-2xl border border-gray-200 bg-white p-6 transition-all hover:-translate-y-0.5 hover:border-[#007A3D]/40 hover:shadow-lg"
             >
               {/* Accent bar */}
-              <div className="absolute left-0 top-0 h-full w-1 bg-gradient-to-b from-[#007A3D] to-[#D4AF37] opacity-0 transition-opacity group-hover:opacity-100" />
+              <div className="absolute left-0 top-0 h-full w-1 bg-gradient-to-b from-[#007A3D] to-[#CE1126] opacity-0 transition-opacity group-hover:opacity-100" />
 
-              <h3 className="text-lg font-bold text-gray-800 group-hover:text-[#007A3D] dark:text-gray-100 dark:group-hover:text-[#D4AF37]">
+              <h3 className="text-lg font-bold text-gray-800 group-hover:text-[#007A3D]">
                 {locale === "ar" ? gov.nameAr : gov.name}
               </h3>
-              <p className="mt-1 text-xs text-gray-500 dark:text-gray-400">
+              <p className="mt-1 text-xs text-gray-500">
                 {locale === "ar" ? gov.capitalAr : gov.capital}
               </p>
 
               <div className="mt-4 grid grid-cols-3 gap-3 text-center">
                 <div>
-                  <p className="text-lg font-bold text-[#D4AF37]">
+                  <p className="text-lg font-bold text-[#007A3D]">
                     {gov.population.toLocaleString()}
                   </p>
-                  <p className="text-[10px] uppercase tracking-wider text-gray-500 dark:text-gray-400">
+                  <p className="text-[10px] uppercase tracking-wider text-gray-500">
                     {t("categories.population")}
                   </p>
                 </div>
@@ -513,15 +499,15 @@ export default function HomePage() {
                   <p className="text-lg font-bold text-[#007A3D]">
                     {gov.areaKm2.toLocaleString()}
                   </p>
-                  <p className="text-[10px] uppercase tracking-wider text-gray-500 dark:text-gray-400">
+                  <p className="text-[10px] uppercase tracking-wider text-gray-500">
                     km²
                   </p>
                 </div>
                 <div>
-                  <p className="text-lg font-bold text-gray-700 dark:text-gray-200">
+                  <p className="text-lg font-bold text-gray-700">
                     {gov.numberOfAreas}
                   </p>
-                  <p className="text-[10px] uppercase tracking-wider text-gray-500 dark:text-gray-400">
+                  <p className="text-[10px] uppercase tracking-wider text-gray-500">
                     {t("stats.numberOfAreas")}
                   </p>
                 </div>

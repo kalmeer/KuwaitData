@@ -69,7 +69,7 @@ export default function KuwaitMapInner({
       fillColor: getColor(value, min, max),
       weight: isSelected ? 3 : 1,
       opacity: 1,
-      color: isSelected ? "#D4AF37" : "#007A3D",
+      color: isSelected ? "#CE1126" : "#007A3D",
       fillOpacity: isSelected ? 0.8 : 0.55,
     };
   }
@@ -105,7 +105,7 @@ export default function KuwaitMapInner({
   }
 
   return (
-    <div className="overflow-hidden rounded-2xl border border-gray-200 dark:border-gray-700">
+    <div className="overflow-hidden rounded-2xl border border-gray-200">
       <MapContainer
         center={KUWAIT_CENTER}
         zoom={DEFAULT_ZOOM}

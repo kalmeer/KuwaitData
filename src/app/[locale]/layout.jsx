@@ -1,7 +1,6 @@
 import {NextIntlClientProvider} from 'next-intl';
 import {getMessages} from 'next-intl/server';
 import {notFound} from 'next/navigation';
-import {ThemeProvider} from 'next-themes';
 import {Inter, Tajawal} from 'next/font/google';
 import {routing} from '@/i18n/routing';
 import '../globals.css';
@@ -45,12 +44,10 @@ export default async function LocaleLayout({children, params}) {
 
   return (
     <html lang={locale} dir={locale === 'ar' ? 'rtl' : 'ltr'} suppressHydrationWarning>
-      <body className={`${fontClass} ${fontFamily} antialiased bg-white dark:bg-dark-navy text-gray-900 dark:text-gray-100`}>
-        <ThemeProvider attribute="class" defaultTheme="system" enableSystem>
+      <body className={`${fontClass} ${fontFamily} antialiased bg-white text-gray-900`}>
           <NextIntlClientProvider messages={messages}>
             {children}
           </NextIntlClientProvider>
-        </ThemeProvider>
       </body>
     </html>
   );

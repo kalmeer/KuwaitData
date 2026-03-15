@@ -32,7 +32,7 @@ export default function LineChart({
   return (
     <div className="w-full">
       {title && (
-        <h3 className="mb-3 text-sm font-semibold text-gray-700 dark:text-gray-300">
+        <h3 className="mb-3 text-sm font-semibold text-gray-700">
           {title}
         </h3>
       )}
@@ -70,7 +70,7 @@ export default function LineChart({
             stroke={color}
             strokeWidth={2}
             dot={{ r: 4, fill: color }}
-            activeDot={{ r: 6, fill: "#D4AF37" }}
+            activeDot={{ r: 6, fill: "#CE1126" }}
           />
         </RechartsLineChart>
       </ResponsiveContainer>

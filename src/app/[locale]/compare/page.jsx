@@ -31,7 +31,7 @@ const METRIC_LABELS = {
   },
 };
 
-const COLORS = ["#007A3D", "#D4AF37", "#CE1126", "#2563eb"];
+const COLORS = ["#007A3D", "#CE1126", "#000000", "#2563eb"];
 
 export default function ComparePage() {
   const t = useTranslations();
@@ -81,42 +81,42 @@ export default function ComparePage() {
   }
 
   return (
-    <div className="min-h-screen bg-white dark:bg-[#0A1628]">
+    <div className="min-h-screen bg-white">
       <Navbar locale={locale} />
 
       <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         {/* Breadcrumb */}
-        <nav className="mb-6 flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
+        <nav className="mb-6 flex items-center gap-2 text-sm text-gray-500">
           <Link
             href="/"
-            className="transition-colors hover:text-[#007A3D] dark:hover:text-[#D4AF37]"
+            className="transition-colors hover:text-[#007A3D]"
           >
             {t("nav.home")}
           </Link>
           <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="rtl:rotate-180">
             <polyline points="9 18 15 12 9 6" />
           </svg>
-          <span className="font-medium text-gray-800 dark:text-gray-200">
+          <span className="font-medium text-gray-800">
             {t("compare.title")}
           </span>
         </nav>
 
         {/* Header */}
         <div className="mb-8">
-          <h1 className="text-3xl font-bold text-gray-900 dark:text-white">
+          <h1 className="text-3xl font-bold text-gray-900">
             {t("compare.title")}
           </h1>
-          <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
+          <p className="mt-1 text-sm text-gray-500">
             {t("compare.description")}
           </p>
         </div>
 
         {/* Selectors */}
-        <div className="mb-8 rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="mb-8 rounded-2xl border border-gray-200 bg-white p-5">
           <div className="flex flex-wrap items-end gap-3">
             {selectedSlugs.map((slug, idx) => (
               <div key={idx} className="flex flex-col gap-1">
-                <label className="text-xs font-medium text-gray-500 dark:text-gray-400">
+                <label className="text-xs font-medium text-gray-500">
                   {t("compare.selectGovernorate")} {idx + 1}
                 </label>
                 <div className="flex items-center gap-1.5">
@@ -128,7 +128,7 @@ export default function ComparePage() {
                   <select
                     value={slug}
                     onChange={(e) => changeGovernorate(idx, e.target.value)}
-                    className="rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm text-gray-800 outline-none focus:border-[#007A3D] dark:border-gray-600 dark:bg-gray-800 dark:text-gray-200 dark:focus:border-[#D4AF37]"
+                    className="rounded-lg border border-gray-200 bg-white px-3 py-2 text-sm text-gray-800 outline-none focus:border-[#007A3D]"
                   >
                     {govs.map((g) => (
                       <option key={g.slug} value={g.slug}>
@@ -139,7 +139,7 @@ export default function ComparePage() {
                   {selectedSlugs.length > 1 && (
                     <button
                       onClick={() => removeGovernorate(idx)}
-                      className="rounded-lg p-1.5 text-gray-400 transition-colors hover:bg-red-50 hover:text-red-500 dark:hover:bg-red-900/20"
+                      className="rounded-lg p-1.5 text-gray-400 transition-colors hover:bg-red-50 hover:text-red-500"
                       aria-label={t("compare.removeGovernorate")}
                     >
                       <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
@@ -157,7 +157,7 @@ export default function ComparePage() {
                 <label className="text-xs font-medium text-transparent">Add</label>
                 <button
                   onClick={() => addGovernorate(available[0].slug)}
-                  className="flex items-center gap-1.5 rounded-lg border border-dashed border-gray-300 px-3 py-2 text-sm text-gray-500 transition-colors hover:border-[#007A3D] hover:text-[#007A3D] dark:border-gray-600 dark:text-gray-400 dark:hover:border-[#D4AF37] dark:hover:text-[#D4AF37]"
+                  className="flex items-center gap-1.5 rounded-lg border border-dashed border-gray-300 px-3 py-2 text-sm text-gray-500 transition-colors hover:border-[#007A3D] hover:text-[#007A3D]"
                 >
                   <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
                     <line x1="12" y1="5" x2="12" y2="19" /><line x1="5" y1="12" x2="19" y2="12" />
@@ -171,12 +171,12 @@ export default function ComparePage() {
 
         {/* Comparison Charts */}
         {selectedGovs.length >= 2 ? (
-          <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+          <div className="rounded-2xl border border-gray-200 bg-white p-5">
             <ComparePanel areas={selectedGovs} metrics={METRICS} />
           </div>
         ) : (
-          <div className="rounded-2xl border border-dashed border-gray-300 bg-gray-50 px-6 py-16 text-center dark:border-gray-700 dark:bg-gray-900">
-            <p className="text-sm text-gray-500 dark:text-gray-400">
+          <div className="rounded-2xl border border-dashed border-gray-300 bg-gray-50 px-6 py-16 text-center">
+            <p className="text-sm text-gray-500">
               {t("compare.noSelection")}
             </p>
           </div>
@@ -184,7 +184,7 @@ export default function ComparePage() {
 
         {/* Quick links to governorate pages */}
         <div className="mt-10">
-          <h2 className="mb-4 text-lg font-semibold text-gray-800 dark:text-gray-200">
+          <h2 className="mb-4 text-lg font-semibold text-gray-800">
             {locale === "ar" ? "روابط سريعة" : "Quick Links"}
           </h2>
           <div className="flex flex-wrap gap-2">
@@ -192,7 +192,7 @@ export default function ComparePage() {
               <Link
                 key={g.slug}
                 href={`/area/${g.slug}`}
-                className="rounded-lg border border-gray-200 px-3 py-1.5 text-sm text-gray-600 transition-colors hover:border-[#007A3D] hover:text-[#007A3D] dark:border-gray-700 dark:text-gray-400 dark:hover:border-[#D4AF37] dark:hover:text-[#D4AF37]"
+                className="rounded-lg border border-gray-200 px-3 py-1.5 text-sm text-gray-600 transition-colors hover:border-[#007A3D] hover:text-[#007A3D]"
               >
                 {locale === "ar" ? g.nameAr : g.name}
               </Link>

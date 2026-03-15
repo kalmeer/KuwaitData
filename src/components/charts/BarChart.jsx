@@ -32,7 +32,7 @@ export default function BarChart({
   return (
     <div className="w-full">
       {title && (
-        <h3 className="mb-3 text-sm font-semibold text-gray-700 dark:text-gray-300">
+        <h3 className="mb-3 text-sm font-semibold text-gray-700">
           {title}
         </h3>
       )}

@@ -61,24 +61,24 @@ function PopulationCategory({ data, t, locale }) {
       </div>
 
       <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2">
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <PieChart data={breakdownData} nameKey="name" valueKey="value" title={locale === "ar" ? "كويتي / غير كويتي" : "Kuwaiti vs Non-Kuwaiti"} />
         </div>
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <PieChart data={genderData} nameKey="name" valueKey="value" title={locale === "ar" ? "الجنس" : "Gender Distribution"} />
         </div>
       </div>
 
       <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-2">
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <BarChart data={ageGroupData} xKey="group" yKey="total" title={locale === "ar" ? "الفئات العمرية" : "Age Groups"} />
         </div>
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
-          <BarChart data={nationalityData} xKey="nationality" yKey="population" title={locale === "ar" ? "أبرز الجنسيات" : "Top Nationalities"} color="#D4AF37" />
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
+          <BarChart data={nationalityData} xKey="nationality" yKey="population" title={locale === "ar" ? "أبرز الجنسيات" : "Top Nationalities"} color="#CE1126" />
         </div>
       </div>
 
-      <div className="mt-8 rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+      <div className="mt-8 rounded-2xl border border-gray-200 bg-white p-5">
         <LineChart data={data.historicalPopulation} xKey="year" yKey="total" title={locale === "ar" ? "النمو السكاني التاريخي" : "Historical Population Growth"} />
       </div>
     </>
@@ -115,15 +115,15 @@ function HousingCategory({ data, t, locale }) {
       </div>
 
       <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2">
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <PieChart data={typeData} nameKey="type" valueKey="count" title={locale === "ar" ? "أنواع المساكن" : "Housing Types"} />
         </div>
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
-          <BarChart data={govData} xKey="governorate" yKey="totalUnits" title={locale === "ar" ? "الوحدات حسب المحافظة" : "Units by Governorate"} color="#D4AF37" />
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
+          <BarChart data={govData} xKey="governorate" yKey="totalUnits" title={locale === "ar" ? "الوحدات حسب المحافظة" : "Units by Governorate"} color="#CE1126" />
         </div>
       </div>
 
-      <div className="mt-8 rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+      <div className="mt-8 rounded-2xl border border-gray-200 bg-white p-5">
         <BarChart data={rentData} xKey="type" yKey="rent" title={locale === "ar" ? "متوسط الإيجار الشهري (د.ك)" : "Average Monthly Rent (KWD)"} color="#CE1126" />
       </div>
     </>
@@ -162,19 +162,19 @@ function RestaurantsCategory({ data, t, locale }) {
       </div>
 
       <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2">
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <PieChart data={typeData} nameKey="type" valueKey="count" title={locale === "ar" ? "أنواع المطاعم" : "Restaurant Types"} />
         </div>
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <PieChart data={cuisineData} nameKey="cuisine" valueKey="percentage" title={locale === "ar" ? "المطابخ الشعبية" : "Cuisine Popularity"} />
         </div>
       </div>
 
       <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-2">
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <BarChart data={chainData} xKey="name" yKey="outlets" title={locale === "ar" ? "أشهر السلاسل" : "Top Restaurant Chains"} />
         </div>
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <PieChart data={deliveryData} nameKey="name" valueKey="share" title={locale === "ar" ? "حصة تطبيقات التوصيل" : "Delivery App Market Share"} />
         </div>
       </div>
@@ -205,27 +205,27 @@ function MarketsCategory({ data, t, locale }) {
       </div>
 
       <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2">
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <BarChart data={mallData} xKey="name" yKey="stores" title={locale === "ar" ? "أكبر المجمعات التجارية" : "Largest Malls by Store Count"} />
         </div>
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <PieChart data={retailBreakdown} nameKey="type" valueKey="count" title={locale === "ar" ? "أنواع المتاجر" : "Retail Store Breakdown"} />
         </div>
       </div>
 
       {/* Traditional Markets */}
       <div className="mt-8">
-        <h3 className="mb-4 text-lg font-semibold text-gray-800 dark:text-gray-200">
+        <h3 className="mb-4 text-lg font-semibold text-gray-800">
           {locale === "ar" ? "الأسواق التقليدية" : "Traditional Markets"}
         </h3>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {data.traditionalMarkets.markets.map((market) => (
-            <div key={market.name} className="rounded-xl border border-gray-200 bg-white p-4 dark:border-gray-700 dark:bg-gray-900">
-              <h4 className="font-semibold text-[#007A3D] dark:text-[#D4AF37]">
+            <div key={market.name} className="rounded-xl border border-gray-200 bg-white p-4">
+              <h4 className="font-semibold text-[#007A3D]">
                 {locale === "ar" && market.nameAr ? market.nameAr : market.name}
               </h4>
-              <p className="mt-1 text-xs text-gray-500 dark:text-gray-400">{market.location}</p>
-              <p className="mt-2 text-sm text-gray-600 dark:text-gray-300">{market.description}</p>
+              <p className="mt-1 text-xs text-gray-500">{market.location}</p>
+              <p className="mt-2 text-sm text-gray-600">{market.description}</p>
             </div>
           ))}
         </div>
@@ -267,19 +267,19 @@ function EducationCategory({ data, t, locale }) {
       </div>
 
       <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2">
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <PieChart data={schoolBreakdown} nameKey="type" valueKey="count" title={locale === "ar" ? "أنواع المدارس" : "School Types"} />
         </div>
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
-          <BarChart data={govData} xKey="governorate" yKey="students" title={locale === "ar" ? "الطلاب حسب المحافظة" : "Students by Governorate"} color="#D4AF37" />
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
+          <BarChart data={govData} xKey="governorate" yKey="students" title={locale === "ar" ? "الطلاب حسب المحافظة" : "Students by Governorate"} color="#CE1126" />
         </div>
       </div>
 
       <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-2">
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <PieChart data={intlSchools} nameKey="system" valueKey="count" title={locale === "ar" ? "المدارس الدولية حسب النظام" : "International Schools by System"} />
         </div>
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <BarChart data={studyAbroad} xKey="country" yKey="students" title={locale === "ar" ? "الطلاب في الخارج" : "Students Abroad by Destination"} color="#CE1126" />
         </div>
       </div>
@@ -316,16 +316,16 @@ function HealthcareCategory({ data, t, locale }) {
       </div>
 
       <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2">
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <PieChart data={hospitalBreakdown} nameKey="type" valueKey="count" title={locale === "ar" ? "المستشفيات" : "Hospitals (Public vs Private)"} />
         </div>
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <BarChart data={govData} xKey="governorate" yKey="centers" title={locale === "ar" ? "المراكز الصحية حسب المحافظة" : "Health Centers by Governorate"} color="#CE1126" />
         </div>
       </div>
 
-      <div className="mt-8 rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
-        <BarChart data={workforceData} xKey="role" yKey="count" title={locale === "ar" ? "القوى العاملة الصحية" : "Healthcare Workforce"} color="#D4AF37" />
+      <div className="mt-8 rounded-2xl border border-gray-200 bg-white p-5">
+        <BarChart data={workforceData} xKey="role" yKey="count" title={locale === "ar" ? "القوى العاملة الصحية" : "Healthcare Workforce"} color="#CE1126" />
       </div>
     </>
   );
@@ -363,46 +363,46 @@ function EconomyCategory({ data, t, locale }) {
       </div>
 
       <div className="mt-10 grid grid-cols-1 gap-8 lg:grid-cols-2">
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <PieChart data={oilVsNonOil} nameKey="sector" valueKey="value" title={locale === "ar" ? "تركيب الناتج المحلي" : "GDP Composition (Oil vs Non-Oil)"} />
         </div>
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
-          <BarChart data={gdpSectors} xKey="sector" yKey="percentage" title={locale === "ar" ? "القطاعات غير النفطية" : "Non-Oil GDP Sectors (%)"} color="#D4AF37" />
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
+          <BarChart data={gdpSectors} xKey="sector" yKey="percentage" title={locale === "ar" ? "القطاعات غير النفطية" : "Non-Oil GDP Sectors (%)"} color="#CE1126" />
         </div>
       </div>
 
       <div className="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-2">
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <BarChart data={exportDest} xKey="country" yKey="percentage" title={locale === "ar" ? "وجهات التصدير" : "Top Export Destinations (%)"} />
         </div>
-        <div className="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-700 dark:bg-gray-900">
+        <div className="rounded-2xl border border-gray-200 bg-white p-5">
           <BarChart data={importSrc} xKey="country" yKey="percentage" title={locale === "ar" ? "مصادر الاستيراد" : "Top Import Sources (%)"} color="#CE1126" />
         </div>
       </div>
 
       {/* Major Economic Projects */}
       <div className="mt-8">
-        <h3 className="mb-4 text-lg font-semibold text-gray-800 dark:text-gray-200">
+        <h3 className="mb-4 text-lg font-semibold text-gray-800">
           {locale === "ar" ? "المشاريع الاقتصادية الكبرى" : "Major Economic Projects"}
         </h3>
         <div className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
           {data.majorEconomicProjects.map((project) => (
-            <div key={project.name} className="rounded-xl border border-gray-200 bg-white p-4 dark:border-gray-700 dark:bg-gray-900">
+            <div key={project.name} className="rounded-xl border border-gray-200 bg-white p-4">
               <div className="flex items-start justify-between">
-                <h4 className="font-semibold text-[#007A3D] dark:text-[#D4AF37]">{project.name}</h4>
+                <h4 className="font-semibold text-[#007A3D]">{project.name}</h4>
                 {project.status && (
                   <span className={`rounded-full px-2 py-0.5 text-[10px] font-medium ${
                     project.status === "Operational"
-                      ? "bg-green-100 text-green-700 dark:bg-green-900/30 dark:text-green-400"
+                      ? "bg-green-100 text-green-700"
                       : project.status === "Under construction"
-                      ? "bg-yellow-100 text-yellow-700 dark:bg-yellow-900/30 dark:text-yellow-400"
-                      : "bg-gray-100 text-gray-600 dark:bg-gray-800 dark:text-gray-400"
+                      ? "bg-yellow-100 text-yellow-700"
+                      : "bg-gray-100 text-gray-600"
                   }`}>
                     {project.status}
                   </span>
                 )}
               </div>
-              <p className="mt-2 text-sm text-gray-600 dark:text-gray-300">{project.description}</p>
+              <p className="mt-2 text-sm text-gray-600">{project.description}</p>
             </div>
           ))}
         </div>
@@ -423,7 +423,7 @@ export default function CategoryPage() {
 
   if (!data) {
     return (
-      <div className="min-h-screen bg-white dark:bg-[#0A1628]">
+      <div className="min-h-screen bg-white">
         <Navbar locale={locale} />
         <main className="mx-auto max-w-7xl px-4 py-16 sm:px-6 lg:px-8">
           <EmptyState title={t("common.noData")} message={t("common.comingSoon")} />
@@ -455,26 +455,26 @@ export default function CategoryPage() {
   };
 
   return (
-    <div className="min-h-screen bg-white dark:bg-[#0A1628]">
+    <div className="min-h-screen bg-white">
       <Navbar locale={locale} />
 
       <main className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         {/* Breadcrumb */}
-        <nav className="mb-6 flex items-center gap-2 text-sm text-gray-500 dark:text-gray-400">
-          <Link href="/" className="transition-colors hover:text-[#007A3D] dark:hover:text-[#D4AF37]">
+        <nav className="mb-6 flex items-center gap-2 text-sm text-gray-500">
+          <Link href="/" className="transition-colors hover:text-[#007A3D]">
             {t("nav.home")}
           </Link>
           <svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="rtl:rotate-180">
             <polyline points="9 18 15 12 9 6" />
           </svg>
-          <span className="font-medium text-gray-800 dark:text-gray-200">{categoryName}</span>
+          <span className="font-medium text-gray-800">{categoryName}</span>
         </nav>
 
         {/* Header */}
         <div className="mb-8">
-          <h1 className="text-3xl font-bold text-gray-900 dark:text-white">{categoryName}</h1>
+          <h1 className="text-3xl font-bold text-gray-900">{categoryName}</h1>
           {data.source && (
-            <p className="mt-1 text-sm text-gray-500 dark:text-gray-400">
+            <p className="mt-1 text-sm text-gray-500">
               {t("common.source")}: {data.source}
             </p>
           )}
@@ -484,20 +484,20 @@ export default function CategoryPage() {
         {renderCategory()}
 
         {/* Data source citation */}
-        <div className="mt-12 rounded-xl border border-gray-200 bg-gray-50 p-4 dark:border-gray-700 dark:bg-gray-900/50">
+        <div className="mt-12 rounded-xl border border-gray-200 bg-gray-50 p-4">
           <div className="flex items-start gap-3">
             <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="mt-0.5 shrink-0 text-gray-400">
               <circle cx="12" cy="12" r="10" /><line x1="12" y1="16" x2="12" y2="12" /><line x1="12" y1="8" x2="12.01" y2="8" />
             </svg>
             <div>
-              <p className="text-sm font-medium text-gray-700 dark:text-gray-300">
+              <p className="text-sm font-medium text-gray-700">
                 {t("common.source")}
               </p>
-              <p className="text-xs text-gray-500 dark:text-gray-400">
+              <p className="text-xs text-gray-500">
                 {data.source}
               </p>
               {data.lastUpdated && (
-                <p className="mt-1 text-xs text-gray-400 dark:text-gray-500">
+                <p className="mt-1 text-xs text-gray-400">
                   {t("common.lastUpdated")}: {data.lastUpdated}
                 </p>
               )}

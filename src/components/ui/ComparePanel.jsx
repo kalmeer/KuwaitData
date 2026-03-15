@@ -12,7 +12,7 @@ import {
   Cell,
 } from "recharts";
 
-const COLORS = ["#007A3D", "#D4AF37", "#CE1126", "#2563eb"];
+const COLORS = ["#007A3D", "#CE1126", "#000000", "#2563eb"];
 
 /**
  * Side-by-side comparison of 2-4 areas across specified metrics.
@@ -24,7 +24,7 @@ const COLORS = ["#007A3D", "#D4AF37", "#CE1126", "#2563eb"];
 export default function ComparePanel({ areas = [], metrics = [] }) {
   if (!areas.length || !metrics.length) {
     return (
-      <p className="text-sm text-gray-500 dark:text-gray-400">
+      <p className="text-sm text-gray-500">
         Select at least two areas and one metric to compare.
       </p>
     );
@@ -41,7 +41,7 @@ export default function ComparePanel({ areas = [], metrics = [] }) {
 
         return (
           <div key={metric}>
-            <h3 className="mb-3 text-sm font-semibold capitalize text-gray-700 dark:text-gray-300">
+            <h3 className="mb-3 text-sm font-semibold capitalize text-gray-700">
               {metric.replace(/([A-Z])/g, " $1").replace(/_/g, " ")}
             </h3>
             <ResponsiveContainer width="100%" height={260}>
@@ -86,8 +86,8 @@ export default function ComparePanel({ areas = [], metrics = [] }) {
       <div className="overflow-x-auto">
         <table className="w-full text-left text-sm">
           <thead>
-            <tr className="border-b border-gray-200 dark:border-gray-700">
-              <th className="pb-2 pr-4 font-medium text-gray-500 dark:text-gray-400">
+            <tr className="border-b border-gray-200">
+              <th className="pb-2 pr-4 font-medium text-gray-500">
                 Metric
               </th>
               {areas.map((area, idx) => (
@@ -105,15 +105,15 @@ export default function ComparePanel({ areas = [], metrics = [] }) {
             {metrics.map((metric) => (
               <tr
                 key={metric}
-                className="border-b border-gray-100 dark:border-gray-800"
+                className="border-b border-gray-100"
               >
-                <td className="py-2 pr-4 capitalize text-gray-600 dark:text-gray-400">
+                <td className="py-2 pr-4 capitalize text-gray-600">
                   {metric.replace(/([A-Z])/g, " $1").replace(/_/g, " ")}
                 </td>
                 {areas.map((area, idx) => (
                   <td
                     key={idx}
-                    className="py-2 pr-4 font-medium text-gray-800 dark:text-gray-200"
+                    className="py-2 pr-4 font-medium text-gray-800"
                   >
                     {area[metric] != null
                       ? typeof area[metric] === "number"

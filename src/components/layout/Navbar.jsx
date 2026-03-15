@@ -3,7 +3,6 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useRef, useEffect } from "react";
-import ThemeToggle from "./ThemeToggle";
 
 const NAV_LINKS = [
   { label: "Home", labelAr: "\u0627\u0644\u0631\u0626\u064A\u0633\u064A\u0629", href: "/" },
@@ -110,12 +109,12 @@ export default function Navbar({ locale = "en" }) {
     (isArabic ? "/en" : "/ar");
 
   return (
-    <header className="sticky top-0 z-50 border-b border-gray-200 bg-white/80 backdrop-blur-md dark:border-gray-800 dark:bg-[#0A1628]/80">
+    <header className="sticky top-0 z-50 border-b border-gray-200 bg-white/80 backdrop-blur-md">
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-1 text-xl font-bold">
           <span className="text-[#007A3D]">Kuwait</span>
-          <span className="text-[#D4AF37]">Data</span>
+          <span className="text-[#CE1126]">Data</span>
         </Link>
 
         {/* Desktop nav */}
@@ -126,18 +125,18 @@ export default function Navbar({ locale = "en" }) {
                 <div key={link.label} className="relative" ref={dropdownRef}>
                   <button
                     onClick={() => setDropdownOpen((prev) => !prev)}
-                    className="flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800"
+                    className="flex items-center gap-1 rounded-lg px-3 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-100"
                   >
                     {isArabic ? link.labelAr : link.label}
                     <ChevronDownIcon />
                   </button>
                   {dropdownOpen && (
-                    <div className="absolute left-0 top-full mt-1 w-48 rounded-lg border border-gray-200 bg-white py-1 shadow-lg dark:border-gray-700 dark:bg-gray-900">
+                    <div className="absolute left-0 top-full mt-1 w-48 rounded-lg border border-gray-200 bg-white py-1 shadow-lg">
                       {link.children.map((child) => (
                         <Link
                           key={child.href}
                           href={child.href}
-                          className="block px-4 py-2 text-sm text-gray-700 transition-colors hover:bg-gray-100 hover:text-[#007A3D] dark:text-gray-300 dark:hover:bg-gray-800 dark:hover:text-[#D4AF37]"
+                          className="block px-4 py-2 text-sm text-gray-700 transition-colors hover:bg-gray-100 hover:text-[#007A3D]"
                         >
                           {isArabic ? child.labelAr : child.label}
                         </Link>
@@ -154,8 +153,8 @@ export default function Navbar({ locale = "en" }) {
                 href={link.href}
                 className={`rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
                   isActive
-                    ? "bg-[#007A3D]/10 text-[#007A3D] dark:bg-[#D4AF37]/10 dark:text-[#D4AF37]"
-                    : "text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800"
+                    ? "bg-[#007A3D]/10 text-[#007A3D]"
+                    : "text-gray-700 hover:bg-gray-100"
                 }`}
               >
                 {isArabic ? link.labelAr : link.label}
@@ -169,18 +168,17 @@ export default function Navbar({ locale = "en" }) {
           {/* Language toggle */}
           <Link
             href={toggleLocaleHref}
-            className="flex h-9 items-center justify-center rounded-lg border border-gray-200 bg-white px-3 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-100 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700"
+            className="flex h-9 items-center justify-center rounded-lg border border-gray-200 bg-white px-3 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-100"
           >
             {isArabic ? "EN" : "\u0639\u0631"}
           </Link>
 
-          <ThemeToggle />
 
           {/* Mobile hamburger */}
           <button
             onClick={() => setMobileOpen((prev) => !prev)}
             aria-label="Toggle menu"
-            className="flex h-9 w-9 items-center justify-center rounded-lg border border-gray-200 bg-white text-gray-700 transition-colors hover:bg-gray-100 md:hidden dark:border-gray-700 dark:bg-gray-800 dark:text-gray-200 dark:hover:bg-gray-700"
+            className="flex h-9 w-9 items-center justify-center rounded-lg border border-gray-200 bg-white text-gray-700 transition-colors hover:bg-gray-100 md:hidden"
           >
             {mobileOpen ? <CloseIcon /> : <HamburgerIcon />}
           </button>
@@ -189,14 +187,14 @@ export default function Navbar({ locale = "en" }) {
 
       {/* Mobile menu */}
       {mobileOpen && (
-        <nav className="border-t border-gray-200 bg-white px-4 pb-4 pt-2 md:hidden dark:border-gray-800 dark:bg-[#0A1628]">
+        <nav className="border-t border-gray-200 bg-white px-4 pb-4 pt-2 md:hidden">
           {NAV_LINKS.map((link) => {
             if (link.children) {
               return (
                 <div key={link.label}>
                   <button
                     onClick={() => setDropdownOpen((prev) => !prev)}
-                    className="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800"
+                    className="flex w-full items-center justify-between rounded-lg px-3 py-2 text-sm font-medium text-gray-700 transition-colors hover:bg-gray-100"
                   >
                     {isArabic ? link.labelAr : link.label}
                     <ChevronDownIcon />
@@ -207,7 +205,7 @@ export default function Navbar({ locale = "en" }) {
                         <Link
                           key={child.href}
                           href={child.href}
-                          className="block rounded-lg px-3 py-2 text-sm text-gray-600 transition-colors hover:bg-gray-100 hover:text-[#007A3D] dark:text-gray-400 dark:hover:bg-gray-800 dark:hover:text-[#D4AF37]"
+                          className="block rounded-lg px-3 py-2 text-sm text-gray-600 transition-colors hover:bg-gray-100 hover:text-[#007A3D]"
                         >
                           {isArabic ? child.labelAr : child.label}
                         </Link>
@@ -224,8 +222,8 @@ export default function Navbar({ locale = "en" }) {
                 href={link.href}
                 className={`block rounded-lg px-3 py-2 text-sm font-medium transition-colors ${
                   isActive
-                    ? "bg-[#007A3D]/10 text-[#007A3D] dark:bg-[#D4AF37]/10 dark:text-[#D4AF37]"
-                    : "text-gray-700 hover:bg-gray-100 dark:text-gray-200 dark:hover:bg-gray-800"
+                    ? "bg-[#007A3D]/10 text-[#007A3D]"
+                    : "text-gray-700 hover:bg-gray-100"
                 }`}
               >
                 {isArabic ? link.labelAr : link.label}
